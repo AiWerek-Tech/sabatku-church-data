@@ -1,0 +1,22 @@
+{
+  "name": "sabatku-church-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SabatKu Connect public church, school, and organization directory pipeline (Offline-First SQLite FTS5 + GitHub Pages & Releases).",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "normalize:orgmast": "node scripts/normalize-orgmast.mjs",
+    "check:directory-access": "node scripts/import-adventist-directory.mjs --check-access",
+    "import:directory": "node scripts/import-adventist-directory.mjs",
+    "import:unions": "node scripts/import-union-package.mjs",
+    "fetch:osm": "node scripts/fetch-osm-indonesia.mjs",
+    "fetch:dapodik": "node scripts/fetch-dapodik-schools.mjs",
+    "build:id": "node scripts/build-directory-db.mjs --country ID",
+    "validate": "node scripts/validate-directory.mjs --country ID",
+    "pipeline:id": "node scripts/normalize-orgmast.mjs && node scripts/build-directory-db.mjs --country ID && node scripts/validate-directory.mjs --country ID",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

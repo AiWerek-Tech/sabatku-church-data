@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-12T20:53:24.902Z",
+  "phase": "2B",
+  "before": {
+    "captured_at": "2026-12-12T12:57:31.497Z",
+    "db_bytes": 987136,
+    "gz_bytes": 274421,
+    "db_sha256": "78e8cad01dbd8a453466fb49c64d9f6c4d7a8245a2942aa1443ca88f154b9ded",
+    "gz_sha256": "9277bef877bcdacba37bbfc77b369f56cc0420ebc8e80c6d086a0da10ef8a143",
+    "total_entities": 421,
+    "churches": 23,
+    "schools": 377,
+    "institutions_health_media_pub": 21
+  },
+  "after": {
+    "captured_at": "2026-12-12T20:53:24.902Z",
+    "db_bytes": 5177344,
+    "gz_bytes": 990378,
+    "db_sha256": "e46abb2a1680a0deb6f1d698874c99709131c242391de12efaa04ef501f9886c",
+    "gz_sha256": "54a057f2840316fedce40057a00013d04aebcc69da843dc913c69431f0cc1347",
+    "total_entities": 2889,
+    "churches": 2490,
+    "schools": 377,
+    "institutions_health_media_pub": 21,
+    "schema_additions": [
+      "published_membership_count",
+      "membership_period",
+      "building_osm_id"
+    ],
+    "official_entity_types_added": 75
+  }
+}

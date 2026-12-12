@@ -1,0 +1,130 @@
+{
+  "description": "Verified display fixes, search aliases, and known Yearbook anomaly overrides (keyed by OrgMast EntityGuid).",
+  "overrides": {
+    "65f2da42-76cf-417d-9b05-2950bb745222": {
+      "name": "West Kalimantan Academy",
+      "aliases": [
+        { "alias_name": "West Kaimantan Academy", "alias_type": "typo_fix" },
+        { "alias_name": "SLA Kalimantan Barat", "alias_type": "local" }
+      ],
+      "note": "Fixes typo 'West Kaimantan Academy' in OrgMast Yearbook export (ATW1WE)."
+    },
+    "396f3b74-a773-442b-aeb7-b0e71d8d8a9a": {
+      "parent_structure_id": 13137,
+      "union_structure_id": 13131,
+      "aliases": [
+        { "alias_name": "Sekolah Advent Cirebon", "alias_type": "local" }
+      ],
+      "note": "Cirebon is geographically in West Java (WJVC / CIUM), though OrgMast Yearbook currently attaches ATE1CI under EIUC."
+    },
+    "2650db96-9d57-4892-a3dd-dde348bd22c8": {
+      "name": "Universitas Advent Indonesia (UNAI)",
+      "aliases": [
+        { "alias_name": "UNAI", "alias_type": "abbreviation" },
+        { "alias_name": "Indonesia Adventist University", "alias_type": "local" }
+      ],
+      "province": "Jawa Barat",
+      "regency_city": "Kabupaten Bandung Barat"
+    },
+    "d49ed271-08f0-4ae9-a028-d3c9e9023e47": {
+      "name": "Universitas Klabat (UNKLAB)",
+      "aliases": [
+        { "alias_name": "UNKLAB", "alias_type": "abbreviation" },
+        { "alias_name": "Klabat University", "alias_type": "local" }
+      ],
+      "province": "Sulawesi Utara",
+      "regency_city": "Kabupaten Minahasa Utara"
+    },
+    "a5268f8c-a9bd-43f3-a520-7b1c1b0aa3d6": {
+      "name": "Universitas Advent Surya Nusantara (USNA)",
+      "aliases": [
+        { "alias_name": "USNA", "alias_type": "abbreviation" },
+        { "alias_name": "Universitas Surya Nusantara", "alias_type": "local" },
+        { "alias_name": "Surya Nusantara Adventist University", "alias_type": "local" }
+      ],
+      "province": "Sumatera Utara",
+      "regency_city": "Kota Pematangsiantar"
+    },
+    "4d0257ca-5a0d-47e5-a8ab-fd68b503f68b": {
+      "name": "Rumah Sakit Advent Bandung",
+      "aliases": [
+        { "alias_name": "RSAB", "alias_type": "abbreviation" },
+        { "alias_name": "Bandung Adventist Hospital", "alias_type": "local" }
+      ],
+      "province": "Jawa Barat",
+      "regency_city": "Kota Bandung"
+    },
+    "bea05962-f080-46fe-af1e-f7b70811a9f6": {
+      "name": "Rumah Sakit Advent Medan",
+      "aliases": [
+        { "alias_name": "RSAM", "alias_type": "abbreviation" },
+        { "alias_name": "Medan Adventist Hospital", "alias_type": "local" }
+      ],
+      "province": "Sumatera Utara",
+      "regency_city": "Kota Medan"
+    },
+    "2898f3ad-cad1-44df-afe7-07d20d38529c": {
+      "name": "Rumah Sakit Advent Manado",
+      "aliases": [
+        { "alias_name": "RS Advent Manado", "alias_type": "abbreviation" },
+        { "alias_name": "Manado Adventist Hospital", "alias_type": "local" }
+      ],
+      "province": "Sulawesi Utara",
+      "regency_city": "Kota Manado"
+    },
+    "4ab859c7-147c-4e0d-85b7-b0861daeabdd": {
+      "name": "Rumah Sakit Advent Bandar Lampung",
+      "aliases": [
+        { "alias_name": "RSABL", "alias_type": "abbreviation" },
+        { "alias_name": "Bandar Lampung Adventist Hospital", "alias_type": "local" }
+      ],
+      "province": "Lampung",
+      "regency_city": "Kota Bandar Lampung"
+    },
+    "55b3bbe5-6b8f-49ce-8ba2-9bb3904c87a9": {
+      "name": "Indonesia Publishing House (IPH)",
+      "aliases": [
+        { "alias_name": "IPH", "alias_type": "abbreviation" },
+        { "alias_name": "Penerbit Advent Indonesia", "alias_type": "local" }
+      ],
+      "province": "Jawa Barat",
+      "regency_city": "Kabupaten Bandung Barat"
+    },
+    "d7b979f3-3162-4c72-980c-f8a9bdbed182": {
+      "name": "Sekolah Advent Wamena (Wamena Academy)",
+      "parent_structure_id": 13410,
+      "union_structure_id": 13408,
+      "aliases": [
+        { "alias_name": "Wamena Academy", "alias_type": "local" },
+        { "alias_name": "SMA Advent Wamena", "alias_type": "local" }
+      ],
+      "province": "Papua Pegunungan",
+      "regency_city": "Kabupaten Jayawijaya",
+      "district_kecamatan": "Wamena"
+    },
+    "ba46ec86-cee4-4459-80c3-f42b2a5f5267": {
+      "name": "Balai dan Rumah Bersalin Advent Naikoten Kupang",
+      "aliases": [
+        { "alias_name": "Balai and Rumah Bersalin Advent Naikoten Kupang", "alias_type": "official_en" }
+      ]
+    },
+    "1c58b3d2-1479-4995-ada3-cb6d3c71422c": {
+      "name": "Klinik Advent Padang Sidempuan",
+      "aliases": [
+        { "alias_name": "Padang Sidempuan Adventist Clinic", "alias_type": "official_en" }
+      ]
+    },
+    "6ca1336f-aa93-4635-a88b-802c9fe22f05": {
+      "name": "Klinik Pratama Advent Pontianak",
+      "aliases": [
+        { "alias_name": "Pontianak Pratama Adventist Clinic", "alias_type": "official_en" }
+      ]
+    },
+    "03e1c23c-f7e9-4172-b48a-44c9feac29de": {
+      "name": "Klinik Pratama Advent",
+      "aliases": [
+        { "alias_name": "Pratama Adventist Clinic", "alias_type": "official_en" }
+      ]
+    }
+  }
+}

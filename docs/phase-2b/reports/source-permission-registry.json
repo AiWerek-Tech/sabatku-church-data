@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-12-12T13:00:00.000Z",
+  "phase": "2B",
+  "sources": [
+    {
+      "source_id": "orgmast_public_api",
+      "name": "GC ASTR OrgMast Public API (Structure, Countries, Yearbook Entities, Entity Types, Boundaries)",
+      "base_url": "https://orgmast.adventist.info/",
+      "access_status": "OPEN",
+      "redistribution_permission_status": "PENDING_FORMAL_ASTR_CONFIRMATION",
+      "robots_policy": "No robots.txt (404); public Swagger/OpenAPI v1 (54 endpoints)",
+      "notes": "Public anonymous access provides PeriodStructure (992 units), Countries (268 rows), Yearbook entities (3,360), EntityTypes lookup (75 types), and boundary lookup."
+    },
+    {
+      "source_id": "orgmast_acms_api",
+      "name": "GC ASTR OrgMast API — Local Congregations (offSrc=ACMS)",
+      "base_url": "https://orgmast.adventist.info/api/orgmast/entity-lookup",
+      "access_status": "BLOCKED_AUTH_REQUIRED",
+      "redistribution_permission_status": "REQUIRES_ASTR_AUTHORIZATION",
+      "robots_policy": "Authenticated endpoint",
+      "notes": "Returns HTTP 403 'You do not have access to this entity {id}' on /entity-lookup/149019 and totalCount=0 for EntityTypeFilter=C without authorized ASTR token."
+    },
+    {
+      "source_id": "adventist_directory",
+      "name": "Adventist Organizational Directory (Web Portal)",
+      "base_url": "https://www.adventistdirectory.org/",
+      "access_status": "BLOCKED_CLOUDFLARE_CHALLENGE",
+      "redistribution_permission_status": "REQUIRES_ASTR_PERMISSION",
+      "robots_policy": "Content-Signal: search=yes,ai-train=no,use=reference; Allow: / (blocks AI training bots)",
+      "notes": "All 5 probed pages returned HTTP 403 Cloudflare Managed Challenge ('Just a moment...'). Bypass strictly prohibited."
+    },
+    {
+      "source_id": "myreport_dataexports",
+      "name": "MyReport DataExports",
+      "base_url": "https://myreport.adventist.info/OrgMast/DataExports",
+      "access_status": "MANUAL_BROWSER_ONLY_YB_LIMITED",
+      "redistribution_permission_status": "PENDING_FORMAL_ASTR_CONFIRMATION",
+      "robots_policy": "User-agent: * / Disallow: /",
+      "notes": "Manual browser downloads (YB Only True & False) yield identical 3,360 Yearbook entities (0 local congregations)."
+    },
+    {
+      "source_id": "adventist_locator",
+      "name": "Adventist Locator",
+      "base_url": "https://www.adventistlocator.org/",
+      "access_status": "BLOCKED_CLOUDFLARE_CHALLENGE",
+      "redistribution_permission_status": "REQUIRES_ASTR_PERMISSION",
+      "robots_policy": "User-agent: * / Disallow:",
+      "notes": "Returns HTTP 403 Cloudflare Challenge."
+    },
+    {
+      "source_id": "adventist_yearbook",
+      "name": "Adventist Online Yearbook",
+      "base_url": "https://www.adventistyearbook.org/",
+      "access_status": "BLOCKED_CLOUDFLARE_ON_ENTITY_PAGES",
+      "redistribution_permission_status": "REQUIRES_ASTR_PERMISSION",
+      "robots_policy": "Content-Signal: search=yes,ai-train=no,use=reference",
+      "notes": "Homepage returns 200 OK; entity detail pages (/entity?EntityID=...) return HTTP 403 Cloudflare Challenge."
+    },
+    {
+      "source_id": "adventist_statistics",
+      "name": "Adventist World Statistics / ASR",
+      "base_url": "https://www.adventiststatistics.org/",
+      "access_status": "BLOCKED_CLOUDFLARE",
+      "redistribution_permission_status": "REQUIRES_ASTR_PERMISSION",
+      "robots_policy": "robots.txt 200 OK",
+      "notes": "Homepage returns HTTP 403 Attention Required! | Cloudflare."
+    },
+    {
+      "source_id": "kemendikdasmen_dapodik",
+      "name": "Kemendikdasmen Dapodik (Sekolah Indonesia)",
+      "base_url": "https://dapo.kemendikdasmen.go.id/",
+      "access_status": "OPEN",
+      "redistribution_permission_status": "PUBLIC_REGISTRY_ATTRIBUTION",
+      "robots_policy": "Public school registry metadata (NPSN)",
+      "notes": "331 verified Indonesian Adventist schools acquired and reconciled."
+    },
+    {
+      "source_id": "openstreetmap",
+      "name": "OpenStreetMap (Overpass & Nominatim)",
+      "base_url": "https://www.openstreetmap.org/",
+      "access_status": "OPEN",
+      "redistribution_permission_status": "ODBL_1_0_ATTRIBUTION_REQUIRED",
+      "robots_policy": "Polite rate limits + custom User-Agent required",
+      "notes": "Used strictly as secondary geographic building enrichment, never as primary church organization registry."
+    }
+  ]
+}

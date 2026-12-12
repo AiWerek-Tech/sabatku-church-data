@@ -1,0 +1,29 @@
+{
+  "source": "adventist_organizational_directory",
+  "snapshot_date": "2026-12-13",
+  "count": 1,
+  "institutions": [
+    {
+      "directory_entity_id": "31683",
+      "orgmast_code": "ATWJAD",
+      "entity_category": "other",
+      "entity_subtype": "english_language_school",
+      "name": "Adventist English Conversation School",
+      "parent_structure_id": 13132,
+      "region_id": "dki-jakarta/kota-adm-jakarta-timur",
+      "province": "DKI Jakarta",
+      "regency_city": "Kota Adm. Jakarta Timur",
+      "locality_village": "Jakarta",
+      "street_address": "Jl M.T. Haryono, Block A, Kav. 4-5, Jakarta 12810, Indonesia",
+      "postal_code": "12810",
+      "phone_public": "62 (21) 830-5305",
+      "latitude": -6.236399,
+      "longitude": 106.84854,
+      "coord_precision": "directory_shared",
+      "shared_coord_count": 2,
+      "website_url": null,
+      "directory_url": "https://www.adventistdirectory.org/ViewEntity.aspx?EntityID=31683",
+      "last_verified_at": "2008-03-13T15:00:00.000Z"
+    }
+  ]
+}

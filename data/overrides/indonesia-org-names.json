@@ -1,0 +1,37 @@
+{
+  "description": "Official Indonesian display names, common abbreviations, and provincial/regency territory hints for the 3 Indonesian Unions and 24 Fields (OrgMast PeriodId 2026412).",
+  "organizations": {
+    "10010": { "name_id": "General Conference GMAHK Sedunia", "display_abbrev": "GC" },
+    "13370": { "name_id": "Divisi Asia-Pasifik Selatan", "display_abbrev": "SSD" },
+
+    "13131": { "name_id": "Uni Indonesia Kawasan Tengah", "display_abbrev": "CIUM/UIKT", "legacy_code_note": "OrgMast backend retains code WIUM after Jan 2026 split; UI displays CIUM/UIKT per Indonesian Adventist convention" },
+    "29901": { "name_id": "Daerah Jawa Kawasan Tengah", "display_abbrev": "DJKT", "provinces": ["Jawa Tengah", "Daerah Istimewa Yogyakarta"] },
+    "13127": { "name_id": "Konferens Jawa Kawasan Timur", "display_abbrev": "KJKT", "provinces": ["Jawa Timur"] },
+    "20210": { "name_id": "Daerah Kalimantan Kawasan Timur", "display_abbrev": "DKKT", "provinces": ["Kalimantan Timur", "Kalimantan Utara", "Kalimantan Selatan", "Kalimantan Tengah"] },
+    "13132": { "name_id": "Konferens DKI Jakarta dan Sekitarnya", "display_abbrev": "KDKJ", "provinces": ["DKI Jakarta"], "extra_regencies": ["Kota Bekasi", "Kabupaten Bekasi", "Kota Depok", "Kota Bogor", "Kabupaten Bogor", "Kota Sukabumi", "Kabupaten Sukabumi"] },
+    "13134": { "name_id": "Daerah Nusa Tenggara", "display_abbrev": "DNT", "provinces": ["Bali", "Nusa Tenggara Barat", "Nusa Tenggara Timur"] },
+    "13137": { "name_id": "Konferens Jawa Barat", "display_abbrev": "KJB", "provinces": ["Jawa Barat"] },
+    "20211": { "name_id": "Wilayah Kalimantan Barat", "display_abbrev": "WKB", "provinces": ["Kalimantan Barat"] },
+
+    "13408": { "name_id": "Uni Konferens Indonesia Kawasan Timur", "display_abbrev": "EIUC/UKIKT" },
+    "30247": { "name_id": "Daerah Misi Bolaang Mongondow dan Gorontalo", "display_abbrev": "DMBMG", "provinces": ["Gorontalo", "Sulawesi Utara"] },
+    "13409": { "name_id": "Daerah Misi Sulawesi Tengah", "display_abbrev": "DMST", "provinces": ["Sulawesi Tengah"] },
+    "53186": { "name_id": "Daerah Misi Luwu Tana Toraja", "display_abbrev": "DMLTT", "provinces": ["Sulawesi Selatan"] },
+    "13398": { "name_id": "Daerah Misi Maluku", "display_abbrev": "DMM", "provinces": ["Maluku"] },
+    "13400": { "name_id": "Konferens Manado dan Maluku Utara", "display_abbrev": "KMMU", "provinces": ["Sulawesi Utara", "Maluku Utara"] },
+    "13412": { "name_id": "Konferens Minahasa", "display_abbrev": "KM", "provinces": ["Sulawesi Utara"] },
+    "53909": { "name_id": "Daerah Misi Minahasa Utara dan Bitung", "display_abbrev": "DMMUB", "provinces": ["Sulawesi Utara"] },
+    "13401": { "name_id": "Daerah Misi Nusa Utara", "display_abbrev": "DMNU", "provinces": ["Sulawesi Utara"] },
+    "180273": { "name_id": "Daerah Misi Papua Barat Daya", "display_abbrev": "DMPBD", "provinces": ["Papua Barat Daya"] },
+    "13410": { "name_id": "Daerah Misi Papua", "display_abbrev": "DMP", "provinces": ["Papua", "Papua Pegunungan", "Papua Selatan"] },
+    "180274": { "name_id": "Daerah Misi Papua Tengah", "display_abbrev": "DMPT", "provinces": ["Papua Tengah", "Papua"] },
+    "13411": { "name_id": "Konferens Sulawesi Selatan", "display_abbrev": "KSS", "provinces": ["Sulawesi Selatan", "Sulawesi Barat", "Sulawesi Tenggara"] },
+    "52489": { "name_id": "Daerah Misi Papua Barat", "display_abbrev": "DMPB", "provinces": ["Papua Barat"] },
+
+    "1012194": { "name_id": "Uni Indonesia Kawasan Barat", "display_abbrev": "WIUM/UIKB", "legacy_code_note": "OrgMast backend uses code WEIN after Jan 2026 split; UI displays WIUM/UIKB per Indonesian Adventist convention" },
+    "13125": { "name_id": "Daerah Sumatera Kawasan Tengah", "display_abbrev": "DSKT", "provinces": ["Riau", "Kepulauan Riau", "Sumatera Barat", "Jambi"] },
+    "180285": { "name_id": "Konferens Jakarta-Banten", "display_abbrev": "KJBt", "provinces": ["Banten", "DKI Jakarta"], "extra_regencies": ["Kota Depok", "Kota Bogor", "Kabupaten Bogor", "Kota Bekasi", "Kabupaten Bekasi"] },
+    "13133": { "name_id": "Daerah Sumatera Kawasan Utara", "display_abbrev": "DSKU", "provinces": ["Sumatera Utara", "Aceh"] },
+    "13135": { "name_id": "Daerah Sumatera Kawasan Selatan", "display_abbrev": "DSKS", "provinces": ["Sumatera Selatan", "Lampung", "Bengkulu", "Kepulauan Bangka Belitung"] }
+  }
+}

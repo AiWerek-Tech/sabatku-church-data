@@ -1,0 +1,2518 @@
+{
+  "source": "orgmast",
+  "generated_at": "2026-12-12T20:51:56.008Z",
+  "count": 251,
+  "trimmed_names_fixed": 175,
+  "countries": [
+    {
+      "country_id": "AD",
+      "orgmast_numeric_id": 1,
+      "name": "Andorra",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 42.546245,
+      "longitude": 1.601554
+    },
+    {
+      "country_id": "AE",
+      "orgmast_numeric_id": 2,
+      "name": "United Arab Emirates",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "AED",
+      "latitude": 23.424076,
+      "longitude": 53.847818
+    },
+    {
+      "country_id": "AF",
+      "orgmast_numeric_id": 3,
+      "name": "Afghanistan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "AFN",
+      "latitude": 33.93911,
+      "longitude": 67.709953
+    },
+    {
+      "country_id": "AG",
+      "orgmast_numeric_id": 4,
+      "name": "Antigua and Barbuda",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 17.060816,
+      "longitude": -61.796428
+    },
+    {
+      "country_id": "AI",
+      "orgmast_numeric_id": 5,
+      "name": "Anguilla",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 18.220554,
+      "longitude": -63.068615
+    },
+    {
+      "country_id": "AL",
+      "orgmast_numeric_id": 6,
+      "name": "Albania",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "ALL",
+      "latitude": 41.153332,
+      "longitude": 20.168331
+    },
+    {
+      "country_id": "AM",
+      "orgmast_numeric_id": 7,
+      "name": "Armenia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "AMD",
+      "latitude": 40.069099,
+      "longitude": 45.038189
+    },
+    {
+      "country_id": "AN",
+      "orgmast_numeric_id": 8,
+      "name": "Netherlands Antilles",
+      "full_name": "Netherlands Antilles",
+      "continent_code": "NA",
+      "currency_code": "ANG",
+      "latitude": 12.226079,
+      "longitude": -69.060087
+    },
+    {
+      "country_id": "AO",
+      "orgmast_numeric_id": 9,
+      "name": "Angola",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "AOA",
+      "latitude": -11.202692,
+      "longitude": 17.873887
+    },
+    {
+      "country_id": "AR",
+      "orgmast_numeric_id": 10,
+      "name": "Argentina",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "ARS",
+      "latitude": -38.416097,
+      "longitude": -63.616672
+    },
+    {
+      "country_id": "AS",
+      "orgmast_numeric_id": 11,
+      "name": "American Samoa",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "USD",
+      "latitude": -14.270972,
+      "longitude": -170.132217
+    },
+    {
+      "country_id": "AT",
+      "orgmast_numeric_id": 12,
+      "name": "Austria",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 47.516231,
+      "longitude": 14.550072
+    },
+    {
+      "country_id": "AU",
+      "orgmast_numeric_id": 13,
+      "name": "Australia",
+      "full_name": null,
+      "continent_code": "OC",
+      "currency_code": "AUD",
+      "latitude": -25.274398,
+      "longitude": 133.775136
+    },
+    {
+      "country_id": "AW",
+      "orgmast_numeric_id": 14,
+      "name": "Aruba",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "ANG",
+      "latitude": 12.52111,
+      "longitude": -69.968338
+    },
+    {
+      "country_id": "AX",
+      "orgmast_numeric_id": 15,
+      "name": "Aland Islands",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 60.1995487,
+      "longitude": 20.3711715
+    },
+    {
+      "country_id": "AZ",
+      "orgmast_numeric_id": 16,
+      "name": "Azerbaijan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "AZN",
+      "latitude": 40.143105,
+      "longitude": 47.576927
+    },
+    {
+      "country_id": "BA",
+      "orgmast_numeric_id": 17,
+      "name": "Bosnia and Herzegovina",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "BAM",
+      "latitude": 43.915886,
+      "longitude": 17.679076
+    },
+    {
+      "country_id": "BB",
+      "orgmast_numeric_id": 18,
+      "name": "Barbados",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "BBD",
+      "latitude": 13.193887,
+      "longitude": -59.543198
+    },
+    {
+      "country_id": "BD",
+      "orgmast_numeric_id": 19,
+      "name": "Bangladesh",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "BDT",
+      "latitude": 23.684994,
+      "longitude": 90.356331
+    },
+    {
+      "country_id": "BE",
+      "orgmast_numeric_id": 20,
+      "name": "Belgium",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 50.503887,
+      "longitude": 4.469936
+    },
+    {
+      "country_id": "BF",
+      "orgmast_numeric_id": 21,
+      "name": "Burkina Faso",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 12.238333,
+      "longitude": -1.561593
+    },
+    {
+      "country_id": "BG",
+      "orgmast_numeric_id": 22,
+      "name": "Bulgaria",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "BGN",
+      "latitude": 42.733883,
+      "longitude": 25.48583
+    },
+    {
+      "country_id": "BH",
+      "orgmast_numeric_id": 23,
+      "name": "Bahrain",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "BHD",
+      "latitude": 25.930414,
+      "longitude": 50.637772
+    },
+    {
+      "country_id": "BI",
+      "orgmast_numeric_id": 24,
+      "name": "Burundi",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "BIF",
+      "latitude": -3.373056,
+      "longitude": 29.918886
+    },
+    {
+      "country_id": "BJ",
+      "orgmast_numeric_id": 25,
+      "name": "Benin",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 9.30769,
+      "longitude": 2.315834
+    },
+    {
+      "country_id": "BL",
+      "orgmast_numeric_id": 26,
+      "name": "Saint Barthelemy",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "EUR",
+      "latitude": 17.91392,
+      "longitude": -62.83385
+    },
+    {
+      "country_id": "BM",
+      "orgmast_numeric_id": 27,
+      "name": "Bermuda",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "BMD",
+      "latitude": 32.321384,
+      "longitude": -64.75737
+    },
+    {
+      "country_id": "BN",
+      "orgmast_numeric_id": 28,
+      "name": "Brunei Darussalam",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "BND",
+      "latitude": 4.535277,
+      "longitude": 114.727669
+    },
+    {
+      "country_id": "BO",
+      "orgmast_numeric_id": 231,
+      "name": "Bolivia (Plurinational State of)",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "BOB",
+      "latitude": -16.290154,
+      "longitude": -63.588653
+    },
+    {
+      "country_id": "BQ",
+      "orgmast_numeric_id": 29,
+      "name": "Bonaire, Sint Eustatius, and Saba",
+      "full_name": "Bonaire, Sint Eustatius, and Saba",
+      "continent_code": "NA",
+      "currency_code": "ANG",
+      "latitude": 12.168372,
+      "longitude": -68.308183
+    },
+    {
+      "country_id": "BR",
+      "orgmast_numeric_id": 30,
+      "name": "Brazil",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "BRL",
+      "latitude": -14.235004,
+      "longitude": -51.92528
+    },
+    {
+      "country_id": "BS",
+      "orgmast_numeric_id": 31,
+      "name": "Bahamas",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "BSD",
+      "latitude": 25.03428,
+      "longitude": -77.39628
+    },
+    {
+      "country_id": "BT",
+      "orgmast_numeric_id": 32,
+      "name": "Bhutan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "BTN",
+      "latitude": 27.514162,
+      "longitude": 90.433601
+    },
+    {
+      "country_id": "BW",
+      "orgmast_numeric_id": 33,
+      "name": "Botswana",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "BWP",
+      "latitude": -22.328474,
+      "longitude": 24.684866
+    },
+    {
+      "country_id": "BY",
+      "orgmast_numeric_id": 34,
+      "name": "Belarus",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "BYN",
+      "latitude": 53.709807,
+      "longitude": 27.953389
+    },
+    {
+      "country_id": "BZ",
+      "orgmast_numeric_id": 35,
+      "name": "Belize",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "BZD",
+      "latitude": 17.189877,
+      "longitude": -88.49765
+    },
+    {
+      "country_id": "CA",
+      "orgmast_numeric_id": 36,
+      "name": "Canada",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "CAD",
+      "latitude": 56.130366,
+      "longitude": -106.346771
+    },
+    {
+      "country_id": "CC",
+      "orgmast_numeric_id": 232,
+      "name": "Cocos (Keeling) Islands",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "AUD",
+      "latitude": -12.164165,
+      "longitude": 96.870956
+    },
+    {
+      "country_id": "CD",
+      "orgmast_numeric_id": 236,
+      "name": "Congo, Democratic Republic of the",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "USD",
+      "latitude": -4.038333,
+      "longitude": 21.758664
+    },
+    {
+      "country_id": "CF",
+      "orgmast_numeric_id": 37,
+      "name": "Central African Republic",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 6.611111,
+      "longitude": 20.939444
+    },
+    {
+      "country_id": "CG",
+      "orgmast_numeric_id": 38,
+      "name": "Congo",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": -0.228021,
+      "longitude": 15.827659
+    },
+    {
+      "country_id": "CH",
+      "orgmast_numeric_id": 39,
+      "name": "Switzerland",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "CHF",
+      "latitude": 46.818188,
+      "longitude": 8.227512
+    },
+    {
+      "country_id": "CI",
+      "orgmast_numeric_id": 40,
+      "name": "Cote d'Ivoire",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 7.539989,
+      "longitude": -5.54708
+    },
+    {
+      "country_id": "CK",
+      "orgmast_numeric_id": 41,
+      "name": "Cook Islands",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "NZD",
+      "latitude": -21.236736,
+      "longitude": -159.777671
+    },
+    {
+      "country_id": "CL",
+      "orgmast_numeric_id": 42,
+      "name": "Chile",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "CLP",
+      "latitude": -35.675147,
+      "longitude": -71.542969
+    },
+    {
+      "country_id": "CM",
+      "orgmast_numeric_id": 43,
+      "name": "Cameroon",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XAF",
+      "latitude": 7.369722,
+      "longitude": 12.354722
+    },
+    {
+      "country_id": "CN",
+      "orgmast_numeric_id": 44,
+      "name": "China",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "CNY",
+      "latitude": 35.86166,
+      "longitude": 104.195397
+    },
+    {
+      "country_id": "CO",
+      "orgmast_numeric_id": 45,
+      "name": "Colombia",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "COP",
+      "latitude": 4.570868,
+      "longitude": -74.297333
+    },
+    {
+      "country_id": "CR",
+      "orgmast_numeric_id": 46,
+      "name": "Costa Rica",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "CRC",
+      "latitude": 9.748917,
+      "longitude": -83.753428
+    },
+    {
+      "country_id": "CS",
+      "orgmast_numeric_id": 47,
+      "name": "Serbia and Montenegro",
+      "full_name": "Serbia and Montenegro",
+      "continent_code": "Eur",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "CU",
+      "orgmast_numeric_id": 48,
+      "name": "Cuba",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "CUP",
+      "latitude": 21.521757,
+      "longitude": -77.781167
+    },
+    {
+      "country_id": "CV",
+      "orgmast_numeric_id": 238,
+      "name": "Cabo Verde",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "CVE",
+      "latitude": 16.002082,
+      "longitude": -24.013197
+    },
+    {
+      "country_id": "CW",
+      "orgmast_numeric_id": 49,
+      "name": "Curacao",
+      "full_name": "Curacao",
+      "continent_code": "NA",
+      "currency_code": "ANG",
+      "latitude": 12.213522,
+      "longitude": -68.949582
+    },
+    {
+      "country_id": "CX",
+      "orgmast_numeric_id": 239,
+      "name": "Christmas Island",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "AUD",
+      "latitude": -10.447525,
+      "longitude": 105.690449
+    },
+    {
+      "country_id": "CY",
+      "orgmast_numeric_id": 50,
+      "name": "Cyprus",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "EUR",
+      "latitude": 35.126413,
+      "longitude": 33.429859
+    },
+    {
+      "country_id": "CZ",
+      "orgmast_numeric_id": 241,
+      "name": "Czechia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "CZK",
+      "latitude": 49.817492,
+      "longitude": 15.472962
+    },
+    {
+      "country_id": "DE",
+      "orgmast_numeric_id": 51,
+      "name": "Germany",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 51.165691,
+      "longitude": 10.451526
+    },
+    {
+      "country_id": "DJ",
+      "orgmast_numeric_id": 52,
+      "name": "Djibouti",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "DJF",
+      "latitude": 11.825138,
+      "longitude": 42.590275
+    },
+    {
+      "country_id": "DK",
+      "orgmast_numeric_id": 53,
+      "name": "Denmark",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "DKK",
+      "latitude": 56.26392,
+      "longitude": 9.501785
+    },
+    {
+      "country_id": "DM",
+      "orgmast_numeric_id": 54,
+      "name": "Dominica",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 15.414999,
+      "longitude": -61.370976
+    },
+    {
+      "country_id": "DO",
+      "orgmast_numeric_id": 55,
+      "name": "Dominican Republic",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "DOP",
+      "latitude": 18.735693,
+      "longitude": -70.162651
+    },
+    {
+      "country_id": "DZ",
+      "orgmast_numeric_id": 56,
+      "name": "Algeria",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "DZD",
+      "latitude": 28.033886,
+      "longitude": 1.659626
+    },
+    {
+      "country_id": "EC",
+      "orgmast_numeric_id": 57,
+      "name": "Ecuador",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "USD",
+      "latitude": -1.831239,
+      "longitude": -78.183406
+    },
+    {
+      "country_id": "EE",
+      "orgmast_numeric_id": 58,
+      "name": "Estonia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 58.595272,
+      "longitude": 25.013607
+    },
+    {
+      "country_id": "EG",
+      "orgmast_numeric_id": 59,
+      "name": "Egypt",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "EGP",
+      "latitude": 26.820553,
+      "longitude": 30.802498
+    },
+    {
+      "country_id": "EH",
+      "orgmast_numeric_id": 60,
+      "name": "Western Sahara",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MAD",
+      "latitude": 24.215527,
+      "longitude": -12.885834
+    },
+    {
+      "country_id": "ER",
+      "orgmast_numeric_id": 61,
+      "name": "Eritrea",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "ERN",
+      "latitude": 15.179384,
+      "longitude": 39.782334
+    },
+    {
+      "country_id": "ES",
+      "orgmast_numeric_id": 62,
+      "name": "Spain",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 40.463667,
+      "longitude": -3.74922
+    },
+    {
+      "country_id": "ET",
+      "orgmast_numeric_id": 63,
+      "name": "Ethiopia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "ETB",
+      "latitude": 9.145,
+      "longitude": 40.489673
+    },
+    {
+      "country_id": "FI",
+      "orgmast_numeric_id": 64,
+      "name": "Finland",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 61.92411,
+      "longitude": 25.748151
+    },
+    {
+      "country_id": "FJ",
+      "orgmast_numeric_id": 65,
+      "name": "Fiji",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "FJD",
+      "latitude": -16.578193,
+      "longitude": 179.414413
+    },
+    {
+      "country_id": "FK",
+      "orgmast_numeric_id": 66,
+      "name": "Falkland Islands (Malvinas)",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "FKP",
+      "latitude": -51.796253,
+      "longitude": -59.523613
+    },
+    {
+      "country_id": "FM",
+      "orgmast_numeric_id": 242,
+      "name": "Micronesia (Federated States of)",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "USD",
+      "latitude": 7.425554,
+      "longitude": 150.550812
+    },
+    {
+      "country_id": "FO",
+      "orgmast_numeric_id": 244,
+      "name": "Faroe Islands",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "DKK",
+      "latitude": 61.892635,
+      "longitude": -6.911806
+    },
+    {
+      "country_id": "FR",
+      "orgmast_numeric_id": 67,
+      "name": "France",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 46.227638,
+      "longitude": 2.213749
+    },
+    {
+      "country_id": "GA",
+      "orgmast_numeric_id": 68,
+      "name": "Gabon",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": -0.803689,
+      "longitude": 11.609444
+    },
+    {
+      "country_id": "GB",
+      "orgmast_numeric_id": 246,
+      "name": "United Kingdom of Great Britain and Northern Irela",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "GBP",
+      "latitude": 55.378051,
+      "longitude": -3.435973
+    },
+    {
+      "country_id": "GD",
+      "orgmast_numeric_id": 69,
+      "name": "Grenada",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 12.262776,
+      "longitude": -61.604171
+    },
+    {
+      "country_id": "GE",
+      "orgmast_numeric_id": 70,
+      "name": "Georgia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "GEL",
+      "latitude": 42.315407,
+      "longitude": 43.356892
+    },
+    {
+      "country_id": "GF",
+      "orgmast_numeric_id": 71,
+      "name": "French Guiana",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "EUR",
+      "latitude": 3.933889,
+      "longitude": -53.125782
+    },
+    {
+      "country_id": "GG",
+      "orgmast_numeric_id": 247,
+      "name": "Guernsey",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "GBP",
+      "latitude": 49.465691,
+      "longitude": -2.585278
+    },
+    {
+      "country_id": "GH",
+      "orgmast_numeric_id": 72,
+      "name": "Ghana",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "GHS",
+      "latitude": 7.946527,
+      "longitude": -1.023194
+    },
+    {
+      "country_id": "GI",
+      "orgmast_numeric_id": 73,
+      "name": "Gibraltar",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 36.137741,
+      "longitude": -5.345374
+    },
+    {
+      "country_id": "GL",
+      "orgmast_numeric_id": 74,
+      "name": "Greenland",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "DKK",
+      "latitude": 71.706936,
+      "longitude": -42.604303
+    },
+    {
+      "country_id": "GM",
+      "orgmast_numeric_id": 75,
+      "name": "Gambia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "GMD",
+      "latitude": 13.443182,
+      "longitude": -15.310139
+    },
+    {
+      "country_id": "GN",
+      "orgmast_numeric_id": 76,
+      "name": "Guinea",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "GNF",
+      "latitude": 9.945587,
+      "longitude": -9.696645
+    },
+    {
+      "country_id": "GP",
+      "orgmast_numeric_id": 77,
+      "name": "Guadeloupe",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "EUR",
+      "latitude": 16.995971,
+      "longitude": -62.067641
+    },
+    {
+      "country_id": "GQ",
+      "orgmast_numeric_id": 78,
+      "name": "Equatorial Guinea",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 1.650801,
+      "longitude": 10.267895
+    },
+    {
+      "country_id": "GR",
+      "orgmast_numeric_id": 79,
+      "name": "Greece",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 39.074208,
+      "longitude": 21.824312
+    },
+    {
+      "country_id": "GT",
+      "orgmast_numeric_id": 80,
+      "name": "Guatemala",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "GTQ",
+      "latitude": 15.783471,
+      "longitude": -90.230759
+    },
+    {
+      "country_id": "GU",
+      "orgmast_numeric_id": 81,
+      "name": "Guam",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "USD",
+      "latitude": 13.444304,
+      "longitude": 144.793731
+    },
+    {
+      "country_id": "GW",
+      "orgmast_numeric_id": 82,
+      "name": "Guinea-Bissau",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 11.803749,
+      "longitude": -15.180413
+    },
+    {
+      "country_id": "GY",
+      "orgmast_numeric_id": 83,
+      "name": "Guyana",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "GYD",
+      "latitude": 4.860416,
+      "longitude": -58.93018
+    },
+    {
+      "country_id": "HK",
+      "orgmast_numeric_id": 249,
+      "name": "Hong Kong Special Administrative Region (China)",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "HKD",
+      "latitude": 22.396428,
+      "longitude": 114.109497
+    },
+    {
+      "country_id": "HN",
+      "orgmast_numeric_id": 84,
+      "name": "Honduras",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "HNL",
+      "latitude": 15.199999,
+      "longitude": -86.241905
+    },
+    {
+      "country_id": "HR",
+      "orgmast_numeric_id": 85,
+      "name": "Croatia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "HRK",
+      "latitude": 45.1,
+      "longitude": 15.2
+    },
+    {
+      "country_id": "HT",
+      "orgmast_numeric_id": 86,
+      "name": "Haiti",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "HTG",
+      "latitude": 18.971187,
+      "longitude": -72.285215
+    },
+    {
+      "country_id": "HU",
+      "orgmast_numeric_id": 87,
+      "name": "Hungary",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "HUF",
+      "latitude": 47.162494,
+      "longitude": 19.503304
+    },
+    {
+      "country_id": "ID",
+      "orgmast_numeric_id": 88,
+      "name": "Indonesia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "IDR",
+      "latitude": -0.789275,
+      "longitude": 113.921327
+    },
+    {
+      "country_id": "IE",
+      "orgmast_numeric_id": 89,
+      "name": "Ireland",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 53.41291,
+      "longitude": -8.24389
+    },
+    {
+      "country_id": "IL",
+      "orgmast_numeric_id": 90,
+      "name": "Israel",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "ILS",
+      "latitude": 31.046051,
+      "longitude": 34.851612
+    },
+    {
+      "country_id": "IM",
+      "orgmast_numeric_id": 91,
+      "name": "Isle of Man",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "GBP",
+      "latitude": 54.236107,
+      "longitude": -4.548056
+    },
+    {
+      "country_id": "IN",
+      "orgmast_numeric_id": 92,
+      "name": "India",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "INR",
+      "latitude": 20.593684,
+      "longitude": 78.96288
+    },
+    {
+      "country_id": "IO",
+      "orgmast_numeric_id": 250,
+      "name": "British Indian Ocean Territory",
+      "full_name": "British Indian Ocean Territory",
+      "continent_code": "Oc",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "IQ",
+      "orgmast_numeric_id": 93,
+      "name": "Iraq",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "IQD",
+      "latitude": 33.223191,
+      "longitude": 43.679291
+    },
+    {
+      "country_id": "IR",
+      "orgmast_numeric_id": 94,
+      "name": "Iran (Islamic Republic of)",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "IRR",
+      "latitude": 32.427908,
+      "longitude": 53.688046
+    },
+    {
+      "country_id": "IS",
+      "orgmast_numeric_id": 95,
+      "name": "Iceland",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "ISK",
+      "latitude": 64.963051,
+      "longitude": -19.020835
+    },
+    {
+      "country_id": "IT",
+      "orgmast_numeric_id": 96,
+      "name": "Italy",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 41.87194,
+      "longitude": 12.56738
+    },
+    {
+      "country_id": "JE",
+      "orgmast_numeric_id": 253,
+      "name": "Jersey",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "GBP",
+      "latitude": 49.214439,
+      "longitude": -2.13125
+    },
+    {
+      "country_id": "JM",
+      "orgmast_numeric_id": 97,
+      "name": "Jamaica",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "JMD",
+      "latitude": 18.109581,
+      "longitude": -77.297508
+    },
+    {
+      "country_id": "JO",
+      "orgmast_numeric_id": 98,
+      "name": "Jordan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "JOD",
+      "latitude": 30.585164,
+      "longitude": 36.238414
+    },
+    {
+      "country_id": "JP",
+      "orgmast_numeric_id": 99,
+      "name": "Japan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "JPY",
+      "latitude": 36.204824,
+      "longitude": 138.252924
+    },
+    {
+      "country_id": "JT",
+      "orgmast_numeric_id": 100,
+      "name": "Johnston Island",
+      "full_name": "Johnston Island",
+      "continent_code": "Oc",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "KE",
+      "orgmast_numeric_id": 101,
+      "name": "Kenya",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "KES",
+      "latitude": -0.023559,
+      "longitude": 37.906193
+    },
+    {
+      "country_id": "KG",
+      "orgmast_numeric_id": 102,
+      "name": "Kyrgyzstan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "KGS",
+      "latitude": 41.20438,
+      "longitude": 74.766098
+    },
+    {
+      "country_id": "KH",
+      "orgmast_numeric_id": 103,
+      "name": "Cambodia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "KHR",
+      "latitude": 12.565679,
+      "longitude": 104.990963
+    },
+    {
+      "country_id": "KI",
+      "orgmast_numeric_id": 104,
+      "name": "Kiribati",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "AUD",
+      "latitude": -3.370417,
+      "longitude": -168.734039
+    },
+    {
+      "country_id": "KM",
+      "orgmast_numeric_id": 105,
+      "name": "Comoros",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "KMF",
+      "latitude": -11.875001,
+      "longitude": 43.872219
+    },
+    {
+      "country_id": "KN",
+      "orgmast_numeric_id": 106,
+      "name": "Saint Kitts and Nevis",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 17.357822,
+      "longitude": -62.782998
+    },
+    {
+      "country_id": "KP",
+      "orgmast_numeric_id": 254,
+      "name": "Korea, Democratic People's Republic of",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "KPW",
+      "latitude": 40.339852,
+      "longitude": 127.510093
+    },
+    {
+      "country_id": "KR",
+      "orgmast_numeric_id": 107,
+      "name": "Korea, Republic of",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "KRW",
+      "latitude": 35.907757,
+      "longitude": 127.766922
+    },
+    {
+      "country_id": "KW",
+      "orgmast_numeric_id": 108,
+      "name": "Kuwait",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "KWD",
+      "latitude": 29.31166,
+      "longitude": 47.481766
+    },
+    {
+      "country_id": "KY",
+      "orgmast_numeric_id": 109,
+      "name": "Cayman Islands",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "KYD",
+      "latitude": 19.513469,
+      "longitude": -80.566956
+    },
+    {
+      "country_id": "KZ",
+      "orgmast_numeric_id": 110,
+      "name": "Kazakhstan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "KZT",
+      "latitude": 48.019573,
+      "longitude": 66.923684
+    },
+    {
+      "country_id": "LA",
+      "orgmast_numeric_id": 111,
+      "name": "Lao People's Democratic Republic",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "LAK",
+      "latitude": 19.85627,
+      "longitude": 102.495496
+    },
+    {
+      "country_id": "LB",
+      "orgmast_numeric_id": 112,
+      "name": "Lebanon",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "LBP",
+      "latitude": 33.854721,
+      "longitude": 35.862285
+    },
+    {
+      "country_id": "LC",
+      "orgmast_numeric_id": 113,
+      "name": "Saint Lucia",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 13.909444,
+      "longitude": -60.978893
+    },
+    {
+      "country_id": "LI",
+      "orgmast_numeric_id": 114,
+      "name": "Liechtenstein",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "CHF",
+      "latitude": 47.166,
+      "longitude": 9.555373
+    },
+    {
+      "country_id": "LK",
+      "orgmast_numeric_id": 115,
+      "name": "Sri Lanka",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "LKR",
+      "latitude": 7.873054,
+      "longitude": 80.771797
+    },
+    {
+      "country_id": "LR",
+      "orgmast_numeric_id": 116,
+      "name": "Liberia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "LRD",
+      "latitude": 6.428055,
+      "longitude": -9.429499
+    },
+    {
+      "country_id": "LS",
+      "orgmast_numeric_id": 117,
+      "name": "Lesotho",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "LSL",
+      "latitude": -29.609988,
+      "longitude": 28.233608
+    },
+    {
+      "country_id": "LT",
+      "orgmast_numeric_id": 118,
+      "name": "Lithuania",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 55.169438,
+      "longitude": 23.881275
+    },
+    {
+      "country_id": "LU",
+      "orgmast_numeric_id": 119,
+      "name": "Luxembourg",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 49.815273,
+      "longitude": 6.129583
+    },
+    {
+      "country_id": "LV",
+      "orgmast_numeric_id": 120,
+      "name": "Latvia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 56.879635,
+      "longitude": 24.603189
+    },
+    {
+      "country_id": "LY",
+      "orgmast_numeric_id": 256,
+      "name": "Libya",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "LYD",
+      "latitude": 26.3351,
+      "longitude": 17.228331
+    },
+    {
+      "country_id": "MA",
+      "orgmast_numeric_id": 121,
+      "name": "Morocco",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MAD",
+      "latitude": 31.791702,
+      "longitude": -7.09262
+    },
+    {
+      "country_id": "MC",
+      "orgmast_numeric_id": 122,
+      "name": "Monaco",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 43.750298,
+      "longitude": 7.412841
+    },
+    {
+      "country_id": "MD",
+      "orgmast_numeric_id": 123,
+      "name": "Moldova, Republic of",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "MDL",
+      "latitude": 47.411631,
+      "longitude": 28.369885
+    },
+    {
+      "country_id": "ME",
+      "orgmast_numeric_id": 124,
+      "name": "Montenegro",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 42.708678,
+      "longitude": 19.37439
+    },
+    {
+      "country_id": "MF",
+      "orgmast_numeric_id": 125,
+      "name": "Saint Martin (French Part)",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "EUR",
+      "latitude": 18.0858547,
+      "longitude": -63.0618597
+    },
+    {
+      "country_id": "MG",
+      "orgmast_numeric_id": 126,
+      "name": "Madagascar",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MGA",
+      "latitude": -18.766947,
+      "longitude": 46.869107
+    },
+    {
+      "country_id": "MH",
+      "orgmast_numeric_id": 127,
+      "name": "Marshall Islands",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "USD",
+      "latitude": 7.131474,
+      "longitude": 171.184478
+    },
+    {
+      "country_id": "MI",
+      "orgmast_numeric_id": 128,
+      "name": "Midway Islands",
+      "full_name": "Midway Islands",
+      "continent_code": "Oc",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "MK",
+      "orgmast_numeric_id": 258,
+      "name": "Macedonia, The Former Yugoslav Republic of",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "MKD",
+      "latitude": 41.608635,
+      "longitude": 21.745275
+    },
+    {
+      "country_id": "ML",
+      "orgmast_numeric_id": 129,
+      "name": "Mali",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 17.570692,
+      "longitude": -3.996166
+    },
+    {
+      "country_id": "MM",
+      "orgmast_numeric_id": 130,
+      "name": "Myanmar",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "MMK",
+      "latitude": 21.913965,
+      "longitude": 95.956223
+    },
+    {
+      "country_id": "MN",
+      "orgmast_numeric_id": 131,
+      "name": "Mongolia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "MNT",
+      "latitude": 46.862496,
+      "longitude": 103.846656
+    },
+    {
+      "country_id": "MO",
+      "orgmast_numeric_id": 260,
+      "name": "Macao Special Administrative Region (China)",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "MOP",
+      "latitude": 22.198745,
+      "longitude": 113.543873
+    },
+    {
+      "country_id": "MP",
+      "orgmast_numeric_id": 132,
+      "name": "Northern Mariana Islands",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "USD",
+      "latitude": 17.33083,
+      "longitude": 145.38469
+    },
+    {
+      "country_id": "MQ",
+      "orgmast_numeric_id": 133,
+      "name": "Martinique",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "EUR",
+      "latitude": 14.641528,
+      "longitude": -61.024174
+    },
+    {
+      "country_id": "MR",
+      "orgmast_numeric_id": 134,
+      "name": "Mauritania",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MRO",
+      "latitude": 21.00789,
+      "longitude": -10.940835
+    },
+    {
+      "country_id": "MS",
+      "orgmast_numeric_id": 135,
+      "name": "Montserrat",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 16.742498,
+      "longitude": -62.187366
+    },
+    {
+      "country_id": "MT",
+      "orgmast_numeric_id": 136,
+      "name": "Malta",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 35.937496,
+      "longitude": 14.375416
+    },
+    {
+      "country_id": "MU",
+      "orgmast_numeric_id": 137,
+      "name": "Mauritius",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MUR",
+      "latitude": -20.348404,
+      "longitude": 57.552152
+    },
+    {
+      "country_id": "MV",
+      "orgmast_numeric_id": 138,
+      "name": "Maldives",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "MVR",
+      "latitude": 3.202778,
+      "longitude": 73.22068
+    },
+    {
+      "country_id": "MW",
+      "orgmast_numeric_id": 139,
+      "name": "Malawi",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MWK",
+      "latitude": -13.254308,
+      "longitude": 34.301525
+    },
+    {
+      "country_id": "MX",
+      "orgmast_numeric_id": 140,
+      "name": "Mexico",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "MXN",
+      "latitude": 23.634501,
+      "longitude": -102.552784
+    },
+    {
+      "country_id": "MY",
+      "orgmast_numeric_id": 141,
+      "name": "Malaysia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "MYR",
+      "latitude": 4.210484,
+      "longitude": 101.975766
+    },
+    {
+      "country_id": "MZ",
+      "orgmast_numeric_id": 142,
+      "name": "Mozambique",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "MZN",
+      "latitude": -18.665695,
+      "longitude": 35.529562
+    },
+    {
+      "country_id": "NA",
+      "orgmast_numeric_id": 143,
+      "name": "Namibia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "NAD",
+      "latitude": -22.95764,
+      "longitude": 18.49041
+    },
+    {
+      "country_id": "NC",
+      "orgmast_numeric_id": 144,
+      "name": "New Caledonia",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "XPF",
+      "latitude": -20.904305,
+      "longitude": 165.618042
+    },
+    {
+      "country_id": "NE",
+      "orgmast_numeric_id": 145,
+      "name": "Niger",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 17.607789,
+      "longitude": 8.081666
+    },
+    {
+      "country_id": "NF",
+      "orgmast_numeric_id": 146,
+      "name": "Norfolk Island",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "AUD",
+      "latitude": -29.040835,
+      "longitude": 167.954712
+    },
+    {
+      "country_id": "NG",
+      "orgmast_numeric_id": 147,
+      "name": "Nigeria",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "NGN",
+      "latitude": 9.081999,
+      "longitude": 8.675277
+    },
+    {
+      "country_id": "NI",
+      "orgmast_numeric_id": 148,
+      "name": "Nicaragua",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "NIO",
+      "latitude": 12.865416,
+      "longitude": -85.207229
+    },
+    {
+      "country_id": "NL",
+      "orgmast_numeric_id": 149,
+      "name": "Netherlands",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 52.132633,
+      "longitude": 5.291266
+    },
+    {
+      "country_id": "NO",
+      "orgmast_numeric_id": 150,
+      "name": "Norway",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "NOK",
+      "latitude": 60.472024,
+      "longitude": 8.468946
+    },
+    {
+      "country_id": "NP",
+      "orgmast_numeric_id": 151,
+      "name": "Nepal",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "NPR",
+      "latitude": 28.394857,
+      "longitude": 84.124008
+    },
+    {
+      "country_id": "NR",
+      "orgmast_numeric_id": 152,
+      "name": "Nauru",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "AUD",
+      "latitude": -0.522778,
+      "longitude": 166.931503
+    },
+    {
+      "country_id": "NU",
+      "orgmast_numeric_id": 153,
+      "name": "Niue",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "NZD",
+      "latitude": -19.054445,
+      "longitude": -169.867233
+    },
+    {
+      "country_id": "NZ",
+      "orgmast_numeric_id": 154,
+      "name": "New Zealand",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "NZD",
+      "latitude": -40.900557,
+      "longitude": 174.885971
+    },
+    {
+      "country_id": "OM",
+      "orgmast_numeric_id": 155,
+      "name": "Oman",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "OMR",
+      "latitude": 21.512583,
+      "longitude": 55.923255
+    },
+    {
+      "country_id": "PA",
+      "orgmast_numeric_id": 156,
+      "name": "Panama",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "PAB",
+      "latitude": 8.537981,
+      "longitude": -80.782127
+    },
+    {
+      "country_id": "PC",
+      "orgmast_numeric_id": 157,
+      "name": "Pacific Islands",
+      "full_name": "Pacific Islands",
+      "continent_code": "Oc",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "PE",
+      "orgmast_numeric_id": 158,
+      "name": "Peru",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "PEN",
+      "latitude": -9.189967,
+      "longitude": -75.015152
+    },
+    {
+      "country_id": "PF",
+      "orgmast_numeric_id": 159,
+      "name": "French Polynesia",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "XPF",
+      "latitude": -17.679742,
+      "longitude": -149.406843
+    },
+    {
+      "country_id": "PG",
+      "orgmast_numeric_id": 160,
+      "name": "Papua New Guinea",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "PGK",
+      "latitude": -6.314993,
+      "longitude": 143.95555
+    },
+    {
+      "country_id": "PH",
+      "orgmast_numeric_id": 161,
+      "name": "Philippines",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "PHP",
+      "latitude": 12.879721,
+      "longitude": 121.774017
+    },
+    {
+      "country_id": "PK",
+      "orgmast_numeric_id": 162,
+      "name": "Pakistan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "PKR",
+      "latitude": 30.375321,
+      "longitude": 69.345116
+    },
+    {
+      "country_id": "PL",
+      "orgmast_numeric_id": 163,
+      "name": "Poland",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "PLN",
+      "latitude": 51.919438,
+      "longitude": 19.145136
+    },
+    {
+      "country_id": "PM",
+      "orgmast_numeric_id": 164,
+      "name": "Saint Pierre and Miquelon",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "EUR",
+      "latitude": 46.941936,
+      "longitude": -56.27111
+    },
+    {
+      "country_id": "PN",
+      "orgmast_numeric_id": 165,
+      "name": "Pitcairn",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "NZD",
+      "latitude": -24.703615,
+      "longitude": -127.439308
+    },
+    {
+      "country_id": "PR",
+      "orgmast_numeric_id": 166,
+      "name": "Puerto Rico",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "USD",
+      "latitude": 18.220833,
+      "longitude": -66.590149
+    },
+    {
+      "country_id": "PS",
+      "orgmast_numeric_id": 264,
+      "name": "Palestine, State of",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "??",
+      "latitude": 31.952162,
+      "longitude": 35.233154
+    },
+    {
+      "country_id": "PT",
+      "orgmast_numeric_id": 167,
+      "name": "Portugal",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 39.399872,
+      "longitude": -8.224454
+    },
+    {
+      "country_id": "PW",
+      "orgmast_numeric_id": 168,
+      "name": "Palau",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "USD",
+      "latitude": 7.51498,
+      "longitude": 134.58252
+    },
+    {
+      "country_id": "PY",
+      "orgmast_numeric_id": 169,
+      "name": "Paraguay",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "PYG",
+      "latitude": -23.442503,
+      "longitude": -58.443832
+    },
+    {
+      "country_id": "QA",
+      "orgmast_numeric_id": 170,
+      "name": "Qatar",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "QAR",
+      "latitude": 25.354826,
+      "longitude": 51.183884
+    },
+    {
+      "country_id": "RE",
+      "orgmast_numeric_id": 171,
+      "name": "Reunion",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "EUR",
+      "latitude": -21.115141,
+      "longitude": 55.536384
+    },
+    {
+      "country_id": "RO",
+      "orgmast_numeric_id": 172,
+      "name": "Romania",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "RON",
+      "latitude": 45.943161,
+      "longitude": 24.96676
+    },
+    {
+      "country_id": "RS",
+      "orgmast_numeric_id": 173,
+      "name": "Serbia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "RSD",
+      "latitude": 44.016521,
+      "longitude": 21.005859
+    },
+    {
+      "country_id": "RU",
+      "orgmast_numeric_id": 174,
+      "name": "Russian Federation",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "RUB",
+      "latitude": 61.52401,
+      "longitude": 105.318756
+    },
+    {
+      "country_id": "RW",
+      "orgmast_numeric_id": 175,
+      "name": "Rwanda",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "RWF",
+      "latitude": -1.940278,
+      "longitude": 29.873888
+    },
+    {
+      "country_id": "SA",
+      "orgmast_numeric_id": 176,
+      "name": "Saudi Arabia",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "SAR",
+      "latitude": 23.885942,
+      "longitude": 45.079162
+    },
+    {
+      "country_id": "SB",
+      "orgmast_numeric_id": 177,
+      "name": "Solomon Islands",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "SBD",
+      "latitude": -9.64571,
+      "longitude": 160.156194
+    },
+    {
+      "country_id": "SC",
+      "orgmast_numeric_id": 178,
+      "name": "Seychelles",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SCR",
+      "latitude": -4.679574,
+      "longitude": 55.491977
+    },
+    {
+      "country_id": "SD",
+      "orgmast_numeric_id": 179,
+      "name": "Sudan",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SDG",
+      "latitude": 12.862807,
+      "longitude": 30.217636
+    },
+    {
+      "country_id": "SE",
+      "orgmast_numeric_id": 180,
+      "name": "Sweden",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "SEK",
+      "latitude": 60.128161,
+      "longitude": 18.643501
+    },
+    {
+      "country_id": "SG",
+      "orgmast_numeric_id": 181,
+      "name": "Singapore",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "SGD",
+      "latitude": 1.352083,
+      "longitude": 103.819836
+    },
+    {
+      "country_id": "SH",
+      "orgmast_numeric_id": 182,
+      "name": "Saint Helena",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SHP",
+      "latitude": -24.143474,
+      "longitude": -10.030696
+    },
+    {
+      "country_id": "SI",
+      "orgmast_numeric_id": 183,
+      "name": "Slovenia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 46.151241,
+      "longitude": 14.995463
+    },
+    {
+      "country_id": "SJ",
+      "orgmast_numeric_id": 184,
+      "name": "Svalbard and Jan Mayen Islands",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "NOK",
+      "latitude": 77.553604,
+      "longitude": 23.670272
+    },
+    {
+      "country_id": "SK",
+      "orgmast_numeric_id": 185,
+      "name": "Slovakia",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 48.669026,
+      "longitude": 19.699024
+    },
+    {
+      "country_id": "SL",
+      "orgmast_numeric_id": 186,
+      "name": "Sierra Leone",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SLL",
+      "latitude": 8.460555,
+      "longitude": -11.779889
+    },
+    {
+      "country_id": "SM",
+      "orgmast_numeric_id": 187,
+      "name": "San Marino",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 43.94236,
+      "longitude": 12.457777
+    },
+    {
+      "country_id": "SN",
+      "orgmast_numeric_id": 188,
+      "name": "Senegal",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 14.497401,
+      "longitude": -14.452362
+    },
+    {
+      "country_id": "SO",
+      "orgmast_numeric_id": 189,
+      "name": "Somalia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SOS",
+      "latitude": 5.152149,
+      "longitude": 46.199616
+    },
+    {
+      "country_id": "SR",
+      "orgmast_numeric_id": 190,
+      "name": "Suriname",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "SRD",
+      "latitude": 3.919305,
+      "longitude": -56.027783
+    },
+    {
+      "country_id": "SS",
+      "orgmast_numeric_id": 191,
+      "name": "South Sudan",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SSP",
+      "latitude": 6.8769919,
+      "longitude": 31.3069788
+    },
+    {
+      "country_id": "ST",
+      "orgmast_numeric_id": 192,
+      "name": "Sao Tome and Principe",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "STD",
+      "latitude": 0.18636,
+      "longitude": 6.613081
+    },
+    {
+      "country_id": "SV",
+      "orgmast_numeric_id": 193,
+      "name": "El Salvador",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "USD",
+      "latitude": 13.794185,
+      "longitude": -88.89653
+    },
+    {
+      "country_id": "SX",
+      "orgmast_numeric_id": 194,
+      "name": "Sint Maarten (Dutch Part)",
+      "full_name": "Sint Maarten (Dutch Part)",
+      "continent_code": "NA",
+      "currency_code": "ANG",
+      "latitude": 18.034719,
+      "longitude": -63.068111
+    },
+    {
+      "country_id": "SY",
+      "orgmast_numeric_id": 195,
+      "name": "Syrian Arab Republic",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "SYP",
+      "latitude": 34.802075,
+      "longitude": 38.996815
+    },
+    {
+      "country_id": "SZ",
+      "orgmast_numeric_id": 266,
+      "name": "Eswatini (formerly Swaziland)",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "SZL",
+      "latitude": -26.522503,
+      "longitude": 31.465866
+    },
+    {
+      "country_id": "TC",
+      "orgmast_numeric_id": 196,
+      "name": "Turks and Caicos Islands",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "USD",
+      "latitude": 21.694025,
+      "longitude": -71.797928
+    },
+    {
+      "country_id": "TD",
+      "orgmast_numeric_id": 197,
+      "name": "Chad",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 15.454166,
+      "longitude": 18.732207
+    },
+    {
+      "country_id": "TG",
+      "orgmast_numeric_id": 198,
+      "name": "Togo",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "XOF",
+      "latitude": 8.619543,
+      "longitude": 0.824782
+    },
+    {
+      "country_id": "TH",
+      "orgmast_numeric_id": 199,
+      "name": "Thailand",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "THB",
+      "latitude": 15.870032,
+      "longitude": 100.992541
+    },
+    {
+      "country_id": "TJ",
+      "orgmast_numeric_id": 200,
+      "name": "Tajikistan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "TJS",
+      "latitude": 38.861034,
+      "longitude": 71.276093
+    },
+    {
+      "country_id": "TK",
+      "orgmast_numeric_id": 201,
+      "name": "Tokelau",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "NZD",
+      "latitude": -8.967363,
+      "longitude": -171.855881
+    },
+    {
+      "country_id": "TL",
+      "orgmast_numeric_id": 268,
+      "name": "Timor-Leste",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "USD",
+      "latitude": -8.874217,
+      "longitude": 125.727539
+    },
+    {
+      "country_id": "TM",
+      "orgmast_numeric_id": 202,
+      "name": "Turkmenistan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "TMT",
+      "latitude": 38.969719,
+      "longitude": 59.556278
+    },
+    {
+      "country_id": "TN",
+      "orgmast_numeric_id": 203,
+      "name": "Tunisia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "TND",
+      "latitude": 33.886917,
+      "longitude": 9.537499
+    },
+    {
+      "country_id": "TO",
+      "orgmast_numeric_id": 204,
+      "name": "Tonga",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "TOP",
+      "latitude": -21.178986,
+      "longitude": -175.198242
+    },
+    {
+      "country_id": "TR",
+      "orgmast_numeric_id": 205,
+      "name": "Turkey",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "TRY",
+      "latitude": 38.963745,
+      "longitude": 35.243322
+    },
+    {
+      "country_id": "TT",
+      "orgmast_numeric_id": 206,
+      "name": "Trinidad and Tobago",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "TTD",
+      "latitude": 10.691803,
+      "longitude": -61.222503
+    },
+    {
+      "country_id": "TV",
+      "orgmast_numeric_id": 207,
+      "name": "Tuvalu",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "AUD",
+      "latitude": -7.109535,
+      "longitude": 177.64933
+    },
+    {
+      "country_id": "TW",
+      "orgmast_numeric_id": 208,
+      "name": "Taiwan (China)",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "TWD",
+      "latitude": 23.69781,
+      "longitude": 120.960515
+    },
+    {
+      "country_id": "TZ",
+      "orgmast_numeric_id": 209,
+      "name": "Tanzania, United Republic of",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "TZS",
+      "latitude": -6.369028,
+      "longitude": 34.888822
+    },
+    {
+      "country_id": "UA",
+      "orgmast_numeric_id": 210,
+      "name": "Ukraine",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "UAH",
+      "latitude": 48.379433,
+      "longitude": 31.16558
+    },
+    {
+      "country_id": "UG",
+      "orgmast_numeric_id": 211,
+      "name": "Uganda",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "UGX",
+      "latitude": 1.373333,
+      "longitude": 32.290275
+    },
+    {
+      "country_id": "US",
+      "orgmast_numeric_id": 269,
+      "name": "United States of America",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "USD",
+      "latitude": 37.09024,
+      "longitude": -95.712891
+    },
+    {
+      "country_id": "UY",
+      "orgmast_numeric_id": 212,
+      "name": "Uruguay",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "UYU",
+      "latitude": -32.522779,
+      "longitude": -55.765835
+    },
+    {
+      "country_id": "UZ",
+      "orgmast_numeric_id": 213,
+      "name": "Uzbekistan",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "UZS",
+      "latitude": 41.377491,
+      "longitude": 64.585262
+    },
+    {
+      "country_id": "VA",
+      "orgmast_numeric_id": 214,
+      "name": "Holy See",
+      "full_name": null,
+      "continent_code": "Eur",
+      "currency_code": "EUR",
+      "latitude": 41.902916,
+      "longitude": 12.453389
+    },
+    {
+      "country_id": "VC",
+      "orgmast_numeric_id": 215,
+      "name": "Saint Vincent and the Grenadines",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "XCD",
+      "latitude": 12.984305,
+      "longitude": -61.287228
+    },
+    {
+      "country_id": "VE",
+      "orgmast_numeric_id": 271,
+      "name": "Venezuela (Bolivarian Republic of)",
+      "full_name": null,
+      "continent_code": "SA",
+      "currency_code": "VEF",
+      "latitude": 6.42375,
+      "longitude": -66.58973
+    },
+    {
+      "country_id": "VG",
+      "orgmast_numeric_id": 216,
+      "name": "British Virgin Islands",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "USD",
+      "latitude": 18.420695,
+      "longitude": -64.639968
+    },
+    {
+      "country_id": "VI",
+      "orgmast_numeric_id": 217,
+      "name": "United States Virgin Islands",
+      "full_name": null,
+      "continent_code": "NA",
+      "currency_code": "USD",
+      "latitude": 18.335765,
+      "longitude": -64.896335
+    },
+    {
+      "country_id": "VN",
+      "orgmast_numeric_id": 218,
+      "name": "Viet Nam",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "VND",
+      "latitude": 14.058324,
+      "longitude": 108.277199
+    },
+    {
+      "country_id": "VU",
+      "orgmast_numeric_id": 219,
+      "name": "Vanuatu",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "VUV",
+      "latitude": -15.376706,
+      "longitude": 166.959158
+    },
+    {
+      "country_id": "WF",
+      "orgmast_numeric_id": 220,
+      "name": "Wallis and Futuna Islands",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "XPF",
+      "latitude": -13.768752,
+      "longitude": -177.156097
+    },
+    {
+      "country_id": "WK",
+      "orgmast_numeric_id": 221,
+      "name": "Wake Island",
+      "full_name": "Wake Island",
+      "continent_code": "Oc",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "WS",
+      "orgmast_numeric_id": 222,
+      "name": "Samoa",
+      "full_name": null,
+      "continent_code": "Oc",
+      "currency_code": "WST",
+      "latitude": -13.759029,
+      "longitude": -172.104629
+    },
+    {
+      "country_id": "XN",
+      "orgmast_numeric_id": 223,
+      "name": "North Cyprus",
+      "full_name": null,
+      "continent_code": "AS",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "YE",
+      "orgmast_numeric_id": 224,
+      "name": "Yemen",
+      "full_name": null,
+      "continent_code": "As",
+      "currency_code": "YER",
+      "latitude": 15.552727,
+      "longitude": 48.516388
+    },
+    {
+      "country_id": "YT",
+      "orgmast_numeric_id": 225,
+      "name": "Mayotte",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "EUR",
+      "latitude": -12.8275,
+      "longitude": 45.166244
+    },
+    {
+      "country_id": "YU",
+      "orgmast_numeric_id": 226,
+      "name": "Yugoslavia",
+      "full_name": "Yugoslavia",
+      "continent_code": "Eur",
+      "currency_code": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "country_id": "ZA",
+      "orgmast_numeric_id": 227,
+      "name": "South Africa",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "ZAR",
+      "latitude": -30.559482,
+      "longitude": 22.937506
+    },
+    {
+      "country_id": "ZM",
+      "orgmast_numeric_id": 228,
+      "name": "Zambia",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "ZMW",
+      "latitude": -13.133897,
+      "longitude": 27.849332
+    },
+    {
+      "country_id": "ZW",
+      "orgmast_numeric_id": 229,
+      "name": "Zimbabwe",
+      "full_name": null,
+      "continent_code": "Afr",
+      "currency_code": "USD",
+      "latitude": -19.015438,
+      "longitude": 29.154857
+    }
+  ]
+}

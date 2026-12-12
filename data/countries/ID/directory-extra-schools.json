@@ -1,0 +1,29 @@
+{
+  "source": "adventist_organizational_directory",
+  "snapshot_date": "2026-12-13",
+  "count": 1,
+  "schools": [
+    {
+      "directory_entity_id": "53521",
+      "orgmast_code": "ATEUSD",
+      "name": "Seventh-day Adventist Tincep",
+      "school_level": "SD",
+      "entity_subtype": "sd",
+      "is_boarding": 0,
+      "parent_structure_id": 13412,
+      "region_id": "sulawesi-utara/kabupaten-minahasa",
+      "province": "Sulawesi Utara",
+      "regency_city": "Kabupaten Minahasa",
+      "locality_village": "Tondano, North Sulawesi",
+      "street_address": "jaga III desa Tincep kec. Sonder, Tondano, North Sulawesi, Indonesia",
+      "postal_code": null,
+      "latitude": 1.25379,
+      "longitude": 124.7963,
+      "coord_precision": "directory_single",
+      "shared_coord_count": 1,
+      "website_url": null,
+      "directory_url": "https://www.adventistdirectory.org/ViewEntity.aspx?EntityID=53521",
+      "last_verified_at": "2016-03-29T15:00:00.000Z"
+    }
+  ]
+}

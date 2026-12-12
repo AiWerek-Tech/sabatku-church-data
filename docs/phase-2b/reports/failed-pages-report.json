@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-12T13:00:00.000Z",
+  "phase": "2B",
+  "total_failed": 6,
+  "failed_requests": [
+    {
+      "label": "page0_C",
+      "url": "https://www.adventistdirectory.org/default.aspx?CtryCode=ID&EntityType=C&PageIndex=0&StateProv=&page=searchresults",
+      "http_status": 403,
+      "error_type": "CLOUDFLARE_MANAGED_CHALLENGE",
+      "page_title": "Just a moment...",
+      "action_taken": "STOPPED_NO_BYPASS"
+    },
+    {
+      "label": "page0_CCH",
+      "url": "https://www.adventistdirectory.org/default.aspx?CtryCode=ID&EntityType=CCH&PageIndex=0&StateProv=&page=searchresults",
+      "http_status": 403,
+      "error_type": "CLOUDFLARE_MANAGED_CHALLENGE",
+      "page_title": "Just a moment...",
+      "action_taken": "STOPPED_NO_BYPASS"
+    },
+    {
+      "label": "page89_C",
+      "url": "https://www.adventistdirectory.org/default.aspx?CtryCode=ID&EntityType=C&PageIndex=89&StateProv=&page=searchresults",
+      "http_status": 403,
+      "error_type": "CLOUDFLARE_MANAGED_CHALLENGE",
+      "page_title": "Just a moment...",
+      "action_taken": "STOPPED_NO_BYPASS"
+    },
+    {
+      "label": "irjm_sub",
+      "url": "https://www.adventistdirectory.org/ViewAdmFieldSubEntities.aspx?AdmFieldID=IRJM&EntityType=c",
+      "http_status": 403,
+      "error_type": "CLOUDFLARE_MANAGED_CHALLENGE",
+      "page_title": "Just a moment...",
+      "action_taken": "STOPPED_NO_BYPASS"
+    },
+    {
+      "label": "sogokmo_detail",
+      "url": "https://www.adventistdirectory.org/ViewEntity.aspx?EntityID=149019",
+      "http_status": 403,
+      "error_type": "CLOUDFLARE_MANAGED_CHALLENGE",
+      "page_title": "Just a moment...",
+      "action_taken": "STOPPED_NO_BYPASS"
+    },
+    {
+      "label": "orgmast_api_sogokmo_149019",
+      "url": "https://orgmast.adventist.info/api/orgmast/entity-lookup/149019",
+      "http_status": 403,
+      "error_type": "ASTR_AUTH_REQUIRED_ACMS",
+      "response_code": "You do not have access to this entity {id}.",
+      "action_taken": "LOGGED_REQUIRES_ASTR_TOKEN"
+    }
+  ]
+}

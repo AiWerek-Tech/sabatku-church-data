@@ -1,0 +1,5223 @@
+{
+  "source": "orgmast_yearbook",
+  "period_id": 2026412,
+  "generated_at": "2026-12-12T20:51:56.008Z",
+  "count": 90,
+  "entities": [
+    {
+      "entity_id": "yb:8e6aa73d-bb77-4a8f-a71b-600108d2c4f2",
+      "entity_category": "health",
+      "entity_subtype": "aviation",
+      "orgmast_type_code": "MCA",
+      "name": "Adventist Aviation Indonesia",
+      "name_official": "Adventist Aviation Indonesia",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "8e6aa73d-bb77-4a8f-a71b-600108d2c4f2"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1AE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:ba46ec86-cee4-4459-80c3-f42b2a5f5267",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai dan Rumah Bersalin Advent Naikoten Kupang",
+      "name_official": "Balai and Rumah Bersalin Advent Naikoten Kupang",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "ba46ec86-cee4-4459-80c3-f42b2a5f5267"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BI"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "Balai and Rumah Bersalin Advent Naikoten Kupang",
+          "alias_type": "official_en"
+        },
+        {
+          "alias_name": "Balai and Rumah Bersalin Advent Naikoten Kupang",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4c084710-6bb2-4ffe-a1fe-8c6d34c84427",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Ambon",
+      "name_official": "Balai Pengobatan Advent Ambon",
+      "parent_org_id": "org:13398",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4c084710-6bb2-4ffe-a1fe-8c6d34c84427"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATEMBA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:a7ea2a09-11e2-4eec-b256-afcfe73ef163",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Banjarmasin",
+      "name_official": "Balai Pengobatan Advent Banjarmasin",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "a7ea2a09-11e2-4eec-b256-afcfe73ef163"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:216fbb61-47bf-46cd-8695-3a060182bda0",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Loa Janan",
+      "name_official": "Balai Pengobatan Advent Loa Janan",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "216fbb61-47bf-46cd-8695-3a060182bda0"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BJ"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b213d261-7bbf-4668-b325-50e294c63459",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Lubuk Linggau",
+      "name_official": "Balai Pengobatan Advent Lubuk Linggau",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b213d261-7bbf-4668-b325-50e294c63459"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1BC"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:60fca563-af72-43a5-81f8-33d00e75b40c",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Manado",
+      "name_official": "Balai Pengobatan Advent Manado",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "60fca563-af72-43a5-81f8-33d00e75b40c"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1BB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:ecfa46e1-e035-4394-b563-f2613b58dabd",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Mentok Bangka",
+      "name_official": "Balai Pengobatan Advent Mentok Bangka",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "ecfa46e1-e035-4394-b563-f2613b58dabd"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1BD"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:2de43de9-5add-4981-86e8-4a2032d371d9",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent Ponain",
+      "name_official": "Balai Pengobatan Advent Ponain",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "2de43de9-5add-4981-86e8-4a2032d371d9"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BN"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:718a5c1f-9e35-47c4-be06-99ab982df191",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Balai Pengobatan Advent UNAI",
+      "name_official": "Balai Pengobatan Advent UNAI",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "718a5c1f-9e35-47c4-be06-99ab982df191"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BQ"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:1c58b3d2-1479-4995-ada3-cb6d3c71422c",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Klinik Advent Padang Sidempuan",
+      "name_official": "Padang Sidempuan Adventist Clinic",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "1c58b3d2-1479-4995-ada3-cb6d3c71422c"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1PB"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "Padang Sidempuan Adventist Clinic",
+          "alias_type": "official_en"
+        },
+        {
+          "alias_name": "Padang Sidempuan Adventist Clinic",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:03e1c23c-f7e9-4172-b48a-44c9feac29de",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Klinik Pratama Advent",
+      "name_official": "Pratama Adventist Clinic",
+      "parent_org_id": "org:13132",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "03e1c23c-f7e9-4172-b48a-44c9feac29de"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWJKL"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "Pratama Adventist Clinic",
+          "alias_type": "official_en"
+        },
+        {
+          "alias_name": "Pratama Adventist Clinic",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:6ca1336f-aa93-4635-a88b-802c9fe22f05",
+      "entity_category": "health",
+      "entity_subtype": "clinic",
+      "orgmast_type_code": "MC",
+      "name": "Klinik Pratama Advent Pontianak",
+      "name_official": "Pontianak Pratama Adventist Clinic",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "6ca1336f-aa93-4635-a88b-802c9fe22f05"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BO"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "Pontianak Pratama Adventist Clinic",
+          "alias_type": "official_en"
+        },
+        {
+          "alias_name": "Pontianak Pratama Adventist Clinic",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4ab859c7-147c-4e0d-85b7-b0861daeabdd",
+      "entity_category": "health",
+      "entity_subtype": "hospital",
+      "orgmast_type_code": "MH",
+      "name": "Rumah Sakit Advent Bandar Lampung",
+      "name_official": "Bandar Lampung Adventist Hospital",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "lampung/kota-bandar-lampung",
+      "province": "Lampung",
+      "regency_city": "Kota Bandar Lampung",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4ab859c7-147c-4e0d-85b7-b0861daeabdd"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1BB"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "RSABL",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Bandar Lampung Adventist Hospital",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Bandar Lampung Adventist Hospital",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4d0257ca-5a0d-47e5-a8ab-fd68b503f68b",
+      "entity_category": "health",
+      "entity_subtype": "hospital",
+      "orgmast_type_code": "MH",
+      "name": "Rumah Sakit Advent Bandung",
+      "name_official": "Bandung Adventist Hospital",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "jawa-barat/kota-bandung",
+      "province": "Jawa Barat",
+      "regency_city": "Kota Bandung",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4d0257ca-5a0d-47e5-a8ab-fd68b503f68b"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BC"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "RSAB",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Bandung Adventist Hospital",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Bandung Adventist Hospital",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:2898f3ad-cad1-44df-afe7-07d20d38529c",
+      "entity_category": "health",
+      "entity_subtype": "hospital",
+      "orgmast_type_code": "MH",
+      "name": "Rumah Sakit Advent Manado",
+      "name_official": "Manado Adventist Hospital",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "sulawesi-utara/kota-manado",
+      "province": "Sulawesi Utara",
+      "regency_city": "Kota Manado",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "2898f3ad-cad1-44df-afe7-07d20d38529c"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1IN"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "RS Advent Manado",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Manado Adventist Hospital",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Manado Adventist Hospital",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:bea05962-f080-46fe-af1e-f7b70811a9f6",
+      "entity_category": "health",
+      "entity_subtype": "hospital",
+      "orgmast_type_code": "MH",
+      "name": "Rumah Sakit Advent Medan",
+      "name_official": "Medan Adventist Hospital",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "sumatera-utara/kota-medan",
+      "province": "Sumatera Utara",
+      "regency_city": "Kota Medan",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "bea05962-f080-46fe-af1e-f7b70811a9f6"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1MF"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "RSAM",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Medan Adventist Hospital",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Medan Adventist Hospital",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:a2ed5efe-23f1-4230-8ab8-500a50de36cd",
+      "entity_category": "media",
+      "entity_subtype": "media_center",
+      "orgmast_type_code": "OM",
+      "name": "Hope Channel Indonesia",
+      "name_official": "Hope Channel Indonesia",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "a2ed5efe-23f1-4230-8ab8-500a50de36cd"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1HO"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:feba66fd-0088-4ed0-a361-4b484f333dcd",
+      "entity_category": "media",
+      "entity_subtype": "radio",
+      "orgmast_type_code": "OR",
+      "name": "Radio Advent Suara Pengharapan (AWR Indonesia)",
+      "name_official": "Radio Advent Suara Pengharapan (AWR Indonesia)",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "feba66fd-0088-4ed0-a361-4b484f333dcd"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1RA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b4084979-eead-4783-955c-59539ff37113",
+      "entity_category": "media",
+      "entity_subtype": "community_radio",
+      "orgmast_type_code": "ORR",
+      "name": "Radio Komunitas Gema Pengharapan",
+      "name_official": "Radio Komunitas Gema Pengharapan",
+      "parent_org_id": "org:13132",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b4084979-eead-4783-955c-59539ff37113"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWJRA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:55b3bbe5-6b8f-49ce-8ba2-9bb3904c87a9",
+      "entity_category": "publishing",
+      "entity_subtype": "publishing_house",
+      "orgmast_type_code": "P",
+      "name": "Indonesia Publishing House (IPH)",
+      "name_official": "Indonesia Publishing House",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "jawa-barat/kabupaten-bandung-barat",
+      "province": "Jawa Barat",
+      "regency_city": "Kabupaten Bandung Barat",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": null,
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "55b3bbe5-6b8f-49ce-8ba2-9bb3904c87a9"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1IO"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "IPH",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Penerbit Advent Indonesia",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Indonesia Publishing House",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:e9bd4e24-42f4-4d86-9b15-feefb6d19e23",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Abepura Adventist School",
+      "name_official": "Abepura Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "e9bd4e24-42f4-4d86-9b15-feefb6d19e23"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1AB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:5fb7ba21-b811-4253-8b85-b41b10366a33",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Air Mandidi Adventist School",
+      "name_official": "Air Mandidi Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "5fb7ba21-b811-4253-8b85-b41b10366a33"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1AI"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:e552cbed-ef29-46c8-8084-d00bdadd2b1a",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Akediri Adventist School",
+      "name_official": "Akediri Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "e552cbed-ef29-46c8-8084-d00bdadd2b1a"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1AK"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:5ef04734-c291-4638-a33a-fb1a789f8b7f",
+      "entity_category": "school",
+      "entity_subtype": "sd",
+      "orgmast_type_code": "ESP",
+      "name": "Alor Academy School",
+      "name_official": "Alor Academy School",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SD",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "5ef04734-c291-4638-a33a-fb1a789f8b7f"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1AL"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:240f0757-1e22-4eb8-9a67-a219f13d49d3",
+      "entity_category": "school",
+      "entity_subtype": "sd",
+      "orgmast_type_code": "ESP",
+      "name": "Amarasi Timur Adventist Academy",
+      "name_official": "Amarasi Timur Adventist Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SD",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "240f0757-1e22-4eb8-9a67-a219f13d49d3"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1AM"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:1a27e858-b0bc-41e7-934a-dae756dc728c",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Ambia Adventist Academy",
+      "name_official": "Ambia Adventist Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "1a27e858-b0bc-41e7-934a-dae756dc728c"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1AM"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:8874df88-5879-4df2-a150-9750d158e576",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Argapura Adventist School",
+      "name_official": "Argapura Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "8874df88-5879-4df2-a150-9750d158e576"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1AR"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:9ffd2354-31de-4fd5-a0f8-062e50358703",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Balikpapan Adventist Academy",
+      "name_official": "Balikpapan Adventist Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "9ffd2354-31de-4fd5-a0f8-062e50358703"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BS"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:a9056b24-da50-4865-9e66-b66142434ec6",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Bandung Academy",
+      "name_official": "Bandung Academy",
+      "parent_org_id": "org:13137",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "a9056b24-da50-4865-9e66-b66142434ec6"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWWBA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:ab5b2e70-cad4-45c4-9c42-9499766efeab",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Batam Adventist Academy",
+      "name_official": "Batam Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "ab5b2e70-cad4-45c4-9c42-9499766efeab"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1BA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:5f215827-b1fe-4698-9ed0-14e1b1f7cd4a",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Bekasi Adventist School",
+      "name_official": "Bekasi Adventist School",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "5f215827-b1fe-4698-9ed0-14e1b1f7cd4a"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BV"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:37c8ef37-288e-4a8a-b2de-e4845c5b3019",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Bitung Adventist School",
+      "name_official": "Bitung Adventist School",
+      "parent_org_id": "org:53909",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "37c8ef37-288e-4a8a-b2de-e4845c5b3019"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATEOBJ"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:1c27bbf8-86b3-40ed-a080-9594f130692e",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Bogor Adventist School",
+      "name_official": "Bogor Adventist School",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "1c27bbf8-86b3-40ed-a080-9594f130692e"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1BW"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:804797c7-fe5a-4bef-b51a-2ad12e39578f",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Cimindi Adventist Academy",
+      "name_official": "Cimindi Adventist Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "804797c7-fe5a-4bef-b51a-2ad12e39578f"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1CI"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:396f3b74-a773-442b-aeb7-b0e71d8d8a9a",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Cirebon Adventist Academy",
+      "name_official": "Cirebon Adventist Academy",
+      "parent_org_id": "org:13137",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "396f3b74-a773-442b-aeb7-b0e71d8d8a9a"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1CI"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "Sekolah Advent Cirebon",
+          "alias_type": "local"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:d8bcf4b9-1161-464d-8044-07bfc00a1a81",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "East Java Academy",
+      "name_official": "East Java Academy",
+      "parent_org_id": "org:13127",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "d8bcf4b9-1161-464d-8044-07bfc00a1a81"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWEEA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4f0225aa-6f0d-464a-b697-4fdb5a64b71c",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Imandi Academy",
+      "name_official": "Imandi Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4f0225aa-6f0d-464a-b697-4fdb5a64b71c"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1IM"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b67b629f-78ce-434c-8fb1-40b802b2ad31",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Irian Jaya Academy",
+      "name_official": "Irian Jaya Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b67b629f-78ce-434c-8fb1-40b802b2ad31"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1IR"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:f0c7da01-3664-4e83-b7de-2ae00daf4ec2",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Jakarta Adventist Academy",
+      "name_official": "Jakarta Adventist Academy",
+      "parent_org_id": "org:13132",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "f0c7da01-3664-4e83-b7de-2ae00daf4ec2"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWJJA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:e290ea2a-a594-447b-9452-935d84c5f815",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Kaima Adventist Academy",
+      "name_official": "Kaima Adventist Academy",
+      "parent_org_id": "org:53909",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "e290ea2a-a594-447b-9452-935d84c5f815"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATEOKA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:c70f0256-3104-40e2-bf26-dabcdf7fd457",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Kairagi Adventist School",
+      "name_official": "Kairagi Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "c70f0256-3104-40e2-bf26-dabcdf7fd457"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1KA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b6588f58-9d00-4ebc-aa4a-188df29ff8cd",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Klabat Adventist Academy",
+      "name_official": "Klabat Adventist Academy",
+      "parent_org_id": "org:13400",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b6588f58-9d00-4ebc-aa4a-188df29ff8cd"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATENKL"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:0ce2b375-9400-4b35-8a7b-d8fd964d733a",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Lumban Gambiri Adventist School",
+      "name_official": "Lumban Gambiri Adventist School",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "0ce2b375-9400-4b35-8a7b-d8fd964d733a"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1LU"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:8c06b695-3636-4539-bd74-cc70fd17cbe5",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Makarios Adventist School",
+      "name_official": "Makarios Adventist School",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "8c06b695-3636-4539-bd74-cc70fd17cbe5"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1MA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:2a63de56-9365-45e1-9fcb-68d6cc605538",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Makassar Adventist Academy",
+      "name_official": "Makassar Adventist Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "2a63de56-9365-45e1-9fcb-68d6cc605538"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1MB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4dc3ad44-04a5-4087-81d9-5a19d2e928f0",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Malang Academy",
+      "name_official": "Malang Academy",
+      "parent_org_id": "org:13127",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4dc3ad44-04a5-4087-81d9-5a19d2e928f0"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWEMA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b5ed47a2-6190-4286-bf11-0bcdfe7f1835",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Maluku Academy",
+      "name_official": "Maluku Academy",
+      "parent_org_id": "org:13398",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b5ed47a2-6190-4286-bf11-0bcdfe7f1835"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATEMMA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:a7076ab4-ea5d-4c1e-8e9c-81eede345d13",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Manokwari Academy",
+      "name_official": "Manokwari Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "a7076ab4-ea5d-4c1e-8e9c-81eede345d13"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1MC"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:887ba5c5-b5e1-44c5-a274-b1edf25cbe24",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Medan Adventist Academy",
+      "name_official": "Medan Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "887ba5c5-b5e1-44c5-a274-b1edf25cbe24"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1ME"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:417a9076-6c02-424f-831d-98a08e131f9f",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Nabire Adventist School",
+      "name_official": "Nabire Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "417a9076-6c02-424f-831d-98a08e131f9f"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1NA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:f6821f94-3ce5-46b9-8aaa-ccf86e670fe9",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Nias Adventist Academy",
+      "name_official": "Nias Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "f6821f94-3ce5-46b9-8aaa-ccf86e670fe9"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1NI"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:1ac38efe-6ffe-4567-8ff3-879e350fc646",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "North Sulawesi Academy",
+      "name_official": "North Sulawesi Academy",
+      "parent_org_id": "org:13412",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "1ac38efe-6ffe-4567-8ff3-879e350fc646"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATEUNO"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b5172173-524f-4195-975b-c21595140db5",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "North Sumatra Academy",
+      "name_official": "North Sumatra Academy",
+      "parent_org_id": "org:13133",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b5172173-524f-4195-975b-c21595140db5"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZNNP"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:ca9237c4-8d2a-4e7b-bd35-d8651961a8aa",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Nusa Tenggara Academy",
+      "name_official": "Nusa Tenggara Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "ca9237c4-8d2a-4e7b-bd35-d8651961a8aa"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1NU"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:538b90fd-04b4-4326-a69c-3b3419e63bde",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Paal Dua Adventist School",
+      "name_official": "Paal Dua Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "538b90fd-04b4-4326-a69c-3b3419e63bde"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1PA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:1d9339c3-1de1-438c-8256-18a74a562109",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Palu Adventist Academy",
+      "name_official": "Palu Adventist Academy",
+      "parent_org_id": "org:13409",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "1d9339c3-1de1-438c-8256-18a74a562109"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATECPA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:00aa724e-179b-42a6-8f5c-7f4e5d452848",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Papua Academy",
+      "name_official": "Papua Academy",
+      "parent_org_id": "org:13410",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "00aa724e-179b-42a6-8f5c-7f4e5d452848"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATEIIR"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:17a523d0-c35f-4bac-a232-1b748b9a4b62",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Pasir Putih Adventist School",
+      "name_official": "Pasir Putih Adventist School",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "17a523d0-c35f-4bac-a232-1b748b9a4b62"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1PA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:fbfff572-8ebc-43ad-9797-44281548e983",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Pekanbaru Adventist School",
+      "name_official": "Pekanbaru Adventist School",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "fbfff572-8ebc-43ad-9797-44281548e983"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1PE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:1cbe718f-922e-4b3e-ba8b-5287bc7992ca",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Ponain Adventist School",
+      "name_official": "Ponain Adventist School",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "1cbe718f-922e-4b3e-ba8b-5287bc7992ca"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1PO"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:12d6866b-853b-40dd-bded-50e58758f904",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Ranotana Adventist School",
+      "name_official": "Ranotana Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "12d6866b-853b-40dd-bded-50e58758f904"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1RA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:dc4726c5-fcea-4f8d-aaf3-18a57f6bc646",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Ratahan Adventist Academy",
+      "name_official": "Ratahan Adventist Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "dc4726c5-fcea-4f8d-aaf3-18a57f6bc646"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1RB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:0c1d222b-3ab0-4777-b344-35adfb8791f5",
+      "entity_category": "school",
+      "entity_subtype": "sd",
+      "orgmast_type_code": "ESP",
+      "name": "Salemba Academy",
+      "name_official": "Salemba Academy",
+      "parent_org_id": "org:13132",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SD",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "0c1d222b-3ab0-4777-b344-35adfb8791f5"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWJSB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:b84faa8f-de28-44a8-9299-3bdb30e1142e",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Sario Adventist School",
+      "name_official": "Sario Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "b84faa8f-de28-44a8-9299-3bdb30e1142e"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1SA"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:7037daf4-5d51-4891-a9b6-134895e47e9e",
+      "entity_category": "school",
+      "entity_subtype": "sd",
+      "orgmast_type_code": "ESP",
+      "name": "Sarmi Adventist Junior High School",
+      "name_official": "Sarmi Adventist Junior High School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMP",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "7037daf4-5d51-4891-a9b6-134895e47e9e"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1SC"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:815f164f-d514-4685-bc35-e9af85a13ec8",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Sausapor Adventist School",
+      "name_official": "Sausapor Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "815f164f-d514-4685-bc35-e9af85a13ec8"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1SB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:d7b979f3-3162-4c72-980c-f8a9bdbed182",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Sekolah Advent Wamena (Wamena Academy)",
+      "name_official": "Wamena Academy",
+      "parent_org_id": "org:13410",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "papua-pegunungan/kabupaten-jayawijaya",
+      "province": "Papua Pegunungan",
+      "regency_city": "Kabupaten Jayawijaya",
+      "district_kecamatan": "Wamena",
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "d7b979f3-3162-4c72-980c-f8a9bdbed182"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1WA"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "Wamena Academy",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "SMA Advent Wamena",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Wamena Academy",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:0c2e9224-77ad-4b99-b11e-744089adc4e3",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Semarang Academy",
+      "name_official": "Semarang Academy",
+      "parent_org_id": "org:29901",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "0c2e9224-77ad-4b99-b11e-744089adc4e3"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWDSE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:2e3f4056-8440-4abc-9eb9-c9474b90fddc",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Serui Adventist School",
+      "name_official": "Serui Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "2e3f4056-8440-4abc-9eb9-c9474b90fddc"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1SE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:e158cbbf-d06d-46e9-99fb-ebe9713578b9",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Setiabudi Adventist Junior High School",
+      "name_official": "Setiabudi Adventist Junior High School",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMP",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "e158cbbf-d06d-46e9-99fb-ebe9713578b9"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1SE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:54f94ea1-e927-4b36-b2a5-9ff15f4e91ba",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Simbolon Adventist Academy",
+      "name_official": "Simbolon Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "54f94ea1-e927-4b36-b2a5-9ff15f4e91ba"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1SI"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:ccce63c7-71da-43ab-a626-cd15906d9836",
+      "entity_category": "school",
+      "entity_subtype": "sd",
+      "orgmast_type_code": "ESP",
+      "name": "Singkawang Adventist Academy",
+      "name_official": "Singkawang Adventist Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SD",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "ccce63c7-71da-43ab-a626-cd15906d9836"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1SJ"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:8da58e98-09f6-47fe-b903-67cf31b8030a",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Sorong Academy",
+      "name_official": "Sorong Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "8da58e98-09f6-47fe-b903-67cf31b8030a"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1SO"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:5f967ac2-253b-4711-93b8-a1c985fcb87b",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Sukabumi Adventist School",
+      "name_official": "Sukabumi Adventist School",
+      "parent_org_id": "org:13132",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "5f967ac2-253b-4711-93b8-a1c985fcb87b"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWJSU"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:8db5d170-081d-4644-a21b-54d1abd24587",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Sumbul Dairi Adventist Academy",
+      "name_official": "Sumbul Dairi Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "8db5d170-081d-4644-a21b-54d1abd24587"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1SW"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:41b43d47-e849-4709-837b-f069ada880fc",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Sumbul Karo Adventist Academy",
+      "name_official": "Sumbul Karo Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "41b43d47-e849-4709-837b-f069ada880fc"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1SV"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:2aa0ea0d-68dc-433e-b504-1ea3a0f68506",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Surabaya Adventist Academy",
+      "name_official": "Surabaya Adventist Academy",
+      "parent_org_id": "org:13127",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "2aa0ea0d-68dc-433e-b504-1ea3a0f68506"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATWESU"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:c3bd573b-5188-4f27-ab0a-833f3be5deff",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Surakarta Adventist Academy",
+      "name_official": "Surakarta Adventist Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "c3bd573b-5188-4f27-ab0a-833f3be5deff"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1SX"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:e2dee874-b626-461c-9844-90516ea5de2b",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Tikala Adventist School",
+      "name_official": "Tikala Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "e2dee874-b626-461c-9844-90516ea5de2b"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1TI"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:35ed6ec2-01f8-46d1-b520-743e5a2a78e9",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Timika Adventist Academy",
+      "name_official": "Timika Adventist Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "35ed6ec2-01f8-46d1-b520-743e5a2a78e9"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1TJ"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:d73db2b1-d9e2-4263-8ab0-d2116528c124",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Tondano Adventist School",
+      "name_official": "Tondano Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "d73db2b1-d9e2-4263-8ab0-d2116528c124"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1TO"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4b3744e7-3b44-45d4-8e0a-120b998cc243",
+      "entity_category": "school",
+      "entity_subtype": "academy_boarding",
+      "orgmast_type_code": "ESCB",
+      "name": "Toraja View Academy",
+      "name_official": "Toraja View Academy",
+      "parent_org_id": "org:53186",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4b3744e7-3b44-45d4-8e0a-120b998cc243"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATELTO"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:e80094ba-72ab-4c55-9b02-f1ec710de7f2",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Tumpaan Adventist School",
+      "name_official": "Tumpaan Adventist School",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "e80094ba-72ab-4c55-9b02-f1ec710de7f2"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1TU"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:2650db96-9d57-4892-a3dd-dde348bd22c8",
+      "entity_category": "school",
+      "entity_subtype": "pt",
+      "orgmast_type_code": "ETBC",
+      "name": "Universitas Advent Indonesia (UNAI)",
+      "name_official": "Indonesia Adventist University",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "jawa-barat/kabupaten-bandung-barat",
+      "province": "Jawa Barat",
+      "regency_city": "Kabupaten Bandung Barat",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "PT",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "2650db96-9d57-4892-a3dd-dde348bd22c8"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1IN"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "UNAI",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Indonesia Adventist University",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Indonesia Adventist University",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:a5268f8c-a9bd-43f3-a520-7b1c1b0aa3d6",
+      "entity_category": "school",
+      "entity_subtype": "pt",
+      "orgmast_type_code": "ETBG",
+      "name": "Universitas Advent Surya Nusantara (USNA)",
+      "name_official": "Surya Nusantara Adventist University",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "sumatera-utara/kota-pematangsiantar",
+      "province": "Sumatera Utara",
+      "regency_city": "Kota Pematangsiantar",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "PT",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "a5268f8c-a9bd-43f3-a520-7b1c1b0aa3d6"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1SU"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "USNA",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Universitas Surya Nusantara",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Surya Nusantara Adventist University",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Surya Nusantara Adventist University",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:d49ed271-08f0-4ae9-a028-d3c9e9023e47",
+      "entity_category": "school",
+      "entity_subtype": "pt",
+      "orgmast_type_code": "ETBC",
+      "name": "Universitas Klabat (UNKLAB)",
+      "name_official": "Klabat University",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": "sulawesi-utara/kabupaten-minahasa-utara",
+      "province": "Sulawesi Utara",
+      "regency_city": "Kabupaten Minahasa Utara",
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "PT",
+      "is_boarding": 1,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "d49ed271-08f0-4ae9-a028-d3c9e9023e47"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1KN"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "UNKLAB",
+          "alias_type": "abbreviation"
+        },
+        {
+          "alias_name": "Klabat University",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "Klabat University",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:6507e46a-9994-4ead-8a9e-bde86a1ac6c0",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Veteran Adventist Academy",
+      "name_official": "Veteran Adventist Academy",
+      "parent_org_id": "org:1012194",
+      "union_org_id": "org:1012194",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "6507e46a-9994-4ead-8a9e-bde86a1ac6c0"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATZ1VE"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:4b026ecf-4083-41fa-b986-82e3c5e87f19",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "Waropen Adventist Academy",
+      "name_official": "Waropen Adventist Academy",
+      "parent_org_id": "org:13408",
+      "union_org_id": "org:13408",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "4b026ecf-4083-41fa-b986-82e3c5e87f19"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATE1WB"
+        }
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    },
+    {
+      "entity_id": "yb:65f2da42-76cf-417d-9b05-2950bb745222",
+      "entity_category": "school",
+      "entity_subtype": "sma",
+      "orgmast_type_code": "ESC",
+      "name": "West Kalimantan Academy",
+      "name_official": "West Kaimantan Academy",
+      "parent_org_id": "org:13131",
+      "union_org_id": "org:13131",
+      "division_org_id": "org:13370",
+      "country_id": "ID",
+      "region_id": null,
+      "province": null,
+      "regency_city": null,
+      "district_kecamatan": null,
+      "locality_village": null,
+      "street_address": null,
+      "postal_code": null,
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "npsn": null,
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "accreditation": null,
+      "service_schedules_json": null,
+      "phone_public": null,
+      "website_url": null,
+      "directory_url": null,
+      "picture_url": null,
+      "verification_status": "official",
+      "primary_source": "orgmast",
+      "freshness_confirmed_count": 0,
+      "last_verified_at": "2026-12-12T20:51:56.008Z",
+      "is_active": 1,
+      "updated_at": "2026-12-12T20:51:56.008Z",
+      "external_ids": [
+        {
+          "source_system": "orgmast_guid",
+          "external_id": "65f2da42-76cf-417d-9b05-2950bb745222"
+        },
+        {
+          "source_system": "orgmast_code",
+          "external_id": "ATW1WE"
+        }
+      ],
+      "aliases": [
+        {
+          "alias_name": "West Kaimantan Academy",
+          "alias_type": "typo_fix"
+        },
+        {
+          "alias_name": "SLA Kalimantan Barat",
+          "alias_type": "local"
+        },
+        {
+          "alias_name": "West Kaimantan Academy",
+          "alias_type": "official_en"
+        }
+      ],
+      "sources": [
+        {
+          "source_name": "GC ASTR OrgMast Yearbook Export",
+          "source_url": "https://myreport.adventist.info/OrgMast/DataExports",
+          "retrieved_at": "2026-12-12T20:51:56.008Z",
+          "license_note": "Official Seventh-day Adventist organizational Yearbook reference."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12.13",
+  "generatedAt": "2026-12-12T20:56:41.428Z",
+  "orgmastPeriodId": 2026412,
+  "attributions": [
+    "GC ASTR / OrgMast, Adventist Organizational Directory & Adventist Yearbook",
+    "Kemendikdasmen Dapodik (Sekolah Advent Indonesia)",
+    "© OpenStreetMap contributors (ODbL)",
+    "© OpenFreeMap · OpenMapTiles"
+  ],
+  "packs": {
+    "coreGlobal": {
+      "packId": "CORE-GLOBAL",
+      "fileName": "core-org-global.db.gz",
+      "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13/core-org-global.db.gz",
+      "compressedBytes": 127512,
+      "uncompressedBytes": 413696,
+      "sha256Compressed": "795cfdfb8e8edfeae7389d4d25a470b315244d38ee434733966783f148ba1eb0",
+      "sha256Uncompressed": "22eba7ee778554a2b780266bcb656c8dc55a0f833c2d86cc36bfcad4c118717a",
+      "countryCount": 251,
+      "organizationCount": 992
+    },
+    "countries": {
+      "ID": {
+        "packId": "ID",
+        "countryName": "Indonesia",
+        "fileName": "country-ID.db.gz",
+        "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13/country-ID.db.gz",
+        "compressedBytes": 990378,
+        "uncompressedBytes": 5177344,
+        "sha256Compressed": "401d261805657cdec6e9d0fcd51bac570699e4bb01af41762a95c1ffc6fa89c7",
+        "sha256Uncompressed": "2fcbdc639dbc883ddae4f3f3c8595f73a178dd44dce94772c96a49c42120d96d",
+        "counts": {
+          "total": 2889,
+          "church": 2490,
+          "school": 377,
+          "health": 17,
+          "media": 3,
+          "publishing": 1,
+          "with_gps": 2205
+        }
+      }
+    }
+  }
+}

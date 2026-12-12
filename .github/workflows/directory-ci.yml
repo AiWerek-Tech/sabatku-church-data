@@ -1,0 +1,21 @@
+name: Validate & Build SabatKu Directory
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Build Indonesia SQLite FTS5 directory package
+        run: npm run build:id
+      - name: Validate SQLite integrity, schema, and data honesty rules
+        run: npm run validate
+      - name: Run automated pipeline tests
+        run: npm test

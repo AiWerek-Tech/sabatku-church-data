@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-12T20:51:56.008Z",
+  "types": {
+    "AG": {
+      "category": "organization",
+      "subtype": "general_conference",
+      "label": "General Conference"
+    },
+    "AD": {
+      "category": "organization",
+      "subtype": "division",
+      "label": "Division"
+    },
+    "ADB": {
+      "category": "organization",
+      "subtype": "division_branch",
+      "label": "Division Branch"
+    },
+    "AUC": {
+      "category": "organization",
+      "subtype": "union_conference",
+      "label": "Union Conference"
+    },
+    "AUM": {
+      "category": "organization",
+      "subtype": "union_mission",
+      "label": "Union Mission"
+    },
+    "AUOCC": {
+      "category": "organization",
+      "subtype": "union_of_churches_conference",
+      "label": "Union of Churches Conference"
+    },
+    "AUOCM": {
+      "category": "organization",
+      "subtype": "union_of_churches_mission",
+      "label": "Union of Churches Mission"
+    },
+    "ALC": {
+      "category": "organization",
+      "subtype": "conference",
+      "label": "Local Conference"
+    },
+    "ALM": {
+      "category": "organization",
+      "subtype": "mission",
+      "label": "Local Mission"
+    },
+    "ALR": {
+      "category": "organization",
+      "subtype": "region",
+      "label": "Region"
+    },
+    "ALF": {
+      "category": "organization",
+      "subtype": "field",
+      "label": "Field"
+    },
+    "ESC": {
+      "category": "school",
+      "subtype": "sma",
+      "school_level": "SMA",
+      "is_boarding": 0,
+      "label": "Secondary School / Academy"
+    },
+    "ESCB": {
+      "category": "school",
+      "subtype": "academy_boarding",
+      "school_level": "SMA",
+      "is_boarding": 1,
+      "label": "Boarding Secondary Academy (SLA)"
+    },
+    "ESP": {
+      "category": "school",
+      "subtype": "sd",
+      "school_level": "SD",
+      "is_boarding": 0,
+      "label": "Primary / Junior School"
+    },
+    "ETBC": {
+      "category": "school",
+      "subtype": "pt",
+      "school_level": "PT",
+      "is_boarding": 1,
+      "label": "Tertiary College / University"
+    },
+    "ETBG": {
+      "category": "school",
+      "subtype": "pt",
+      "school_level": "PT",
+      "is_boarding": 1,
+      "label": "Graduate University"
+    },
+    "ETJ": {
+      "category": "school",
+      "subtype": "pt",
+      "school_level": "PT",
+      "is_boarding": 0,
+      "label": "Junior College"
+    },
+    "EM": {
+      "category": "school",
+      "subtype": "other_school",
+      "school_level": "PT",
+      "is_boarding": 0,
+      "label": "Medical / Health School"
+    },
+    "MH": {
+      "category": "health",
+      "subtype": "hospital",
+      "label": "Adventist Hospital"
+    },
+    "MC": {
+      "category": "health",
+      "subtype": "clinic",
+      "label": "Adventist Clinic / Dispensary"
+    },
+    "MCA": {
+      "category": "health",
+      "subtype": "aviation",
+      "label": "Adventist Aviation / Medical Mission"
+    },
+    "MCD": {
+      "category": "health",
+      "subtype": "dental_clinic",
+      "label": "Dental Clinic"
+    },
+    "MR": {
+      "category": "health",
+      "subtype": "retirement",
+      "label": "Retirement / Care Center"
+    },
+    "P": {
+      "category": "publishing",
+      "subtype": "publishing_house",
+      "label": "Publishing House"
+    },
+    "OM": {
+      "category": "media",
+      "subtype": "media_center",
+      "label": "Media Center / Hope Channel"
+    },
+    "OR": {
+      "category": "media",
+      "subtype": "radio",
+      "label": "Radio Station (AWR)"
+    },
+    "ORR": {
+      "category": "media",
+      "subtype": "community_radio",
+      "label": "Community Radio Station"
+    },
+    "ORT": {
+      "category": "media",
+      "subtype": "tv",
+      "label": "Television Station"
+    },
+    "F": {
+      "category": "other",
+      "subtype": "food_industry",
+      "label": "Health Food Industry"
+    }
+  }
+}

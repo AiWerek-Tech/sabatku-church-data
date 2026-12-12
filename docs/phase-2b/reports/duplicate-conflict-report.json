@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-12-12T20:53:24.912Z",
+  "phase": "2B",
+  "directory_import_status": "COMPLETE_ALL_3_INDONESIA_UNIONS",
+  "duplicates_detected_in_production_db": 0,
+  "osm_duplicates_skipped_during_build": 13,
+  "naming_collision_guarded_count": 4
+}

@@ -1,0 +1,15 @@
+# Local build artifacts (uploaded to GitHub Releases, not tracked in git)
+dist/
+*.db
+*.db-shm
+*.db-wal
+*.db.gz
+
+# Raw third-party exports that may carry redistribution restrictions or large payloads
+sources/raw/*
+!sources/raw/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+node_modules/

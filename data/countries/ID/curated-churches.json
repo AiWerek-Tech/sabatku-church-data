@@ -1,0 +1,36 @@
+{
+  "description": "Curated and verified Indonesian local churches (church/company/group/branch). Do NOT fabricate GPS coordinates or worship schedules.",
+  "churches": [
+    {
+      "entity_id": "ent:id:irjm:sogokmo",
+      "entity_category": "church",
+      "entity_subtype": "church",
+      "orgmast_type_code": "CCH",
+      "name": "GMAHK Jemaat Sogokmo",
+      "name_official": "Sogokmo",
+      "parent_structure_id": 13410,
+      "country_id": "ID",
+      "province": "Papua Pegunungan",
+      "regency_city": "Kabupaten Jayawijaya",
+      "district_kecamatan": "Wamena",
+      "locality_village": "Sogokmo",
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "directory_url": "https://www.adventistdirectory.org/ViewEntity.aspx?EntityID=149019",
+      "published_membership_count": 130,
+      "membership_period": "directory_snapshot_2026-12-12",
+      "verification_status": "official",
+      "primary_source": "adventist_directory",
+      "source_url": "https://www.adventistdirectory.org/ViewEntity.aspx?EntityID=149019",
+      "external_ids": [
+        { "source_system": "adventist_directory_id", "external_id": "149019" }
+      ],
+      "aliases": [
+        { "alias_name": "GMAHK Sogokmo", "alias_type": "local" },
+        { "alias_name": "Sogokmo Seventh-day Adventist Church", "alias_type": "official_en" },
+        { "alias_name": "Jemaat Sogokmo Wamena", "alias_type": "local" }
+      ]
+    }
+  ]
+}

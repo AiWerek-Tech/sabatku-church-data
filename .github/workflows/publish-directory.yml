@@ -1,0 +1,86 @@
+name: Publish SabatKu Directory (Releases + Pages)
+
+on:
+  push:
+    tags:
+      - "directory-*"
+  workflow_dispatch:
+    inputs:
+      dataset_version:
+        description: "Versi dataset (format YYYY.MM.DD, kosongkan untuk tanggal UTC hari ini)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish-directory
+  cancel-in-progress: false
+
+jobs:
+  build-release-and-pages:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Resolve dataset version & release tag
+        id: ver
+        shell: bash
+        run: |
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            TAG="${GITHUB_REF_NAME}"
+            VERSION="${TAG#directory-}"
+          elif [[ -n "${{ inputs.dataset_version }}" ]]; then
+            VERSION="${{ inputs.dataset_version }}"
+            VERSION="${VERSION#directory-}"
+            TAG="directory-${VERSION}"
+          else
+            VERSION="$(date -u +%Y.%m.%d)"
+            TAG="directory-${VERSION}"
+          fi
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+
+      - name: Build SQLite FTS5 directory packages & manifest
+        run: node scripts/build-directory-db.mjs --country ID --version "${{ steps.ver.outputs.version }}"
+
+      - name: Validate SQLite integrity, localization & data honesty gates
+        run: npm run validate
+
+      - name: Run automated test suite
+        run: npm test
+
+      - name: Publish GitHub Release artifacts (.db.gz + SHA256SUMS.txt)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: "SabatKu Directory ${{ steps.ver.outputs.version }}"
+          generate_release_notes: true
+          files: |
+            dist/country-ID.db.gz
+            dist/core-org-global.db.gz
+            dist/SHA256SUMS.txt
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact (public/manifest.json + index.html)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy manifest.json to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

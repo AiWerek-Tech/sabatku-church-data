@@ -1,0 +1,30 @@
+{
+  "phase": "2B",
+  "status": "BLOCKED",
+  "captured_at": "2026-12-12T13:00:00.000Z",
+  "target_source": "https://www.adventistdirectory.org/default.aspx?CtryCode=ID&EntityType=C&PageIndex=0&StateProv=&page=searchresults",
+  "source_baseline_audit": {
+    "total_matches": 2245,
+    "churches_cch": 1946,
+    "other_congregations": 299,
+    "estimated_pages": 90,
+    "entries_per_page": 25
+  },
+  "execution_summary": {
+    "pages_attempted": 5,
+    "pages_succeeded": 0,
+    "pages_failed": 5,
+    "bypass_attempted": false,
+    "records_acquired_from_directory": 0,
+    "official_entity_types_acquired": 75
+  },
+  "blocking_cause": {
+    "adventist_directory_web": "HTTP 403 Forbidden (Cloudflare Managed Challenge / Turnstile)",
+    "orgmast_api_acms": "HTTP 403 Forbidden ('You do not have access to this entity {id}') for offSrc=ACMS congregations without authenticated ASTR token"
+  },
+  "unblock_commands": [
+    "ORGMAST_API_TOKEN=<authorized_token> node scripts/import-adventist-directory.mjs --from-orgmast-api",
+    "node scripts/import-adventist-directory.mjs --from-json sources/raw/astr-indonesia-congregations.json",
+    "node scripts/import-adventist-directory.mjs --from-html-dir sources/raw/adir-html"
+  ]
+}

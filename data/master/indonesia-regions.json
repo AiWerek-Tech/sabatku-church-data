@@ -1,0 +1,4666 @@
+{
+  "source": "Badan Informasi Geospasial (BIG) · Batas Wilayah Administrasi Kabupaten/Kota",
+  "generatedAt": "2026-10",
+  "regions": [
+    {
+      "id": "aceh/kabupaten-aceh-barat",
+      "name": "Kabupaten Aceh Barat",
+      "province": "Aceh",
+      "latitude": 4.45495,
+      "longitude": 96.17908,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-barat-daya",
+      "name": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh",
+      "latitude": 3.81782,
+      "longitude": 96.8815,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-besar",
+      "name": "Kabupaten Aceh Besar",
+      "province": "Aceh",
+      "latitude": 5.37242,
+      "longitude": 95.52223,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-jaya",
+      "name": "Kabupaten Aceh Jaya",
+      "province": "Aceh",
+      "latitude": 4.82641,
+      "longitude": 95.67875,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-selatan",
+      "name": "Kabupaten Aceh Selatan",
+      "province": "Aceh",
+      "latitude": 3.15724,
+      "longitude": 97.43907,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-singkil",
+      "name": "Kabupaten Aceh Singkil",
+      "province": "Aceh",
+      "latitude": 2.38792,
+      "longitude": 97.95611,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-tamiang",
+      "name": "Kabupaten Aceh Tamiang",
+      "province": "Aceh",
+      "latitude": 4.22201,
+      "longitude": 97.98278,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-tengah",
+      "name": "Kabupaten Aceh Tengah",
+      "province": "Aceh",
+      "latitude": 4.516,
+      "longitude": 96.87623,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-tenggara",
+      "name": "Kabupaten Aceh Tenggara",
+      "province": "Aceh",
+      "latitude": 3.37404,
+      "longitude": 97.69045,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-timur",
+      "name": "Kabupaten Aceh Timur",
+      "province": "Aceh",
+      "latitude": 4.63785,
+      "longitude": 97.62536,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-aceh-utara",
+      "name": "Kabupaten Aceh Utara",
+      "province": "Aceh",
+      "latitude": 5.01474,
+      "longitude": 97.18681,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-bener-meriah",
+      "name": "Kabupaten Bener Meriah",
+      "province": "Aceh",
+      "latitude": 4.76771,
+      "longitude": 96.99432,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-bireuen",
+      "name": "Kabupaten Bireuen",
+      "province": "Aceh",
+      "latitude": 5.08931,
+      "longitude": 96.60599,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-gayo-lues",
+      "name": "Kabupaten Gayo Lues",
+      "province": "Aceh",
+      "latitude": 3.98867,
+      "longitude": 97.35506,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-nagan-raya",
+      "name": "Kabupaten Nagan Raya",
+      "province": "Aceh",
+      "latitude": 4.16995,
+      "longitude": 96.50795,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-pidie",
+      "name": "Kabupaten Pidie",
+      "province": "Aceh",
+      "latitude": 5.05576,
+      "longitude": 96.02835,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-pidie-jaya",
+      "name": "Kabupaten Pidie Jaya",
+      "province": "Aceh",
+      "latitude": 5.12925,
+      "longitude": 96.21748,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kabupaten-simeulue",
+      "name": "Kabupaten Simeulue",
+      "province": "Aceh",
+      "latitude": 2.64155,
+      "longitude": 96.05674,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kota-banda-aceh",
+      "name": "Kota Banda Aceh",
+      "province": "Aceh",
+      "latitude": 5.56007,
+      "longitude": 95.33603,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "banda-aceh"
+    },
+    {
+      "id": "aceh/kota-langsa",
+      "name": "Kota Langsa",
+      "province": "Aceh",
+      "latitude": 4.48353,
+      "longitude": 97.98176,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kota-lhokseumawe",
+      "name": "Kota Lhokseumawe",
+      "province": "Aceh",
+      "latitude": 5.15887,
+      "longitude": 97.12012,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kota-sabang",
+      "name": "Kota Sabang",
+      "province": "Aceh",
+      "latitude": 5.83357,
+      "longitude": 95.30864,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "aceh/kota-subulussalam",
+      "name": "Kota Subulussalam",
+      "province": "Aceh",
+      "latitude": 2.72821,
+      "longitude": 97.93181,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-badung",
+      "name": "Kabupaten Badung",
+      "province": "Bali",
+      "latitude": -8.55643,
+      "longitude": 115.19104,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-bangli",
+      "name": "Kabupaten Bangli",
+      "province": "Bali",
+      "latitude": -8.29083,
+      "longitude": 115.34826,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-buleleng",
+      "name": "Kabupaten Buleleng",
+      "province": "Bali",
+      "latitude": -8.20483,
+      "longitude": 114.96307,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-gianyar",
+      "name": "Kabupaten Gianyar",
+      "province": "Bali",
+      "latitude": -8.48011,
+      "longitude": 115.29422,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-jembrana",
+      "name": "Kabupaten Jembrana",
+      "province": "Bali",
+      "latitude": -8.31222,
+      "longitude": 114.69194,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-karangasem",
+      "name": "Kabupaten Karangasem",
+      "province": "Bali",
+      "latitude": -8.38147,
+      "longitude": 115.5275,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-klungkung",
+      "name": "Kabupaten Klungkung",
+      "province": "Bali",
+      "latitude": -8.73768,
+      "longitude": 115.54255,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kabupaten-tabanan",
+      "name": "Kabupaten Tabanan",
+      "province": "Bali",
+      "latitude": -8.4314,
+      "longitude": 115.07229,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "bali/kota-denpasar",
+      "name": "Kota Denpasar",
+      "province": "Bali",
+      "latitude": -8.66593,
+      "longitude": 115.21764,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "denpasar"
+    },
+    {
+      "id": "banten/kabupaten-lebak",
+      "name": "Kabupaten Lebak",
+      "province": "Banten",
+      "latitude": -6.64527,
+      "longitude": 106.21169,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "banten/kabupaten-pandeglang",
+      "name": "Kabupaten Pandeglang",
+      "province": "Banten",
+      "latitude": -6.58556,
+      "longitude": 105.77326,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "banten/kabupaten-serang",
+      "name": "Kabupaten Serang",
+      "province": "Banten",
+      "latitude": -6.32575,
+      "longitude": 106.37898,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "banten/kabupaten-tangerang",
+      "name": "Kabupaten Tangerang",
+      "province": "Banten",
+      "latitude": -6.17887,
+      "longitude": 106.51547,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "banten/kota-cilegon",
+      "name": "Kota Cilegon",
+      "province": "Banten",
+      "latitude": -5.9921,
+      "longitude": 106.01953,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "banten/kota-serang",
+      "name": "Kota Serang",
+      "province": "Banten",
+      "latitude": -6.11597,
+      "longitude": 106.16657,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "serang"
+    },
+    {
+      "id": "banten/kota-tangerang",
+      "name": "Kota Tangerang",
+      "province": "Banten",
+      "latitude": -6.18487,
+      "longitude": 106.6628,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "banten/kota-tangerang-selatan",
+      "name": "Kota Tangerang Selatan",
+      "province": "Banten",
+      "latitude": -6.30402,
+      "longitude": 106.70732,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-bengkulu-selatan",
+      "name": "Kabupaten Bengkulu Selatan",
+      "province": "Bengkulu",
+      "latitude": -4.36024,
+      "longitude": 103.0164,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-bengkulu-tengah",
+      "name": "Kabupaten Bengkulu Tengah",
+      "province": "Bengkulu",
+      "latitude": -3.68664,
+      "longitude": 102.40056,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-bengkulu-utara",
+      "name": "Kabupaten Bengkulu Utara",
+      "province": "Bengkulu",
+      "latitude": -3.22554,
+      "longitude": 101.97717,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-kaur",
+      "name": "Kabupaten Kaur",
+      "province": "Bengkulu",
+      "latitude": -4.61219,
+      "longitude": 103.40919,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-kepahiang",
+      "name": "Kabupaten Kepahiang",
+      "province": "Bengkulu",
+      "latitude": -3.62647,
+      "longitude": 102.64439,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-lebong",
+      "name": "Kabupaten Lebong",
+      "province": "Bengkulu",
+      "latitude": -3.09759,
+      "longitude": 102.25135,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-muko-muko",
+      "name": "Kabupaten Muko Muko",
+      "province": "Bengkulu",
+      "latitude": -2.68867,
+      "longitude": 101.48,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-rejang-lebong",
+      "name": "Kabupaten Rejang Lebong",
+      "province": "Bengkulu",
+      "latitude": -3.43116,
+      "longitude": 102.70028,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kabupaten-seluma",
+      "name": "Kabupaten Seluma",
+      "province": "Bengkulu",
+      "latitude": -4.0567,
+      "longitude": 102.65812,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "bengkulu/kota-bengkulu",
+      "name": "Kota Bengkulu",
+      "province": "Bengkulu",
+      "latitude": -3.855,
+      "longitude": 102.30817,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "bengkulu"
+    },
+    {
+      "id": "daerah-istimewa-yogyakarta/kabupaten-bantul",
+      "name": "Kabupaten Bantul",
+      "province": "Daerah Istimewa Yogyakarta",
+      "latitude": -7.90036,
+      "longitude": 110.35213,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "daerah-istimewa-yogyakarta/kabupaten-gunungkidul",
+      "name": "Kabupaten Gunungkidul",
+      "province": "Daerah Istimewa Yogyakarta",
+      "latitude": -7.99169,
+      "longitude": 110.61761,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "daerah-istimewa-yogyakarta/kabupaten-kulon-progo",
+      "name": "Kabupaten Kulon Progo",
+      "province": "Daerah Istimewa Yogyakarta",
+      "latitude": -7.82197,
+      "longitude": 110.16592,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "daerah-istimewa-yogyakarta/kabupaten-sleman",
+      "name": "Kabupaten Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
+      "latitude": -7.71632,
+      "longitude": 110.37924,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "daerah-istimewa-yogyakarta/kota-yogyakarta",
+      "name": "Kota Yogyakarta",
+      "province": "Daerah Istimewa Yogyakarta",
+      "latitude": -7.80376,
+      "longitude": 110.3749,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "yogyakarta"
+    },
+    {
+      "id": "dki-jakarta/kabupaten-adm-kep-seribu",
+      "name": "Kabupaten Adm. Kep. Seribu",
+      "province": "DKI Jakarta",
+      "latitude": -5.79733,
+      "longitude": 106.49757,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "dki-jakarta/kota-adm-jakarta-barat",
+      "name": "Kota Adm. Jakarta Barat",
+      "province": "DKI Jakarta",
+      "latitude": -6.16317,
+      "longitude": 106.75193,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "dki-jakarta/kota-adm-jakarta-pusat",
+      "name": "Kota Adm. Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "latitude": -6.17757,
+      "longitude": 106.83193,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "dki-jakarta/kota-adm-jakarta-selatan",
+      "name": "Kota Adm. Jakarta Selatan",
+      "province": "DKI Jakarta",
+      "latitude": -6.26752,
+      "longitude": 106.81161,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "dki-jakarta/kota-adm-jakarta-timur",
+      "name": "Kota Adm. Jakarta Timur",
+      "province": "DKI Jakarta",
+      "latitude": -6.25642,
+      "longitude": 106.89252,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "dki-jakarta/kota-adm-jakarta-utara",
+      "name": "Kota Adm. Jakarta Utara",
+      "province": "DKI Jakarta",
+      "latitude": -6.13491,
+      "longitude": 106.89345,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "gorontalo/kabupaten-boalemo",
+      "name": "Kabupaten Boalemo",
+      "province": "Gorontalo",
+      "latitude": 0.65505,
+      "longitude": 122.33093,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "gorontalo/kabupaten-bone-bolango",
+      "name": "Kabupaten Bone Bolango",
+      "province": "Gorontalo",
+      "latitude": 0.53576,
+      "longitude": 123.29599,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "gorontalo/kabupaten-gorontalo",
+      "name": "Kabupaten Gorontalo",
+      "province": "Gorontalo",
+      "latitude": 0.69007,
+      "longitude": 122.70589,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "gorontalo/kabupaten-gorontalo-utara",
+      "name": "Kabupaten Gorontalo Utara",
+      "province": "Gorontalo",
+      "latitude": 0.89037,
+      "longitude": 122.67584,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "gorontalo/kabupaten-pohuwato",
+      "name": "Kabupaten Pohuwato",
+      "province": "Gorontalo",
+      "latitude": 0.69235,
+      "longitude": 121.71112,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "gorontalo/kota-gorontalo",
+      "name": "Kota Gorontalo",
+      "province": "Gorontalo",
+      "latitude": 0.53783,
+      "longitude": 123.05773,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "gorontalo"
+    },
+    {
+      "id": "jambi/kabupaten-batanghari",
+      "name": "Kabupaten Batanghari",
+      "province": "Jambi",
+      "latitude": -1.74677,
+      "longitude": 103.09435,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-bungo",
+      "name": "Kabupaten Bungo",
+      "province": "Jambi",
+      "latitude": -1.59252,
+      "longitude": 101.92521,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-kerinci",
+      "name": "Kabupaten Kerinci",
+      "province": "Jambi",
+      "latitude": -2.02891,
+      "longitude": 101.46913,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-merangin",
+      "name": "Kabupaten Merangin",
+      "province": "Jambi",
+      "latitude": -2.19177,
+      "longitude": 102.0677,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-muaro-jambi",
+      "name": "Kabupaten Muaro Jambi",
+      "province": "Jambi",
+      "latitude": -1.60666,
+      "longitude": 103.73552,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-sarolangun",
+      "name": "Kabupaten Sarolangun",
+      "province": "Jambi",
+      "latitude": -2.30719,
+      "longitude": 102.67297,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-tanjung-jabung-barat",
+      "name": "Kabupaten Tanjung Jabung Barat",
+      "province": "Jambi",
+      "latitude": -1.06843,
+      "longitude": 103.15962,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-tanjung-jabung-timur",
+      "name": "Kabupaten Tanjung Jabung Timur",
+      "province": "Jambi",
+      "latitude": -1.25267,
+      "longitude": 104.00338,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kabupaten-tebo",
+      "name": "Kabupaten Tebo",
+      "province": "Jambi",
+      "latitude": -1.3041,
+      "longitude": 102.36382,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jambi/kota-jambi",
+      "name": "Kota Jambi",
+      "province": "Jambi",
+      "latitude": -1.62286,
+      "longitude": 103.59012,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "jambi"
+    },
+    {
+      "id": "jambi/kota-sungai-penuh",
+      "name": "Kota Sungai Penuh",
+      "province": "Jambi",
+      "latitude": -2.12298,
+      "longitude": 101.34204,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-bandung",
+      "name": "Kabupaten Bandung",
+      "province": "Jawa Barat",
+      "latitude": -7.09576,
+      "longitude": 107.61147,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-bandung-barat",
+      "name": "Kabupaten Bandung Barat",
+      "province": "Jawa Barat",
+      "latitude": -6.89468,
+      "longitude": 107.41489,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-bekasi",
+      "name": "Kabupaten Bekasi",
+      "province": "Jawa Barat",
+      "latitude": -6.21387,
+      "longitude": 107.12338,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-bogor",
+      "name": "Kabupaten Bogor",
+      "province": "Jawa Barat",
+      "latitude": -6.78266,
+      "longitude": 106.91584,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-ciamis",
+      "name": "Kabupaten Ciamis",
+      "province": "Jawa Barat",
+      "latitude": -7.29314,
+      "longitude": 108.43465,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-cianjur",
+      "name": "Kabupaten Cianjur",
+      "province": "Jawa Barat",
+      "latitude": -7.13034,
+      "longitude": 107.15456,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-cirebon",
+      "name": "Kabupaten Cirebon",
+      "province": "Jawa Barat",
+      "latitude": -7.0011,
+      "longitude": 108.73631,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-garut",
+      "name": "Kabupaten Garut",
+      "province": "Jawa Barat",
+      "latitude": -7.36091,
+      "longitude": 107.78818,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-indramayu",
+      "name": "Kabupaten Indramayu",
+      "province": "Jawa Barat",
+      "latitude": -6.44383,
+      "longitude": 108.16608,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-karawang",
+      "name": "Kabupaten Karawang",
+      "province": "Jawa Barat",
+      "latitude": -6.25248,
+      "longitude": 107.35506,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-kuningan",
+      "name": "Kabupaten Kuningan",
+      "province": "Jawa Barat",
+      "latitude": -7.00195,
+      "longitude": 108.55802,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-majalengka",
+      "name": "Kabupaten Majalengka",
+      "province": "Jawa Barat",
+      "latitude": -6.81595,
+      "longitude": 108.26101,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-pangandaran",
+      "name": "Kabupaten Pangandaran",
+      "province": "Jawa Barat",
+      "latitude": -7.63632,
+      "longitude": 108.52002,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-purwakarta",
+      "name": "Kabupaten Purwakarta",
+      "province": "Jawa Barat",
+      "latitude": -6.5982,
+      "longitude": 107.42914,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-subang",
+      "name": "Kabupaten Subang",
+      "province": "Jawa Barat",
+      "latitude": -6.48479,
+      "longitude": 107.72592,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-sukabumi",
+      "name": "Kabupaten Sukabumi",
+      "province": "Jawa Barat",
+      "latitude": -7.07196,
+      "longitude": 106.70904,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-sumedang",
+      "name": "Kabupaten Sumedang",
+      "province": "Jawa Barat",
+      "latitude": -6.8242,
+      "longitude": 107.98312,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kabupaten-tasikmalaya",
+      "name": "Kabupaten Tasikmalaya",
+      "province": "Jawa Barat",
+      "latitude": -7.49552,
+      "longitude": 108.1435,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-bandung",
+      "name": "Kota Bandung",
+      "province": "Jawa Barat",
+      "latitude": -6.91095,
+      "longitude": 107.63879,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "bandung"
+    },
+    {
+      "id": "jawa-barat/kota-banjar",
+      "name": "Kota Banjar",
+      "province": "Jawa Barat",
+      "latitude": -7.38112,
+      "longitude": 108.56543,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-bekasi",
+      "name": "Kota Bekasi",
+      "province": "Jawa Barat",
+      "latitude": -6.28058,
+      "longitude": 106.96954,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-bogor",
+      "name": "Kota Bogor",
+      "province": "Jawa Barat",
+      "latitude": -6.59671,
+      "longitude": 106.79429,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-cimahi",
+      "name": "Kota Cimahi",
+      "province": "Jawa Barat",
+      "latitude": -6.88945,
+      "longitude": 107.54777,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-cirebon",
+      "name": "Kota Cirebon",
+      "province": "Jawa Barat",
+      "latitude": -6.74267,
+      "longitude": 108.554,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-depok",
+      "name": "Kota Depok",
+      "province": "Jawa Barat",
+      "latitude": -6.39359,
+      "longitude": 106.81441,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-sukabumi",
+      "name": "Kota Sukabumi",
+      "province": "Jawa Barat",
+      "latitude": -6.94257,
+      "longitude": 106.9152,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-barat/kota-tasikmalaya",
+      "name": "Kota Tasikmalaya",
+      "province": "Jawa Barat",
+      "latitude": -7.35767,
+      "longitude": 108.22504,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-banjarnegara",
+      "name": "Kabupaten Banjarnegara",
+      "province": "Jawa Tengah",
+      "latitude": -7.34333,
+      "longitude": 109.66413,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-banyumas",
+      "name": "Kabupaten Banyumas",
+      "province": "Jawa Tengah",
+      "latitude": -7.4597,
+      "longitude": 109.17893,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-batang",
+      "name": "Kabupaten Batang",
+      "province": "Jawa Tengah",
+      "latitude": -7.01281,
+      "longitude": 109.85879,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-blora",
+      "name": "Kabupaten Blora",
+      "province": "Jawa Tengah",
+      "latitude": -7.07357,
+      "longitude": 111.38184,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-boyolali",
+      "name": "Kabupaten Boyolali",
+      "province": "Jawa Tengah",
+      "latitude": -7.4266,
+      "longitude": 110.63935,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-brebes",
+      "name": "Kabupaten Brebes",
+      "province": "Jawa Tengah",
+      "latitude": -7.05461,
+      "longitude": 108.93199,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-cilacap",
+      "name": "Kabupaten Cilacap",
+      "province": "Jawa Tengah",
+      "latitude": -7.47423,
+      "longitude": 108.89549,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-demak",
+      "name": "Kabupaten Demak",
+      "province": "Jawa Tengah",
+      "latitude": -6.9162,
+      "longitude": 110.63746,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-grobogan",
+      "name": "Kabupaten Grobogan",
+      "province": "Jawa Tengah",
+      "latitude": -7.11545,
+      "longitude": 110.92221,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-jepara",
+      "name": "Kabupaten Jepara",
+      "province": "Jawa Tengah",
+      "latitude": -6.59467,
+      "longitude": 110.77682,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-karanganyar",
+      "name": "Kabupaten Karanganyar",
+      "province": "Jawa Tengah",
+      "latitude": -7.62138,
+      "longitude": 111.03028,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-kebumen",
+      "name": "Kabupaten Kebumen",
+      "province": "Jawa Tengah",
+      "latitude": -7.65766,
+      "longitude": 109.61923,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-kendal",
+      "name": "Kabupaten Kendal",
+      "province": "Jawa Tengah",
+      "latitude": -7.03341,
+      "longitude": 110.15314,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-klaten",
+      "name": "Kabupaten Klaten",
+      "province": "Jawa Tengah",
+      "latitude": -7.68514,
+      "longitude": 110.61925,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-kudus",
+      "name": "Kabupaten Kudus",
+      "province": "Jawa Tengah",
+      "latitude": -6.7912,
+      "longitude": 110.87062,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-magelang",
+      "name": "Kabupaten Magelang",
+      "province": "Jawa Tengah",
+      "latitude": -7.50433,
+      "longitude": 110.24741,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-pati",
+      "name": "Kabupaten Pati",
+      "province": "Jawa Tengah",
+      "latitude": -6.74425,
+      "longitude": 111.04509,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-pekalongan",
+      "name": "Kabupaten Pekalongan",
+      "province": "Jawa Tengah",
+      "latitude": -7.05465,
+      "longitude": 109.61812,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-pemalang",
+      "name": "Kabupaten Pemalang",
+      "province": "Jawa Tengah",
+      "latitude": -7.02429,
+      "longitude": 109.39625,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-purbalingga",
+      "name": "Kabupaten Purbalingga",
+      "province": "Jawa Tengah",
+      "latitude": -7.31144,
+      "longitude": 109.40698,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-purworejo",
+      "name": "Kabupaten Purworejo",
+      "province": "Jawa Tengah",
+      "latitude": -7.70203,
+      "longitude": 109.96329,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-rembang",
+      "name": "Kabupaten Rembang",
+      "province": "Jawa Tengah",
+      "latitude": -6.77723,
+      "longitude": 111.46309,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-semarang",
+      "name": "Kabupaten Semarang",
+      "province": "Jawa Tengah",
+      "latitude": -7.26859,
+      "longitude": 110.47327,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-sragen",
+      "name": "Kabupaten Sragen",
+      "province": "Jawa Tengah",
+      "latitude": -7.38308,
+      "longitude": 110.97593,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-sukoharjo",
+      "name": "Kabupaten Sukoharjo",
+      "province": "Jawa Tengah",
+      "latitude": -7.68023,
+      "longitude": 110.83116,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-tegal",
+      "name": "Kabupaten Tegal",
+      "province": "Jawa Tengah",
+      "latitude": -7.02157,
+      "longitude": 109.16029,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-temanggung",
+      "name": "Kabupaten Temanggung",
+      "province": "Jawa Tengah",
+      "latitude": -7.26423,
+      "longitude": 110.14259,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-wonogiri",
+      "name": "Kabupaten Wonogiri",
+      "province": "Jawa Tengah",
+      "latitude": -7.92112,
+      "longitude": 110.99997,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kabupaten-wonosobo",
+      "name": "Kabupaten Wonosobo",
+      "province": "Jawa Tengah",
+      "latitude": -7.41539,
+      "longitude": 109.91184,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kota-magelang",
+      "name": "Kota Magelang",
+      "province": "Jawa Tengah",
+      "latitude": -7.48137,
+      "longitude": 110.2248,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kota-pekalongan",
+      "name": "Kota Pekalongan",
+      "province": "Jawa Tengah",
+      "latitude": -6.8925,
+      "longitude": 109.67748,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kota-salatiga",
+      "name": "Kota Salatiga",
+      "province": "Jawa Tengah",
+      "latitude": -7.34347,
+      "longitude": 110.5041,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kota-semarang",
+      "name": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "latitude": -7.01266,
+      "longitude": 110.39671,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "semarang"
+    },
+    {
+      "id": "jawa-tengah/kota-surakarta",
+      "name": "Kota Surakarta",
+      "province": "Jawa Tengah",
+      "latitude": -7.55572,
+      "longitude": 110.82155,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-tengah/kota-tegal",
+      "name": "Kota Tegal",
+      "province": "Jawa Tengah",
+      "latitude": -6.86609,
+      "longitude": 109.12084,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-bangkalan",
+      "name": "Kabupaten Bangkalan",
+      "province": "Jawa Timur",
+      "latitude": -7.04285,
+      "longitude": 112.92605,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-banyuwangi",
+      "name": "Kabupaten Banyuwangi",
+      "province": "Jawa Timur",
+      "latitude": -8.36181,
+      "longitude": 114.20944,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-blitar",
+      "name": "Kabupaten Blitar",
+      "province": "Jawa Timur",
+      "latitude": -8.13109,
+      "longitude": 112.22848,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-bojonegoro",
+      "name": "Kabupaten Bojonegoro",
+      "province": "Jawa Timur",
+      "latitude": -7.2613,
+      "longitude": 111.8011,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-bondowoso",
+      "name": "Kabupaten Bondowoso",
+      "province": "Jawa Timur",
+      "latitude": -7.94377,
+      "longitude": 113.93942,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-gresik",
+      "name": "Kabupaten Gresik",
+      "province": "Jawa Timur",
+      "latitude": -7.13142,
+      "longitude": 112.54197,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-jember",
+      "name": "Kabupaten Jember",
+      "province": "Jawa Timur",
+      "latitude": -8.23196,
+      "longitude": 113.66073,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-jombang",
+      "name": "Kabupaten Jombang",
+      "province": "Jawa Timur",
+      "latitude": -7.54617,
+      "longitude": 112.26413,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-kediri",
+      "name": "Kabupaten Kediri",
+      "province": "Jawa Timur",
+      "latitude": -7.82995,
+      "longitude": 112.08013,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-lamongan",
+      "name": "Kabupaten Lamongan",
+      "province": "Jawa Timur",
+      "latitude": -7.137,
+      "longitude": 112.29637,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-lumajang",
+      "name": "Kabupaten Lumajang",
+      "province": "Jawa Timur",
+      "latitude": -8.12483,
+      "longitude": 113.14114,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-madiun",
+      "name": "Kabupaten Madiun",
+      "province": "Jawa Timur",
+      "latitude": -7.61877,
+      "longitude": 111.65472,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-magetan",
+      "name": "Kabupaten Magetan",
+      "province": "Jawa Timur",
+      "latitude": -7.66036,
+      "longitude": 111.35855,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-malang",
+      "name": "Kabupaten Malang",
+      "province": "Jawa Timur",
+      "latitude": -8.12009,
+      "longitude": 112.63505,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-mojokerto",
+      "name": "Kabupaten Mojokerto",
+      "province": "Jawa Timur",
+      "latitude": -7.55529,
+      "longitude": 112.48162,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-nganjuk",
+      "name": "Kabupaten Nganjuk",
+      "province": "Jawa Timur",
+      "latitude": -7.60008,
+      "longitude": 111.94303,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-ngawi",
+      "name": "Kabupaten Ngawi",
+      "province": "Jawa Timur",
+      "latitude": -7.43236,
+      "longitude": 111.34458,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-pacitan",
+      "name": "Kabupaten Pacitan",
+      "province": "Jawa Timur",
+      "latitude": -8.12424,
+      "longitude": 111.18195,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-pamekasan",
+      "name": "Kabupaten Pamekasan",
+      "province": "Jawa Timur",
+      "latitude": -7.06837,
+      "longitude": 113.50109,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-pasuruan",
+      "name": "Kabupaten Pasuruan",
+      "province": "Jawa Timur",
+      "latitude": -7.73893,
+      "longitude": 112.83605,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-ponorogo",
+      "name": "Kabupaten Ponorogo",
+      "province": "Jawa Timur",
+      "latitude": -7.92813,
+      "longitude": 111.50532,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-probolinggo",
+      "name": "Kabupaten Probolinggo",
+      "province": "Jawa Timur",
+      "latitude": -7.86562,
+      "longitude": 113.32328,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-sampang",
+      "name": "Kabupaten Sampang",
+      "province": "Jawa Timur",
+      "latitude": -7.0499,
+      "longitude": 113.25629,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-sidoarjo",
+      "name": "Kabupaten Sidoarjo",
+      "province": "Jawa Timur",
+      "latitude": -7.45209,
+      "longitude": 112.69569,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-situbondo",
+      "name": "Kabupaten Situbondo",
+      "province": "Jawa Timur",
+      "latitude": -7.98912,
+      "longitude": 114.15697,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-sumenep",
+      "name": "Kabupaten Sumenep",
+      "province": "Jawa Timur",
+      "latitude": -6.9964,
+      "longitude": 113.79756,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-trenggalek",
+      "name": "Kabupaten Trenggalek",
+      "province": "Jawa Timur",
+      "latitude": -8.15996,
+      "longitude": 111.62872,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-tuban",
+      "name": "Kabupaten Tuban",
+      "province": "Jawa Timur",
+      "latitude": -6.95721,
+      "longitude": 111.88831,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kabupaten-tulungagung",
+      "name": "Kabupaten Tulungagung",
+      "province": "Jawa Timur",
+      "latitude": -8.11388,
+      "longitude": 111.89068,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-batu",
+      "name": "Kota Batu",
+      "province": "Jawa Timur",
+      "latitude": -7.83845,
+      "longitude": 112.53692,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-blitar",
+      "name": "Kota Blitar",
+      "province": "Jawa Timur",
+      "latitude": -8.09163,
+      "longitude": 112.15877,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-kediri",
+      "name": "Kota Kediri",
+      "province": "Jawa Timur",
+      "latitude": -7.82353,
+      "longitude": 112.01397,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-madiun",
+      "name": "Kota Madiun",
+      "province": "Jawa Timur",
+      "latitude": -7.62157,
+      "longitude": 111.5215,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-malang",
+      "name": "Kota Malang",
+      "province": "Jawa Timur",
+      "latitude": -7.97485,
+      "longitude": 112.63482,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-mojokerto",
+      "name": "Kota Mojokerto",
+      "province": "Jawa Timur",
+      "latitude": -7.4806,
+      "longitude": 112.43833,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-pasuruan",
+      "name": "Kota Pasuruan",
+      "province": "Jawa Timur",
+      "latitude": -7.64569,
+      "longitude": 112.90843,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-probolinggo",
+      "name": "Kota Probolinggo",
+      "province": "Jawa Timur",
+      "latitude": -7.77712,
+      "longitude": 113.20647,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "jawa-timur/kota-surabaya",
+      "name": "Kota Surabaya",
+      "province": "Jawa Timur",
+      "latitude": -7.27274,
+      "longitude": 112.72239,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "surabaya"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-bengkayang",
+      "name": "Kabupaten Bengkayang",
+      "province": "Kalimantan Barat",
+      "latitude": 1.0157,
+      "longitude": 109.58496,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-kapuas-hulu",
+      "name": "Kabupaten Kapuas Hulu",
+      "province": "Kalimantan Barat",
+      "latitude": 0.82257,
+      "longitude": 112.8018,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-kayong-utara",
+      "name": "Kabupaten Kayong Utara",
+      "province": "Kalimantan Barat",
+      "latitude": -1.05473,
+      "longitude": 110.06481,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-ketapang",
+      "name": "Kabupaten Ketapang",
+      "province": "Kalimantan Barat",
+      "latitude": -1.6361,
+      "longitude": 110.60539,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-kubu-raya",
+      "name": "Kabupaten Kubu Raya",
+      "province": "Kalimantan Barat",
+      "latitude": -0.32397,
+      "longitude": 109.56616,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-landak",
+      "name": "Kabupaten Landak",
+      "province": "Kalimantan Barat",
+      "latitude": 0.51055,
+      "longitude": 109.76493,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-melawi",
+      "name": "Kabupaten Melawi",
+      "province": "Kalimantan Barat",
+      "latitude": -0.62878,
+      "longitude": 111.72427,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-mempawah",
+      "name": "Kabupaten Mempawah",
+      "province": "Kalimantan Barat",
+      "latitude": 0.35684,
+      "longitude": 109.14823,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-sambas",
+      "name": "Kabupaten Sambas",
+      "province": "Kalimantan Barat",
+      "latitude": 1.4191,
+      "longitude": 109.3491,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-sanggau",
+      "name": "Kabupaten Sanggau",
+      "province": "Kalimantan Barat",
+      "latitude": 0.26774,
+      "longitude": 110.43688,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-sekadau",
+      "name": "Kabupaten Sekadau",
+      "province": "Kalimantan Barat",
+      "latitude": -0.01426,
+      "longitude": 110.94864,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kabupaten-sintang",
+      "name": "Kabupaten Sintang",
+      "province": "Kalimantan Barat",
+      "latitude": 0.09483,
+      "longitude": 112.04913,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-barat/kota-pontianak",
+      "name": "Kota Pontianak",
+      "province": "Kalimantan Barat",
+      "latitude": -0.02958,
+      "longitude": 109.33872,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "pontianak"
+    },
+    {
+      "id": "kalimantan-barat/kota-singkawang",
+      "name": "Kota Singkawang",
+      "province": "Kalimantan Barat",
+      "latitude": 0.89207,
+      "longitude": 109.02534,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-balangan",
+      "name": "Kabupaten Balangan",
+      "province": "Kalimantan Selatan",
+      "latitude": -2.3149,
+      "longitude": 115.62216,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-banjar",
+      "name": "Kabupaten Banjar",
+      "province": "Kalimantan Selatan",
+      "latitude": -3.32229,
+      "longitude": 115.08356,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-barito-kuala",
+      "name": "Kabupaten Barito Kuala",
+      "province": "Kalimantan Selatan",
+      "latitude": -3.08223,
+      "longitude": 114.63169,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-hulu-sungai-selatan",
+      "name": "Kabupaten Hulu Sungai Selatan",
+      "province": "Kalimantan Selatan",
+      "latitude": -2.73178,
+      "longitude": 115.19919,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-hulu-sungai-tengah",
+      "name": "Kabupaten Hulu Sungai Tengah",
+      "province": "Kalimantan Selatan",
+      "latitude": -2.61117,
+      "longitude": 115.47494,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-hulu-sungai-utara",
+      "name": "Kabupaten Hulu Sungai Utara",
+      "province": "Kalimantan Selatan",
+      "latitude": -2.43486,
+      "longitude": 115.15287,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-kotabaru",
+      "name": "Kabupaten Kotabaru",
+      "province": "Kalimantan Selatan",
+      "latitude": -2.75399,
+      "longitude": 116.02249,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-tabalong",
+      "name": "Kabupaten Tabalong",
+      "province": "Kalimantan Selatan",
+      "latitude": -1.86453,
+      "longitude": 115.49801,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-tanah-bumbu",
+      "name": "Kabupaten Tanah Bumbu",
+      "province": "Kalimantan Selatan",
+      "latitude": -3.44404,
+      "longitude": 115.65122,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-tanah-laut",
+      "name": "Kabupaten Tanah Laut",
+      "province": "Kalimantan Selatan",
+      "latitude": -3.81863,
+      "longitude": 114.91104,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kabupaten-tapin",
+      "name": "Kabupaten Tapin",
+      "province": "Kalimantan Selatan",
+      "latitude": -2.92437,
+      "longitude": 115.0388,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-selatan/kota-banjarbaru",
+      "name": "Kota Banjarbaru",
+      "province": "Kalimantan Selatan",
+      "latitude": -3.48152,
+      "longitude": 114.79207,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "banjarbaru"
+    },
+    {
+      "id": "kalimantan-selatan/kota-banjarmasin",
+      "name": "Kota Banjarmasin",
+      "province": "Kalimantan Selatan",
+      "latitude": -3.318,
+      "longitude": 114.59386,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "banjarmasin"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-barito-selatan",
+      "name": "Kabupaten Barito Selatan",
+      "province": "Kalimantan Tengah",
+      "latitude": -1.77766,
+      "longitude": 114.90885,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-barito-timur",
+      "name": "Kabupaten Barito Timur",
+      "province": "Kalimantan Tengah",
+      "latitude": -1.97579,
+      "longitude": 115.14014,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-barito-utara",
+      "name": "Kabupaten Barito Utara",
+      "province": "Kalimantan Tengah",
+      "latitude": -0.93289,
+      "longitude": 115.13934,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-gunung-mas",
+      "name": "Kabupaten Gunung Mas",
+      "province": "Kalimantan Tengah",
+      "latitude": -1.02479,
+      "longitude": 113.55794,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-kapuas",
+      "name": "Kabupaten Kapuas",
+      "province": "Kalimantan Tengah",
+      "latitude": -1.75428,
+      "longitude": 114.29766,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-katingan",
+      "name": "Kabupaten Katingan",
+      "province": "Kalimantan Tengah",
+      "latitude": -1.68531,
+      "longitude": 113.07061,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-kotawaringin-barat",
+      "name": "Kabupaten Kotawaringin Barat",
+      "province": "Kalimantan Tengah",
+      "latitude": -2.57736,
+      "longitude": 111.76951,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-kotawaringin-timur",
+      "name": "Kabupaten Kotawaringin Timur",
+      "province": "Kalimantan Tengah",
+      "latitude": -2.08137,
+      "longitude": 112.71502,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-lamandau",
+      "name": "Kabupaten Lamandau",
+      "province": "Kalimantan Tengah",
+      "latitude": -1.77011,
+      "longitude": 111.41952,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-murung-raya",
+      "name": "Kabupaten Murung Raya",
+      "province": "Kalimantan Tengah",
+      "latitude": -0.03431,
+      "longitude": 114.26361,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-pulang-pisau",
+      "name": "Kabupaten Pulang Pisau",
+      "province": "Kalimantan Tengah",
+      "latitude": -2.67684,
+      "longitude": 113.96718,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-seruyan",
+      "name": "Kabupaten Seruyan",
+      "province": "Kalimantan Tengah",
+      "latitude": -2.25709,
+      "longitude": 112.1995,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kabupaten-sukamara",
+      "name": "Kabupaten Sukamara",
+      "province": "Kalimantan Tengah",
+      "latitude": -2.58731,
+      "longitude": 111.16254,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-tengah/kota-palangkaraya",
+      "name": "Kota Palangkaraya",
+      "province": "Kalimantan Tengah",
+      "latitude": -2.01508,
+      "longitude": 113.76906,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "palangkaraya"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-berau",
+      "name": "Kabupaten Berau",
+      "province": "Kalimantan Timur",
+      "latitude": 1.91131,
+      "longitude": 117.32302,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-kutai-barat",
+      "name": "Kabupaten Kutai Barat",
+      "province": "Kalimantan Timur",
+      "latitude": -0.50508,
+      "longitude": 115.82348,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-kutai-kartanegara",
+      "name": "Kabupaten Kutai Kartanegara",
+      "province": "Kalimantan Timur",
+      "latitude": 0.13715,
+      "longitude": 116.44006,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-kutai-timur",
+      "name": "Kabupaten Kutai Timur",
+      "province": "Kalimantan Timur",
+      "latitude": 0.99083,
+      "longitude": 117.12919,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-mahakam-ulu",
+      "name": "Kabupaten Mahakam Ulu",
+      "province": "Kalimantan Timur",
+      "latitude": -0.25544,
+      "longitude": 114.98353,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-paser",
+      "name": "Kabupaten Paser",
+      "province": "Kalimantan Timur",
+      "latitude": -1.73111,
+      "longitude": 116.08425,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kabupaten-penajam-paser-utara",
+      "name": "Kabupaten Penajam Paser Utara",
+      "province": "Kalimantan Timur",
+      "latitude": -1.15475,
+      "longitude": 116.59407,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kota-balikpapan",
+      "name": "Kota Balikpapan",
+      "province": "Kalimantan Timur",
+      "latitude": -1.15275,
+      "longitude": 116.86734,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "balikpapan"
+    },
+    {
+      "id": "kalimantan-timur/kota-bontang",
+      "name": "Kota Bontang",
+      "province": "Kalimantan Timur",
+      "latitude": 0.07001,
+      "longitude": 117.45794,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-timur/kota-samarinda",
+      "name": "Kota Samarinda",
+      "province": "Kalimantan Timur",
+      "latitude": -0.49082,
+      "longitude": 117.17823,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "samarinda"
+    },
+    {
+      "id": "kalimantan-utara/kabupaten-bulungan",
+      "name": "Kabupaten Bulungan",
+      "province": "Kalimantan Utara",
+      "latitude": 2.7806,
+      "longitude": 117.01189,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-utara/kabupaten-malinau",
+      "name": "Kabupaten Malinau",
+      "province": "Kalimantan Utara",
+      "latitude": 2.51036,
+      "longitude": 115.73098,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-utara/kabupaten-nunukan",
+      "name": "Kabupaten Nunukan",
+      "province": "Kalimantan Utara",
+      "latitude": 4.01139,
+      "longitude": 116.5781,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-utara/kabupaten-tana-tidung",
+      "name": "Kabupaten Tana Tidung",
+      "province": "Kalimantan Utara",
+      "latitude": 3.54864,
+      "longitude": 117.02149,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kalimantan-utara/kota-tarakan",
+      "name": "Kota Tarakan",
+      "province": "Kalimantan Utara",
+      "latitude": 3.36306,
+      "longitude": 117.60143,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kabupaten-bangka",
+      "name": "Kabupaten Bangka",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -1.90274,
+      "longitude": 105.91975,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kabupaten-bangka-barat",
+      "name": "Kabupaten Bangka Barat",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -1.88868,
+      "longitude": 105.48549,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kabupaten-bangka-selatan",
+      "name": "Kabupaten Bangka Selatan",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -2.77315,
+      "longitude": 106.31106,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kabupaten-bangka-tengah",
+      "name": "Kabupaten Bangka Tengah",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -2.43462,
+      "longitude": 106.24165,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kabupaten-belitung",
+      "name": "Kabupaten Belitung",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -2.86303,
+      "longitude": 107.73689,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kabupaten-belitung-timur",
+      "name": "Kabupaten Belitung Timur",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -2.90691,
+      "longitude": 108.04701,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-bangka-belitung/kota-pangkal-pinang",
+      "name": "Kota Pangkal Pinang",
+      "province": "Kepulauan Bangka Belitung",
+      "latitude": -2.10873,
+      "longitude": 106.10664,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "pangkal-pinang"
+    },
+    {
+      "id": "kepulauan-riau/kabupaten-bintan",
+      "name": "Kabupaten Bintan",
+      "province": "Kepulauan Riau",
+      "latitude": 1.04661,
+      "longitude": 104.48515,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-riau/kabupaten-karimun",
+      "name": "Kabupaten Karimun",
+      "province": "Kepulauan Riau",
+      "latitude": 0.75325,
+      "longitude": 103.42258,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-riau/kabupaten-kepulauan-anambas",
+      "name": "Kabupaten Kepulauan Anambas",
+      "province": "Kepulauan Riau",
+      "latitude": 2.93613,
+      "longitude": 105.74372,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-riau/kabupaten-lingga",
+      "name": "Kabupaten Lingga",
+      "province": "Kepulauan Riau",
+      "latitude": -0.17714,
+      "longitude": 104.65833,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-riau/kabupaten-natuna",
+      "name": "Kabupaten Natuna",
+      "province": "Kepulauan Riau",
+      "latitude": 3.91295,
+      "longitude": 108.19955,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "kepulauan-riau/kota-batam",
+      "name": "Kota Batam",
+      "province": "Kepulauan Riau",
+      "latitude": 1.085,
+      "longitude": 104.03607,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "batam"
+    },
+    {
+      "id": "kepulauan-riau/kota-tanjung-pinang",
+      "name": "Kota Tanjung Pinang",
+      "province": "Kepulauan Riau",
+      "latitude": 0.92259,
+      "longitude": 104.49083,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "tanjung-pinang"
+    },
+    {
+      "id": "lampung/kabupaten-lampung-barat",
+      "name": "Kabupaten Lampung Barat",
+      "province": "Lampung",
+      "latitude": -5.05048,
+      "longitude": 104.24982,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-lampung-selatan",
+      "name": "Kabupaten Lampung Selatan",
+      "province": "Lampung",
+      "latitude": -5.51445,
+      "longitude": 105.50346,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-lampung-tengah",
+      "name": "Kabupaten Lampung Tengah",
+      "province": "Lampung",
+      "latitude": -4.85297,
+      "longitude": 105.27454,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-lampung-timur",
+      "name": "Kabupaten Lampung Timur",
+      "province": "Lampung",
+      "latitude": -5.13109,
+      "longitude": 105.6506,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-lampung-utara",
+      "name": "Kabupaten Lampung Utara",
+      "province": "Lampung",
+      "latitude": -4.795,
+      "longitude": 104.80336,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-mesuji",
+      "name": "Kabupaten Mesuji",
+      "province": "Lampung",
+      "latitude": -4.02741,
+      "longitude": 105.37998,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-pesawaran",
+      "name": "Kabupaten Pesawaran",
+      "province": "Lampung",
+      "latitude": -5.46761,
+      "longitude": 105.11192,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-pesisir-barat",
+      "name": "Kabupaten Pesisir Barat",
+      "province": "Lampung",
+      "latitude": -5.33898,
+      "longitude": 104.15857,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-pringsewu",
+      "name": "Kabupaten Pringsewu",
+      "province": "Lampung",
+      "latitude": -5.33647,
+      "longitude": 104.93577,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-tanggamus",
+      "name": "Kabupaten Tanggamus",
+      "province": "Lampung",
+      "latitude": -5.42275,
+      "longitude": 104.66334,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-tulang-bawang",
+      "name": "Kabupaten Tulang Bawang",
+      "province": "Lampung",
+      "latitude": -4.37314,
+      "longitude": 105.52779,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-tulang-bawang-barat",
+      "name": "Kabupaten Tulang Bawang Barat",
+      "province": "Lampung",
+      "latitude": -4.42561,
+      "longitude": 105.08411,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kabupaten-way-kanan",
+      "name": "Kabupaten Way Kanan",
+      "province": "Lampung",
+      "latitude": -4.51141,
+      "longitude": 104.60902,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "lampung/kota-bandar-lampung",
+      "name": "Kota Bandar Lampung",
+      "province": "Lampung",
+      "latitude": -5.42252,
+      "longitude": 105.26885,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "bandar-lampung"
+    },
+    {
+      "id": "lampung/kota-metro",
+      "name": "Kota Metro",
+      "province": "Lampung",
+      "latitude": -5.11928,
+      "longitude": 105.31133,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-buru",
+      "name": "Kabupaten Buru",
+      "province": "Maluku",
+      "latitude": -3.33179,
+      "longitude": 126.72848,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-buru-selatan",
+      "name": "Kabupaten Buru Selatan",
+      "province": "Maluku",
+      "latitude": -3.57013,
+      "longitude": 126.52144,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-kepulauan-aru",
+      "name": "Kabupaten Kepulauan Aru",
+      "province": "Maluku",
+      "latitude": -6.5817,
+      "longitude": 134.25527,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-kepulauan-tanimbar",
+      "name": "Kabupaten Kepulauan Tanimbar",
+      "province": "Maluku",
+      "latitude": -7.58705,
+      "longitude": 131.40963,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-maluku-barat-daya",
+      "name": "Kabupaten Maluku Barat Daya",
+      "province": "Maluku",
+      "latitude": -7.78536,
+      "longitude": 126.29606,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-maluku-tengah",
+      "name": "Kabupaten Maluku Tengah",
+      "province": "Maluku",
+      "latitude": -3.09594,
+      "longitude": 129.41749,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-maluku-tenggara",
+      "name": "Kabupaten Maluku Tenggara",
+      "province": "Maluku",
+      "latitude": -5.58977,
+      "longitude": 133.04105,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-seram-bagian-barat",
+      "name": "Kabupaten Seram Bagian Barat",
+      "province": "Maluku",
+      "latitude": -3.13015,
+      "longitude": 128.41045,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kabupaten-seram-bagian-timur",
+      "name": "Kabupaten Seram Bagian Timur",
+      "province": "Maluku",
+      "latitude": -3.39468,
+      "longitude": 130.40618,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku/kota-ambon",
+      "name": "Kota Ambon",
+      "province": "Maluku",
+      "latitude": -3.79062,
+      "longitude": 128.09307,
+      "utcOffsetHours": 9,
+      "source": "bmkg",
+      "bmkgCitySlug": "ambon"
+    },
+    {
+      "id": "maluku/kota-tual",
+      "name": "Kota Tual",
+      "province": "Maluku",
+      "latitude": -5.61688,
+      "longitude": 132.78233,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-halmahera-barat",
+      "name": "Kabupaten Halmahera Barat",
+      "province": "Maluku Utara",
+      "latitude": 1.35577,
+      "longitude": 127.59096,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-halmahera-selatan",
+      "name": "Kabupaten Halmahera Selatan",
+      "province": "Maluku Utara",
+      "latitude": -1.56137,
+      "longitude": 127.74106,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-halmahera-tengah",
+      "name": "Kabupaten Halmahera Tengah",
+      "province": "Maluku Utara",
+      "latitude": 0.45184,
+      "longitude": 128.15778,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-halmahera-timur",
+      "name": "Kabupaten Halmahera Timur",
+      "province": "Maluku Utara",
+      "latitude": 1.03409,
+      "longitude": 128.31238,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-halmahera-utara",
+      "name": "Kabupaten Halmahera Utara",
+      "province": "Maluku Utara",
+      "latitude": 1.54748,
+      "longitude": 127.8361,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-kepulauan-sula",
+      "name": "Kabupaten Kepulauan Sula",
+      "province": "Maluku Utara",
+      "latitude": -1.86349,
+      "longitude": 125.7998,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-pulau-morotai",
+      "name": "Kabupaten Pulau Morotai",
+      "province": "Maluku Utara",
+      "latitude": 2.31435,
+      "longitude": 128.46028,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kabupaten-pulau-taliabu",
+      "name": "Kabupaten Pulau Taliabu",
+      "province": "Maluku Utara",
+      "latitude": -1.81469,
+      "longitude": 124.75035,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "maluku-utara/kota-ternate",
+      "name": "Kota Ternate",
+      "province": "Maluku Utara",
+      "latitude": 0.81121,
+      "longitude": 127.34379,
+      "utcOffsetHours": 9,
+      "source": "bmkg",
+      "bmkgCitySlug": "ternate"
+    },
+    {
+      "id": "maluku-utara/kota-tidore-kepulauan",
+      "name": "Kota Tidore Kepulauan",
+      "province": "Maluku Utara",
+      "latitude": 0.46016,
+      "longitude": 127.6971,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-bima",
+      "name": "Kabupaten Bima",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.56631,
+      "longitude": 118.77441,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-dompu",
+      "name": "Kabupaten Dompu",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.47947,
+      "longitude": 118.21777,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-lombok-barat",
+      "name": "Kabupaten Lombok Barat",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.67371,
+      "longitude": 116.09043,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-lombok-tengah",
+      "name": "Kabupaten Lombok Tengah",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.72464,
+      "longitude": 116.29046,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-lombok-timur",
+      "name": "Kabupaten Lombok Timur",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.52974,
+      "longitude": 116.532,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-lombok-utara",
+      "name": "Kabupaten Lombok Utara",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.35596,
+      "longitude": 116.27905,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-sumbawa",
+      "name": "Kabupaten Sumbawa",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.73013,
+      "longitude": 117.47142,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kabupaten-sumbawa-barat",
+      "name": "Kabupaten Sumbawa Barat",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.83329,
+      "longitude": 116.90919,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kota-bima",
+      "name": "Kota Bima",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.4524,
+      "longitude": 118.78388,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-barat/kota-mataram",
+      "name": "Kota Mataram",
+      "province": "Nusa Tenggara Barat",
+      "latitude": -8.5904,
+      "longitude": 116.10567,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "mataram"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-alor",
+      "name": "Kabupaten Alor",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.27849,
+      "longitude": 124.73031,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-belu",
+      "name": "Kabupaten Belu",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.15042,
+      "longitude": 124.96595,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-ende",
+      "name": "Kabupaten Ende",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.67631,
+      "longitude": 121.73365,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-flores-timur",
+      "name": "Kabupaten Flores Timur",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.35405,
+      "longitude": 122.81624,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-kupang",
+      "name": "Kabupaten Kupang",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.90817,
+      "longitude": 123.87527,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-lembata",
+      "name": "Kabupaten Lembata",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.38381,
+      "longitude": 123.53643,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-malaka",
+      "name": "Kabupaten Malaka",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.52927,
+      "longitude": 124.88601,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-manggarai",
+      "name": "Kabupaten Manggarai",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.5607,
+      "longitude": 120.40805,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-manggarai-barat",
+      "name": "Kabupaten Manggarai Barat",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.60104,
+      "longitude": 120.0883,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-manggarai-timur",
+      "name": "Kabupaten Manggarai Timur",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.57397,
+      "longitude": 120.68923,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-nagekeo",
+      "name": "Kabupaten Nagekeo",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.69528,
+      "longitude": 121.27324,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-ngada",
+      "name": "Kabupaten Ngada",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.66421,
+      "longitude": 121.0041,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-rote-ndao",
+      "name": "Kabupaten Rote Ndao",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -10.71659,
+      "longitude": 123.13911,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-sabu-raijua",
+      "name": "Kabupaten Sabu Raijua",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -10.52715,
+      "longitude": 121.87696,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-sikka",
+      "name": "Kabupaten Sikka",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -8.80316,
+      "longitude": 122.00146,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-sumba-barat",
+      "name": "Kabupaten Sumba Barat",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.64458,
+      "longitude": 119.37854,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-sumba-barat-daya",
+      "name": "Kabupaten Sumba Barat Daya",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.53377,
+      "longitude": 119.18463,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-sumba-tengah",
+      "name": "Kabupaten Sumba Tengah",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.54581,
+      "longitude": 119.66801,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-sumba-timur",
+      "name": "Kabupaten Sumba Timur",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.87772,
+      "longitude": 120.25407,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-timor-tengah-selatan",
+      "name": "Kabupaten Timor Tengah Selatan",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.82786,
+      "longitude": 124.39686,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kabupaten-timor-tengah-utara",
+      "name": "Kabupaten Timor Tengah Utara",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -9.37923,
+      "longitude": 124.57428,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "nusa-tenggara-timur/kota-kupang",
+      "name": "Kota Kupang",
+      "province": "Nusa Tenggara Timur",
+      "latitude": -10.20613,
+      "longitude": 123.60937,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "kupang"
+    },
+    {
+      "id": "papua/kabupaten-biak-numfor",
+      "name": "Kabupaten Biak Numfor",
+      "province": "Papua",
+      "latitude": -0.98607,
+      "longitude": 135.98759,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-jayapura",
+      "name": "Kabupaten Jayapura",
+      "province": "Papua",
+      "latitude": -3.00946,
+      "longitude": 139.98524,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-keerom",
+      "name": "Kabupaten Keerom",
+      "province": "Papua",
+      "latitude": -3.38675,
+      "longitude": 140.68601,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-kepulauan-yapen",
+      "name": "Kabupaten Kepulauan Yapen",
+      "province": "Papua",
+      "latitude": -1.75501,
+      "longitude": 136.21484,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-mamberamo-raya",
+      "name": "Kabupaten Mamberamo Raya",
+      "province": "Papua",
+      "latitude": -2.46611,
+      "longitude": 137.98547,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-sarmi",
+      "name": "Kabupaten Sarmi",
+      "province": "Papua",
+      "latitude": -2.44966,
+      "longitude": 139.01159,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-supiori",
+      "name": "Kabupaten Supiori",
+      "province": "Papua",
+      "latitude": -0.74234,
+      "longitude": 135.56527,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kabupaten-waropen",
+      "name": "Kabupaten Waropen",
+      "province": "Papua",
+      "latitude": -2.74248,
+      "longitude": 136.7497,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua/kota-jayapura",
+      "name": "Kota Jayapura",
+      "province": "Papua",
+      "latitude": -2.65893,
+      "longitude": 140.80055,
+      "utcOffsetHours": 9,
+      "source": "bmkg",
+      "bmkgCitySlug": "jayapura"
+    },
+    {
+      "id": "papua-barat/kabupaten-fak-fak",
+      "name": "Kabupaten Fak Fak",
+      "province": "Papua Barat",
+      "latitude": -3.10164,
+      "longitude": 132.84646,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat/kabupaten-kaimana",
+      "name": "Kabupaten Kaimana",
+      "province": "Papua Barat",
+      "latitude": -3.58833,
+      "longitude": 134.09741,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat/kabupaten-manokwari",
+      "name": "Kabupaten Manokwari",
+      "province": "Papua Barat",
+      "latitude": -0.937,
+      "longitude": 133.79875,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat/kabupaten-manokwari-selatan",
+      "name": "Kabupaten Manokwari Selatan",
+      "province": "Papua Barat",
+      "latitude": -1.5423,
+      "longitude": 134.02392,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat/kabupaten-pegunungan-arfak",
+      "name": "Kabupaten Pegunungan Arfak",
+      "province": "Papua Barat",
+      "latitude": -1.28711,
+      "longitude": 133.70754,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat/kabupaten-teluk-bintuni",
+      "name": "Kabupaten Teluk Bintuni",
+      "province": "Papua Barat",
+      "latitude": -2.14265,
+      "longitude": 133.43574,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat/kabupaten-teluk-wondama",
+      "name": "Kabupaten Teluk Wondama",
+      "province": "Papua Barat",
+      "latitude": -2.90526,
+      "longitude": 134.40878,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat-daya/kabupaten-maybrat",
+      "name": "Kabupaten Maybrat",
+      "province": "Papua Barat Daya",
+      "latitude": -1.38222,
+      "longitude": 132.5089,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat-daya/kabupaten-raja-ampat",
+      "name": "Kabupaten Raja Ampat",
+      "province": "Papua Barat Daya",
+      "latitude": -0.20998,
+      "longitude": 130.83621,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat-daya/kabupaten-sorong",
+      "name": "Kabupaten Sorong",
+      "province": "Papua Barat Daya",
+      "latitude": -1.1319,
+      "longitude": 131.57992,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat-daya/kabupaten-sorong-selatan",
+      "name": "Kabupaten Sorong Selatan",
+      "province": "Papua Barat Daya",
+      "latitude": -1.72248,
+      "longitude": 132.18922,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat-daya/kabupaten-tambrauw",
+      "name": "Kabupaten Tambrauw",
+      "province": "Papua Barat Daya",
+      "latitude": -0.79934,
+      "longitude": 132.73035,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-barat-daya/kota-sorong",
+      "name": "Kota Sorong",
+      "province": "Papua Barat Daya",
+      "latitude": -0.85851,
+      "longitude": 131.3108,
+      "utcOffsetHours": 9,
+      "source": "bmkg",
+      "bmkgCitySlug": "sorong"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-jayawijaya",
+      "name": "Kabupaten Jayawijaya",
+      "province": "Papua Pegunungan",
+      "latitude": -4.08832,
+      "longitude": 138.86344,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-lanny-jaya",
+      "name": "Kabupaten Lanny Jaya",
+      "province": "Papua Pegunungan",
+      "latitude": -3.95679,
+      "longitude": 138.39436,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-mamberamo-tengah",
+      "name": "Kabupaten Mamberamo Tengah",
+      "province": "Papua Pegunungan",
+      "latitude": -3.54453,
+      "longitude": 138.98086,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-nduga",
+      "name": "Kabupaten Nduga",
+      "province": "Papua Pegunungan",
+      "latitude": -4.40241,
+      "longitude": 138.32526,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-pegunungan-bintang",
+      "name": "Kabupaten Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "latitude": -4.54531,
+      "longitude": 140.54502,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-tolikara",
+      "name": "Kabupaten Tolikara",
+      "province": "Papua Pegunungan",
+      "latitude": -3.48414,
+      "longitude": 138.41439,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-yahukimo",
+      "name": "Kabupaten Yahukimo",
+      "province": "Papua Pegunungan",
+      "latitude": -4.4633,
+      "longitude": 139.55942,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-pegunungan/kabupaten-yalimo",
+      "name": "Kabupaten Yalimo",
+      "province": "Papua Pegunungan",
+      "latitude": -3.79593,
+      "longitude": 139.49471,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-selatan/kabupaten-asmat",
+      "name": "Kabupaten Asmat",
+      "province": "Papua Selatan",
+      "latitude": -5.36723,
+      "longitude": 138.64585,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-selatan/kabupaten-boven-digoel",
+      "name": "Kabupaten Boven Digoel",
+      "province": "Papua Selatan",
+      "latitude": -5.9998,
+      "longitude": 140.39455,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-selatan/kabupaten-mappi",
+      "name": "Kabupaten Mappi",
+      "province": "Papua Selatan",
+      "latitude": -6.49958,
+      "longitude": 139.39139,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-selatan/kabupaten-merauke",
+      "name": "Kabupaten Merauke",
+      "province": "Papua Selatan",
+      "latitude": -7.79186,
+      "longitude": 140.19362,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-deiyai",
+      "name": "Kabupaten Deiyai",
+      "province": "Papua Tengah",
+      "latitude": -4.19739,
+      "longitude": 136.40834,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-dogiyai",
+      "name": "Kabupaten Dogiyai",
+      "province": "Papua Tengah",
+      "latitude": -4.06381,
+      "longitude": 135.68191,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-intan-jaya",
+      "name": "Kabupaten Intan Jaya",
+      "province": "Papua Tengah",
+      "latitude": -3.52233,
+      "longitude": 136.7993,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-mimika",
+      "name": "Kabupaten Mimika",
+      "province": "Papua Tengah",
+      "latitude": -4.51808,
+      "longitude": 136.81529,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-nabire",
+      "name": "Kabupaten Nabire",
+      "province": "Papua Tengah",
+      "latitude": -3.38931,
+      "longitude": 135.63319,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-paniai",
+      "name": "Kabupaten Paniai",
+      "province": "Papua Tengah",
+      "latitude": -3.79637,
+      "longitude": 136.4922,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-puncak",
+      "name": "Kabupaten Puncak",
+      "province": "Papua Tengah",
+      "latitude": -3.66813,
+      "longitude": 137.4504,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "papua-tengah/kabupaten-puncak-jaya",
+      "name": "Kabupaten Puncak Jaya",
+      "province": "Papua Tengah",
+      "latitude": -3.4387,
+      "longitude": 137.90225,
+      "utcOffsetHours": 9,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-bengkalis",
+      "name": "Kabupaten Bengkalis",
+      "province": "Riau",
+      "latitude": 1.28326,
+      "longitude": 101.56044,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-indragiri-hilir",
+      "name": "Kabupaten Indragiri Hilir",
+      "province": "Riau",
+      "latitude": -0.23576,
+      "longitude": 103.15723,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-indragiri-hulu",
+      "name": "Kabupaten Indragiri Hulu",
+      "province": "Riau",
+      "latitude": -0.54401,
+      "longitude": 102.32855,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-kampar",
+      "name": "Kabupaten Kampar",
+      "province": "Riau",
+      "latitude": 0.32009,
+      "longitude": 101.07144,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-kepulauan-meranti",
+      "name": "Kabupaten Kepulauan Meranti",
+      "province": "Riau",
+      "latitude": 0.86719,
+      "longitude": 102.72801,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-kuantan-singingi",
+      "name": "Kabupaten Kuantan Singingi",
+      "province": "Riau",
+      "latitude": -0.47762,
+      "longitude": 101.50578,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-pelalawan",
+      "name": "Kabupaten Pelalawan",
+      "province": "Riau",
+      "latitude": 0.20763,
+      "longitude": 102.2534,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-rokan-hilir",
+      "name": "Kabupaten Rokan Hilir",
+      "province": "Riau",
+      "latitude": 1.76945,
+      "longitude": 100.75068,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-rokan-hulu",
+      "name": "Kabupaten Rokan Hulu",
+      "province": "Riau",
+      "latitude": 0.94284,
+      "longitude": 100.50723,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kabupaten-siak",
+      "name": "Kabupaten Siak",
+      "province": "Riau",
+      "latitude": 0.818,
+      "longitude": 101.86979,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kota-dumai",
+      "name": "Kota Dumai",
+      "province": "Riau",
+      "latitude": 1.81351,
+      "longitude": 101.29298,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "riau/kota-pekanbaru",
+      "name": "Kota Pekanbaru",
+      "province": "Riau",
+      "latitude": 0.55118,
+      "longitude": 101.46713,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "pekanbaru"
+    },
+    {
+      "id": "sulawesi-barat/kabupaten-majene",
+      "name": "Kabupaten Majene",
+      "province": "Sulawesi Barat",
+      "latitude": -3.15389,
+      "longitude": 118.919,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-barat/kabupaten-mamasa",
+      "name": "Kabupaten Mamasa",
+      "province": "Sulawesi Barat",
+      "latitude": -2.94625,
+      "longitude": 119.31526,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-barat/kabupaten-mamuju",
+      "name": "Kabupaten Mamuju",
+      "province": "Sulawesi Barat",
+      "latitude": -2.52396,
+      "longitude": 119.34393,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-barat/kabupaten-mamuju-tengah",
+      "name": "Kabupaten Mamuju Tengah",
+      "province": "Sulawesi Barat",
+      "latitude": -2.00096,
+      "longitude": 119.51405,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-barat/kabupaten-pasangkayu",
+      "name": "Kabupaten Pasangkayu",
+      "province": "Sulawesi Barat",
+      "latitude": -1.48519,
+      "longitude": 119.50568,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-barat/kabupaten-polewali-mandar",
+      "name": "Kabupaten Polewali Mandar",
+      "province": "Sulawesi Barat",
+      "latitude": -3.31338,
+      "longitude": 119.14299,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-bantaeng",
+      "name": "Kabupaten Bantaeng",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.49361,
+      "longitude": 119.98565,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-barru",
+      "name": "Kabupaten Barru",
+      "province": "Sulawesi Selatan",
+      "latitude": -4.44173,
+      "longitude": 119.69723,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-bone",
+      "name": "Kabupaten Bone",
+      "province": "Sulawesi Selatan",
+      "latitude": -4.69443,
+      "longitude": 120.12882,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-bulukumba",
+      "name": "Kabupaten Bulukumba",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.42843,
+      "longitude": 120.2306,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-enrekang",
+      "name": "Kabupaten Enrekang",
+      "province": "Sulawesi Selatan",
+      "latitude": -3.50847,
+      "longitude": 119.87428,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-gowa",
+      "name": "Kabupaten Gowa",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.30259,
+      "longitude": 119.71786,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-jeneponto",
+      "name": "Kabupaten Jeneponto",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.57008,
+      "longitude": 119.68725,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-kepulauan-selayar",
+      "name": "Kabupaten Kepulauan Selayar",
+      "province": "Sulawesi Selatan",
+      "latitude": -6.10135,
+      "longitude": 120.49845,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-luwu",
+      "name": "Kabupaten Luwu",
+      "province": "Sulawesi Selatan",
+      "latitude": -3.32591,
+      "longitude": 120.20447,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-luwu-timur",
+      "name": "Kabupaten Luwu Timur",
+      "province": "Sulawesi Selatan",
+      "latitude": -2.55348,
+      "longitude": 121.1234,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-luwu-utara",
+      "name": "Kabupaten Luwu Utara",
+      "province": "Sulawesi Selatan",
+      "latitude": -2.3953,
+      "longitude": 120.16228,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-maros",
+      "name": "Kabupaten Maros",
+      "province": "Sulawesi Selatan",
+      "latitude": -4.99485,
+      "longitude": 119.72315,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-pangkajene-dan-kepulauan",
+      "name": "Kabupaten Pangkajene Dan Kepulauan",
+      "province": "Sulawesi Selatan",
+      "latitude": -4.79201,
+      "longitude": 119.62894,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-pinrang",
+      "name": "Kabupaten Pinrang",
+      "province": "Sulawesi Selatan",
+      "latitude": -3.63866,
+      "longitude": 119.60803,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-sidenreng-rappang",
+      "name": "Kabupaten Sidenreng Rappang",
+      "province": "Sulawesi Selatan",
+      "latitude": -3.81982,
+      "longitude": 119.94968,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-sinjai",
+      "name": "Kabupaten Sinjai",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.20096,
+      "longitude": 120.14775,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-soppeng",
+      "name": "Kabupaten Soppeng",
+      "province": "Sulawesi Selatan",
+      "latitude": -4.33973,
+      "longitude": 119.89567,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-takalar",
+      "name": "Kabupaten Takalar",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.41804,
+      "longitude": 119.49941,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-tana-toraja",
+      "name": "Kabupaten Tana Toraja",
+      "province": "Sulawesi Selatan",
+      "latitude": -3.11061,
+      "longitude": 119.71211,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-toraja-utara",
+      "name": "Kabupaten Toraja Utara",
+      "province": "Sulawesi Selatan",
+      "latitude": -2.87256,
+      "longitude": 119.86048,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kabupaten-wajo",
+      "name": "Kabupaten Wajo",
+      "province": "Sulawesi Selatan",
+      "latitude": -3.99433,
+      "longitude": 120.17287,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kota-makassar",
+      "name": "Kota Makassar",
+      "province": "Sulawesi Selatan",
+      "latitude": -5.1292,
+      "longitude": 119.47282,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "makassar"
+    },
+    {
+      "id": "sulawesi-selatan/kota-palopo",
+      "name": "Kota Palopo",
+      "province": "Sulawesi Selatan",
+      "latitude": -2.97958,
+      "longitude": 120.14434,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-selatan/kota-parepare",
+      "name": "Kota Parepare",
+      "province": "Sulawesi Selatan",
+      "latitude": -4.03527,
+      "longitude": 119.66837,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-banggai",
+      "name": "Kabupaten Banggai",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.01947,
+      "longitude": 122.58958,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-banggai-kepulauan",
+      "name": "Kabupaten Banggai Kepulauan",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.63558,
+      "longitude": 123.1556,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-banggai-laut",
+      "name": "Kabupaten Banggai Laut",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.63524,
+      "longitude": 123.53751,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-buol",
+      "name": "Kabupaten Buol",
+      "province": "Sulawesi Tengah",
+      "latitude": 0.98,
+      "longitude": 121.38377,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-donggala",
+      "name": "Kabupaten Donggala",
+      "province": "Sulawesi Tengah",
+      "latitude": -0.79679,
+      "longitude": 119.96302,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-morowali",
+      "name": "Kabupaten Morowali",
+      "province": "Sulawesi Tengah",
+      "latitude": -2.67795,
+      "longitude": 121.87333,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-morowali-utara",
+      "name": "Kabupaten Morowali Utara",
+      "province": "Sulawesi Tengah",
+      "latitude": -2.39656,
+      "longitude": 121.41475,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-parigi-moutong",
+      "name": "Kabupaten Parigi Moutong",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.16627,
+      "longitude": 120.38402,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-poso",
+      "name": "Kabupaten Poso",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.67999,
+      "longitude": 120.53666,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-sigi",
+      "name": "Kabupaten Sigi",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.41215,
+      "longitude": 119.97541,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-tojo-una-una",
+      "name": "Kabupaten Tojo Una Una",
+      "province": "Sulawesi Tengah",
+      "latitude": -1.23577,
+      "longitude": 121.51988,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kabupaten-toli-toli",
+      "name": "Kabupaten Toli Toli",
+      "province": "Sulawesi Tengah",
+      "latitude": 0.92533,
+      "longitude": 120.73105,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tengah/kota-palu",
+      "name": "Kota Palu",
+      "province": "Sulawesi Tengah",
+      "latitude": -0.83953,
+      "longitude": 119.90968,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "palu"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-bombana",
+      "name": "Kabupaten Bombana",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.65361,
+      "longitude": 121.82966,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-buton",
+      "name": "Kabupaten Buton",
+      "province": "Sulawesi Tenggara",
+      "latitude": -5.30967,
+      "longitude": 122.92355,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-buton-selatan",
+      "name": "Kabupaten Buton Selatan",
+      "province": "Sulawesi Tenggara",
+      "latitude": -5.58477,
+      "longitude": 122.70452,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-buton-tengah",
+      "name": "Kabupaten Buton Tengah",
+      "province": "Sulawesi Tenggara",
+      "latitude": -5.29937,
+      "longitude": 122.45011,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-buton-utara",
+      "name": "Kabupaten Buton Utara",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.69829,
+      "longitude": 123.00865,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-kolaka",
+      "name": "Kabupaten Kolaka",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.60535,
+      "longitude": 121.66889,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-kolaka-timur",
+      "name": "Kabupaten Kolaka Timur",
+      "province": "Sulawesi Tenggara",
+      "latitude": -3.79303,
+      "longitude": 121.60272,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-kolaka-utara",
+      "name": "Kabupaten Kolaka Utara",
+      "province": "Sulawesi Tenggara",
+      "latitude": -3.26671,
+      "longitude": 121.13793,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-konawe",
+      "name": "Kabupaten Konawe",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.11626,
+      "longitude": 122.03775,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-konawe-kepulauan",
+      "name": "Kabupaten Konawe Kepulauan",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.11274,
+      "longitude": 123.08367,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-konawe-selatan",
+      "name": "Kabupaten Konawe Selatan",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.26398,
+      "longitude": 122.41745,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-konawe-utara",
+      "name": "Kabupaten Konawe Utara",
+      "province": "Sulawesi Tenggara",
+      "latitude": -3.38529,
+      "longitude": 122.02034,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-muna",
+      "name": "Kabupaten Muna",
+      "province": "Sulawesi Tenggara",
+      "latitude": -5.22836,
+      "longitude": 122.45141,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-muna-barat",
+      "name": "Kabupaten Muna Barat",
+      "province": "Sulawesi Tenggara",
+      "latitude": -4.82875,
+      "longitude": 122.50183,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kabupaten-wakatobi",
+      "name": "Kabupaten Wakatobi",
+      "province": "Sulawesi Tenggara",
+      "latitude": -5.30626,
+      "longitude": 123.58302,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kota-bau-bau",
+      "name": "Kota Bau Bau",
+      "province": "Sulawesi Tenggara",
+      "latitude": -5.43747,
+      "longitude": 122.6734,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-tenggara/kota-kendari",
+      "name": "Kota Kendari",
+      "province": "Sulawesi Tenggara",
+      "latitude": -3.99583,
+      "longitude": 122.53203,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "kendari"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-bolaang-mongondow",
+      "name": "Kabupaten Bolaang Mongondow",
+      "province": "Sulawesi Utara",
+      "latitude": 0.70458,
+      "longitude": 124.03341,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-bolaang-mongondow-selatan",
+      "name": "Kabupaten Bolaang Mongondow Selatan",
+      "province": "Sulawesi Utara",
+      "latitude": 0.29883,
+      "longitude": 123.67224,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-bolaang-mongondow-timur",
+      "name": "Kabupaten Bolaang Mongondow Timur",
+      "province": "Sulawesi Utara",
+      "latitude": 0.71626,
+      "longitude": 124.5193,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-bolaang-mongondow-utara",
+      "name": "Kabupaten Bolaang Mongondow Utara",
+      "province": "Sulawesi Utara",
+      "latitude": 0.76625,
+      "longitude": 123.47395,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-kep-siau-tagulandang-biaro",
+      "name": "Kabupaten Kep. Siau Tagulandang Biaro",
+      "province": "Sulawesi Utara",
+      "latitude": 2.74055,
+      "longitude": 125.40226,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-kepulauan-sangihe",
+      "name": "Kabupaten Kepulauan Sangihe",
+      "province": "Sulawesi Utara",
+      "latitude": 3.54647,
+      "longitude": 125.54614,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-kepulauan-talaud",
+      "name": "Kabupaten Kepulauan Talaud",
+      "province": "Sulawesi Utara",
+      "latitude": 4.28665,
+      "longitude": 126.78135,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-minahasa",
+      "name": "Kabupaten Minahasa",
+      "province": "Sulawesi Utara",
+      "latitude": 1.25973,
+      "longitude": 124.85996,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-minahasa-selatan",
+      "name": "Kabupaten Minahasa Selatan",
+      "province": "Sulawesi Utara",
+      "latitude": 1.0887,
+      "longitude": 124.52202,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-minahasa-tenggara",
+      "name": "Kabupaten Minahasa Tenggara",
+      "province": "Sulawesi Utara",
+      "latitude": 1.01235,
+      "longitude": 124.71802,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kabupaten-minahasa-utara",
+      "name": "Kabupaten Minahasa Utara",
+      "province": "Sulawesi Utara",
+      "latitude": 1.51508,
+      "longitude": 125.00324,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kota-bitung",
+      "name": "Kota Bitung",
+      "province": "Sulawesi Utara",
+      "latitude": 1.50473,
+      "longitude": 125.13509,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kota-kotamobagu",
+      "name": "Kota Kotamobagu",
+      "province": "Sulawesi Utara",
+      "latitude": 0.71654,
+      "longitude": 124.31847,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sulawesi-utara/kota-manado",
+      "name": "Kota Manado",
+      "province": "Sulawesi Utara",
+      "latitude": 1.51241,
+      "longitude": 124.864,
+      "utcOffsetHours": 8,
+      "source": "bmkg",
+      "bmkgCitySlug": "manado"
+    },
+    {
+      "id": "sulawesi-utara/kota-tomohon",
+      "name": "Kota Tomohon",
+      "province": "Sulawesi Utara",
+      "latitude": 1.3291,
+      "longitude": 124.81801,
+      "utcOffsetHours": 8,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-agam",
+      "name": "Kabupaten Agam",
+      "province": "Sumatera Barat",
+      "latitude": -0.25341,
+      "longitude": 100.17466,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-dharmasraya",
+      "name": "Kabupaten Dharmasraya",
+      "province": "Sumatera Barat",
+      "latitude": -1.12859,
+      "longitude": 101.55652,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-kepulauan-mentawai",
+      "name": "Kabupaten Kepulauan Mentawai",
+      "province": "Sumatera Barat",
+      "latitude": -1.37808,
+      "longitude": 98.92189,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-lima-puluh-kota",
+      "name": "Kabupaten Lima Puluh Kota",
+      "province": "Sumatera Barat",
+      "latitude": 0.02126,
+      "longitude": 100.57421,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-padang-pariaman",
+      "name": "Kabupaten Padang Pariaman",
+      "province": "Sumatera Barat",
+      "latitude": -0.56626,
+      "longitude": 100.22516,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-pasaman",
+      "name": "Kabupaten Pasaman",
+      "province": "Sumatera Barat",
+      "latitude": 0.39133,
+      "longitude": 100.08824,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-pasaman-barat",
+      "name": "Kabupaten Pasaman Barat",
+      "province": "Sumatera Barat",
+      "latitude": 0.20505,
+      "longitude": 99.68634,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-pesisir-selatan",
+      "name": "Kabupaten Pesisir Selatan",
+      "province": "Sumatera Barat",
+      "latitude": -1.73508,
+      "longitude": 100.8787,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-sijunjung",
+      "name": "Kabupaten Sijunjung",
+      "province": "Sumatera Barat",
+      "latitude": -0.6898,
+      "longitude": 101.09776,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-solok",
+      "name": "Kabupaten Solok",
+      "province": "Sumatera Barat",
+      "latitude": -0.98387,
+      "longitude": 100.83847,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-solok-selatan",
+      "name": "Kabupaten Solok Selatan",
+      "province": "Sumatera Barat",
+      "latitude": -1.42395,
+      "longitude": 101.26804,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kabupaten-tanah-datar",
+      "name": "Kabupaten Tanah Datar",
+      "province": "Sumatera Barat",
+      "latitude": -0.4709,
+      "longitude": 100.58538,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kota-bukittinggi",
+      "name": "Kota Bukittinggi",
+      "province": "Sumatera Barat",
+      "latitude": -0.3066,
+      "longitude": 100.3754,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kota-padang",
+      "name": "Kota Padang",
+      "province": "Sumatera Barat",
+      "latitude": -0.90282,
+      "longitude": 100.43439,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "padang"
+    },
+    {
+      "id": "sumatera-barat/kota-padang-panjang",
+      "name": "Kota Padang Panjang",
+      "province": "Sumatera Barat",
+      "latitude": -0.47363,
+      "longitude": 100.40257,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kota-pariaman",
+      "name": "Kota Pariaman",
+      "province": "Sumatera Barat",
+      "latitude": -0.6077,
+      "longitude": 100.14178,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kota-payakumbuh",
+      "name": "Kota Payakumbuh",
+      "province": "Sumatera Barat",
+      "latitude": -0.22323,
+      "longitude": 100.6382,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kota-sawahlunto",
+      "name": "Kota Sawahlunto",
+      "province": "Sumatera Barat",
+      "latitude": -0.65801,
+      "longitude": 100.75755,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-barat/kota-solok",
+      "name": "Kota Solok",
+      "province": "Sumatera Barat",
+      "latitude": -0.7889,
+      "longitude": 100.63557,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-banyuasin",
+      "name": "Kabupaten Banyuasin",
+      "province": "Sumatera Selatan",
+      "latitude": -2.52883,
+      "longitude": 104.69319,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-empat-lawang",
+      "name": "Kabupaten Empat Lawang",
+      "province": "Sumatera Selatan",
+      "latitude": -3.75117,
+      "longitude": 102.9441,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-lahat",
+      "name": "Kabupaten Lahat",
+      "province": "Sumatera Selatan",
+      "latitude": -3.8251,
+      "longitude": 103.39036,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-muara-enim",
+      "name": "Kabupaten Muara Enim",
+      "province": "Sumatera Selatan",
+      "latitude": -3.75119,
+      "longitude": 103.8808,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-musi-banyuasin",
+      "name": "Kabupaten Musi Banyuasin",
+      "province": "Sumatera Selatan",
+      "latitude": -2.44404,
+      "longitude": 103.82888,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-musi-rawas",
+      "name": "Kabupaten Musi Rawas",
+      "province": "Sumatera Selatan",
+      "latitude": -3.16576,
+      "longitude": 103.13338,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-musi-rawas-utara",
+      "name": "Kabupaten Musi Rawas Utara",
+      "province": "Sumatera Selatan",
+      "latitude": -2.73998,
+      "longitude": 102.75101,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-ogan-ilir",
+      "name": "Kabupaten Ogan Ilir",
+      "province": "Sumatera Selatan",
+      "latitude": -3.41985,
+      "longitude": 104.60285,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-ogan-komering-ilir",
+      "name": "Kabupaten Ogan Komering Ilir",
+      "province": "Sumatera Selatan",
+      "latitude": -3.36272,
+      "longitude": 105.40149,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-ogan-komering-ulu",
+      "name": "Kabupaten Ogan Komering Ulu",
+      "province": "Sumatera Selatan",
+      "latitude": -4.08696,
+      "longitude": 104.11161,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-ogan-komering-ulu-selatan",
+      "name": "Kabupaten Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan",
+      "latitude": -4.58687,
+      "longitude": 103.90294,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-ogan-komering-ulu-timur",
+      "name": "Kabupaten Ogan Komering Ulu Timur",
+      "province": "Sumatera Selatan",
+      "latitude": -4.07626,
+      "longitude": 104.56031,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kabupaten-penukal-abab-lematang-ilir",
+      "name": "Kabupaten Penukal Abab Lematang Ilir",
+      "province": "Sumatera Selatan",
+      "latitude": -3.19616,
+      "longitude": 103.99816,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kota-lubuk-linggau",
+      "name": "Kota Lubuk Linggau",
+      "province": "Sumatera Selatan",
+      "latitude": -3.25821,
+      "longitude": 102.86912,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kota-pagar-alam",
+      "name": "Kota Pagar Alam",
+      "province": "Sumatera Selatan",
+      "latitude": -4.12735,
+      "longitude": 103.25524,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-selatan/kota-palembang",
+      "name": "Kota Palembang",
+      "province": "Sumatera Selatan",
+      "latitude": -2.96996,
+      "longitude": 104.73883,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "palembang"
+    },
+    {
+      "id": "sumatera-selatan/kota-prabumulih",
+      "name": "Kota Prabumulih",
+      "province": "Sumatera Selatan",
+      "latitude": -3.4412,
+      "longitude": 104.22231,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-asahan",
+      "name": "Kabupaten Asahan",
+      "province": "Sumatera Utara",
+      "latitude": 2.81515,
+      "longitude": 99.56344,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-batu-bara",
+      "name": "Kabupaten Batu Bara",
+      "province": "Sumatera Utara",
+      "latitude": 3.24043,
+      "longitude": 99.45754,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-dairi",
+      "name": "Kabupaten Dairi",
+      "province": "Sumatera Utara",
+      "latitude": 2.84424,
+      "longitude": 98.27483,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-deli-serdang",
+      "name": "Kabupaten Deli Serdang",
+      "province": "Sumatera Utara",
+      "latitude": 3.48022,
+      "longitude": 98.70057,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-humbang-hasundutan",
+      "name": "Kabupaten Humbang Hasundutan",
+      "province": "Sumatera Utara",
+      "latitude": 2.26877,
+      "longitude": 98.58299,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-karo",
+      "name": "Kabupaten Karo",
+      "province": "Sumatera Utara",
+      "latitude": 3.12271,
+      "longitude": 98.30392,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-labuhanbatu",
+      "name": "Kabupaten Labuhanbatu",
+      "province": "Sumatera Utara",
+      "latitude": 2.28834,
+      "longitude": 100.06468,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-labuhanbatu-selatan",
+      "name": "Kabupaten Labuhanbatu Selatan",
+      "province": "Sumatera Utara",
+      "latitude": 1.84191,
+      "longitude": 100.14635,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-labuhanbatu-utara",
+      "name": "Kabupaten Labuhanbatu Utara",
+      "province": "Sumatera Utara",
+      "latitude": 2.41767,
+      "longitude": 99.7611,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-langkat",
+      "name": "Kabupaten Langkat",
+      "province": "Sumatera Utara",
+      "latitude": 3.71133,
+      "longitude": 98.22223,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-mandailing-natal",
+      "name": "Kabupaten Mandailing Natal",
+      "province": "Sumatera Utara",
+      "latitude": 0.77923,
+      "longitude": 99.35624,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-nias",
+      "name": "Kabupaten Nias",
+      "province": "Sumatera Utara",
+      "latitude": 1.07538,
+      "longitude": 97.72366,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-nias-barat",
+      "name": "Kabupaten Nias Barat",
+      "province": "Sumatera Utara",
+      "latitude": 1.0296,
+      "longitude": 97.49266,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-nias-selatan",
+      "name": "Kabupaten Nias Selatan",
+      "province": "Sumatera Utara",
+      "latitude": 0.78796,
+      "longitude": 97.74609,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-nias-utara",
+      "name": "Kabupaten Nias Utara",
+      "province": "Sumatera Utara",
+      "latitude": 1.3156,
+      "longitude": 97.35753,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-padang-lawas",
+      "name": "Kabupaten Padang Lawas",
+      "province": "Sumatera Utara",
+      "latitude": 1.14868,
+      "longitude": 99.84966,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-padang-lawas-utara",
+      "name": "Kabupaten Padang Lawas Utara",
+      "province": "Sumatera Utara",
+      "latitude": 1.59262,
+      "longitude": 99.76291,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-pakpak-bharat",
+      "name": "Kabupaten Pakpak Bharat",
+      "province": "Sumatera Utara",
+      "latitude": 2.56142,
+      "longitude": 98.24408,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-samosir",
+      "name": "Kabupaten Samosir",
+      "province": "Sumatera Utara",
+      "latitude": 2.56119,
+      "longitude": 98.7257,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-serdang-bedagai",
+      "name": "Kabupaten Serdang Bedagai",
+      "province": "Sumatera Utara",
+      "latitude": 3.36136,
+      "longitude": 99.06878,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-simalungun",
+      "name": "Kabupaten Simalungun",
+      "province": "Sumatera Utara",
+      "latitude": 2.96658,
+      "longitude": 99.01228,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-tapanuli-selatan",
+      "name": "Kabupaten Tapanuli Selatan",
+      "province": "Sumatera Utara",
+      "latitude": 1.49333,
+      "longitude": 99.26257,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-tapanuli-tengah",
+      "name": "Kabupaten Tapanuli Tengah",
+      "province": "Sumatera Utara",
+      "latitude": 1.86125,
+      "longitude": 98.64102,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-tapanuli-utara",
+      "name": "Kabupaten Tapanuli Utara",
+      "province": "Sumatera Utara",
+      "latitude": 1.9991,
+      "longitude": 99.06999,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kabupaten-toba",
+      "name": "Kabupaten Toba",
+      "province": "Sumatera Utara",
+      "latitude": 2.39144,
+      "longitude": 99.24769,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-binjai",
+      "name": "Kota Binjai",
+      "province": "Sumatera Utara",
+      "latitude": 3.60722,
+      "longitude": 98.48583,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-gunungsitoli",
+      "name": "Kota Gunungsitoli",
+      "province": "Sumatera Utara",
+      "latitude": 1.28512,
+      "longitude": 97.56574,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-medan",
+      "name": "Kota Medan",
+      "province": "Sumatera Utara",
+      "latitude": 3.63143,
+      "longitude": 98.66641,
+      "utcOffsetHours": 7,
+      "source": "bmkg",
+      "bmkgCitySlug": "medan"
+    },
+    {
+      "id": "sumatera-utara/kota-padang-sidempuan",
+      "name": "Kota Padang Sidempuan",
+      "province": "Sumatera Utara",
+      "latitude": 1.39677,
+      "longitude": 99.2808,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-pematangsiantar",
+      "name": "Kota Pematangsiantar",
+      "province": "Sumatera Utara",
+      "latitude": 2.95998,
+      "longitude": 99.05943,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-sibolga",
+      "name": "Kota Sibolga",
+      "province": "Sumatera Utara",
+      "latitude": 1.7393,
+      "longitude": 98.7895,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-tanjung-balai",
+      "name": "Kota Tanjung Balai",
+      "province": "Sumatera Utara",
+      "latitude": 2.96797,
+      "longitude": 99.79878,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    },
+    {
+      "id": "sumatera-utara/kota-tebing-tinggi",
+      "name": "Kota Tebing Tinggi",
+      "province": "Sumatera Utara",
+      "latitude": 3.32405,
+      "longitude": 99.15543,
+      "utcOffsetHours": 7,
+      "source": "calculated"
+    }
+  ]
+}

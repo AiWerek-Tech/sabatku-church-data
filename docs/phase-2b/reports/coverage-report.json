@@ -1,0 +1,427 @@
+{
+  "generated_at": "2026-12-12T20:53:24.901Z",
+  "country_id": "ID",
+  "status": "COMPLETE_ALL_3_INDONESIA_UNIONS",
+  "unions_loaded": [
+    "EIUC/UKIKT (EIUC)",
+    "CIUM/UIKT (WIUM)",
+    "WIUM/UIKB (WEIN)"
+  ],
+  "pending_unions": [],
+  "totals_by_category": [
+    {
+      "entity_category": "church",
+      "count": 2490,
+      "with_gps": 1843
+    },
+    {
+      "entity_category": "school",
+      "count": 377,
+      "with_gps": 343
+    },
+    {
+      "entity_category": "health",
+      "count": 17,
+      "with_gps": 15
+    },
+    {
+      "entity_category": "media",
+      "count": 3,
+      "with_gps": 2
+    },
+    {
+      "entity_category": "other",
+      "count": 1,
+      "with_gps": 1
+    },
+    {
+      "entity_category": "publishing",
+      "count": 1,
+      "with_gps": 1
+    }
+  ],
+  "churches_by_subtype_and_source": [
+    {
+      "entity_subtype": "church",
+      "primary_source": "adventist_directory",
+      "count": 2101,
+      "with_gps": 1588
+    },
+    {
+      "entity_subtype": "church",
+      "primary_source": "osm",
+      "count": 11,
+      "with_gps": 11
+    },
+    {
+      "entity_subtype": "company",
+      "primary_source": "adventist_directory",
+      "count": 378,
+      "with_gps": 244
+    }
+  ],
+  "churches_linked_to_valid_org": 2490,
+  "churches_by_union": [
+    {
+      "union_code": "EIUC",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_name_id": "Uni Konferens Indonesia Kawasan Timur",
+      "union_name_en": "East Indonesia Union Conference",
+      "church_count": 1181,
+      "churches_cch": 1121,
+      "companies_cco": 55,
+      "with_gps": 765,
+      "with_region": 1071
+    },
+    {
+      "union_code": "WIUM",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_name_id": "Uni Indonesia Kawasan Tengah",
+      "union_name_en": "Central Indonesia Union Mission",
+      "church_count": 684,
+      "churches_cch": 496,
+      "companies_cco": 184,
+      "with_gps": 507,
+      "with_region": 561
+    },
+    {
+      "union_code": "WEIN",
+      "union_ui_abbrev": "WIUM/UIKB",
+      "union_name_id": "Uni Indonesia Kawasan Barat",
+      "union_name_en": "West Indonesia Union Mission",
+      "church_count": 625,
+      "churches_cch": 484,
+      "companies_cco": 139,
+      "with_gps": 571,
+      "with_region": 600
+    }
+  ],
+  "churches_by_field_all_24": [
+    {
+      "structure_id": 30247,
+      "orgmast_code": "BMGO",
+      "display_abbrev": "DMBMG",
+      "field_name_id": "Daerah Misi Bolaang Mongondow dan Gorontalo",
+      "field_name_en": "Bolaang Mongondow and Gorontalo Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 87,
+      "churches_cch": 80,
+      "companies_cco": 6,
+      "with_gps": 68
+    },
+    {
+      "structure_id": 53186,
+      "orgmast_code": "LUTA",
+      "display_abbrev": "DMLTT",
+      "field_name_id": "Daerah Misi Luwu Tana Toraja",
+      "field_name_en": "Luwu Tana Toraja Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 43,
+      "churches_cch": 40,
+      "companies_cco": 3,
+      "with_gps": 35
+    },
+    {
+      "structure_id": 13398,
+      "orgmast_code": "MLKM",
+      "display_abbrev": "DMM",
+      "field_name_id": "Daerah Misi Maluku",
+      "field_name_en": "Maluku Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 62,
+      "churches_cch": 58,
+      "companies_cco": 4,
+      "with_gps": 36
+    },
+    {
+      "structure_id": 53909,
+      "orgmast_code": "NMBI",
+      "display_abbrev": "DMMUB",
+      "field_name_id": "Daerah Misi Minahasa Utara dan Bitung",
+      "field_name_en": "North Minahasa Bitung Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 146,
+      "churches_cch": 145,
+      "companies_cco": 0,
+      "with_gps": 57
+    },
+    {
+      "structure_id": 13401,
+      "orgmast_code": "STIM",
+      "display_abbrev": "DMNU",
+      "field_name_id": "Daerah Misi Nusa Utara",
+      "field_name_en": "Northern Island Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 73,
+      "churches_cch": 66,
+      "companies_cco": 7,
+      "with_gps": 63
+    },
+    {
+      "structure_id": 13410,
+      "orgmast_code": "IRJM",
+      "display_abbrev": "DMP",
+      "field_name_id": "Daerah Misi Papua",
+      "field_name_en": "Papua Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 120,
+      "churches_cch": 102,
+      "companies_cco": 16,
+      "with_gps": 92
+    },
+    {
+      "structure_id": 52489,
+      "orgmast_code": "WESP",
+      "display_abbrev": "DMPB",
+      "field_name_id": "Daerah Misi Papua Barat",
+      "field_name_en": "West Papua Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 32,
+      "churches_cch": 30,
+      "companies_cco": 2,
+      "with_gps": 26
+    },
+    {
+      "structure_id": 180273,
+      "orgmast_code": "PABD",
+      "display_abbrev": "DMPBD",
+      "field_name_id": "Daerah Misi Papua Barat Daya",
+      "field_name_en": "Papua Barat Daya Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 28,
+      "churches_cch": 26,
+      "companies_cco": 2,
+      "with_gps": 22
+    },
+    {
+      "structure_id": 180274,
+      "orgmast_code": "PATE",
+      "display_abbrev": "DMPT",
+      "field_name_id": "Daerah Misi Papua Tengah",
+      "field_name_en": "Papua Tengah Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 79,
+      "churches_cch": 73,
+      "companies_cco": 6,
+      "with_gps": 40
+    },
+    {
+      "structure_id": 13409,
+      "orgmast_code": "CSLM",
+      "display_abbrev": "DMST",
+      "field_name_id": "Daerah Misi Sulawesi Tengah",
+      "field_name_en": "Central Sulawesi Mission",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 72,
+      "churches_cch": 66,
+      "companies_cco": 6,
+      "with_gps": 56
+    },
+    {
+      "structure_id": 13400,
+      "orgmast_code": "NMNC",
+      "display_abbrev": "KMMU",
+      "field_name_id": "Konferens Manado dan Maluku Utara",
+      "field_name_en": "Manado and North Maluku Conference",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 150,
+      "churches_cch": 150,
+      "companies_cco": 0,
+      "with_gps": 126
+    },
+    {
+      "structure_id": 13412,
+      "orgmast_code": "SMHC",
+      "display_abbrev": "KM",
+      "field_name_id": "Konferens Minahasa",
+      "field_name_en": "Minahasa Conference",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 249,
+      "churches_cch": 249,
+      "companies_cco": 0,
+      "with_gps": 118
+    },
+    {
+      "structure_id": 13411,
+      "orgmast_code": "SSUC",
+      "display_abbrev": "KSS",
+      "field_name_id": "Konferens Sulawesi Selatan",
+      "field_name_en": "South Sulawesi Conference",
+      "union_ui_abbrev": "EIUC/UKIKT",
+      "union_code": "EIUC",
+      "church_count": 39,
+      "churches_cch": 35,
+      "companies_cco": 3,
+      "with_gps": 25
+    },
+    {
+      "structure_id": 13135,
+      "orgmast_code": "SSUM",
+      "display_abbrev": "DSKS",
+      "field_name_id": "Daerah Sumatera Kawasan Selatan",
+      "field_name_en": "South Sumatra Mission",
+      "union_ui_abbrev": "WIUM/UIKB",
+      "union_code": "WEIN",
+      "church_count": 108,
+      "churches_cch": 78,
+      "companies_cco": 30,
+      "with_gps": 101
+    },
+    {
+      "structure_id": 13125,
+      "orgmast_code": "CSUM",
+      "display_abbrev": "DSKT",
+      "field_name_id": "Daerah Sumatera Kawasan Tengah",
+      "field_name_en": "Central Sumatra Mission",
+      "union_ui_abbrev": "WIUM/UIKB",
+      "union_code": "WEIN",
+      "church_count": 159,
+      "churches_cch": 121,
+      "companies_cco": 38,
+      "with_gps": 138
+    },
+    {
+      "structure_id": 13133,
+      "orgmast_code": "NSUM",
+      "display_abbrev": "DSKU",
+      "field_name_id": "Daerah Sumatera Kawasan Utara",
+      "field_name_en": "North Sumatra Mission",
+      "union_ui_abbrev": "WIUM/UIKB",
+      "union_code": "WEIN",
+      "church_count": 271,
+      "churches_cch": 212,
+      "companies_cco": 58,
+      "with_gps": 254
+    },
+    {
+      "structure_id": 180285,
+      "orgmast_code": "JABA",
+      "display_abbrev": "KJBt",
+      "field_name_id": "Konferens Jakarta-Banten",
+      "field_name_en": "Jakarta-Banten Conference",
+      "union_ui_abbrev": "WIUM/UIKB",
+      "union_code": "WEIN",
+      "church_count": 87,
+      "churches_cch": 73,
+      "companies_cco": 13,
+      "with_gps": 78
+    },
+    {
+      "structure_id": 29901,
+      "orgmast_code": "CJAV",
+      "display_abbrev": "DJKT",
+      "field_name_id": "Daerah Jawa Kawasan Tengah",
+      "field_name_en": "Central Java Mission",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 61,
+      "churches_cch": 39,
+      "companies_cco": 22,
+      "with_gps": 61
+    },
+    {
+      "structure_id": 20210,
+      "orgmast_code": "EKLM",
+      "display_abbrev": "DKKT",
+      "field_name_id": "Daerah Kalimantan Kawasan Timur",
+      "field_name_en": "East Kalimantan Mission",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 93,
+      "churches_cch": 61,
+      "companies_cco": 31,
+      "with_gps": 73
+    },
+    {
+      "structure_id": 13134,
+      "orgmast_code": "NTEM",
+      "display_abbrev": "DNT",
+      "field_name_id": "Daerah Nusa Tenggara",
+      "field_name_en": "Nusa Tenggara Mission",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 134,
+      "churches_cch": 102,
+      "companies_cco": 29,
+      "with_gps": 56
+    },
+    {
+      "structure_id": 13132,
+      "orgmast_code": "JAKC",
+      "display_abbrev": "KDKJ",
+      "field_name_id": "Konferens DKI Jakarta dan Sekitarnya",
+      "field_name_en": "Jakarta Conference",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 147,
+      "churches_cch": 125,
+      "companies_cco": 22,
+      "with_gps": 131
+    },
+    {
+      "structure_id": 13137,
+      "orgmast_code": "WJVC",
+      "display_abbrev": "KJB",
+      "field_name_id": "Konferens Jawa Barat",
+      "field_name_en": "West Java Conference",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 58,
+      "churches_cch": 50,
+      "companies_cco": 8,
+      "with_gps": 56
+    },
+    {
+      "structure_id": 13127,
+      "orgmast_code": "EJVC",
+      "display_abbrev": "KJKT",
+      "field_name_id": "Konferens Jawa Kawasan Timur",
+      "field_name_en": "East Java Conference",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 113,
+      "churches_cch": 80,
+      "companies_cco": 33,
+      "with_gps": 108
+    },
+    {
+      "structure_id": 20211,
+      "orgmast_code": "WKLM",
+      "display_abbrev": "WKB",
+      "field_name_id": "Wilayah Kalimantan Barat",
+      "field_name_en": "West Kalimantan Region",
+      "union_ui_abbrev": "CIUM/UIKT",
+      "union_code": "WIUM",
+      "church_count": 77,
+      "churches_cch": 38,
+      "companies_cco": 39,
+      "with_gps": 22
+    }
+  ],
+  "verified_sogokmo_record": {
+    "entity_id": "ent:id:irjm:sogokmo",
+    "name": "GMAHK Jemaat Sogokmo",
+    "name_official": "Sogokmo",
+    "orgmast_type_code": "CCH",
+    "entity_subtype": "church",
+    "parent_org_id": "org:13410",
+    "union_org_id": "org:13408",
+    "division_org_id": "org:13370",
+    "published_membership_count": 130,
+    "membership_period": "directory_snapshot_2026-12-12",
+    "directory_url": "https://www.adventistdirectory.org/ViewEntity.aspx?EntityID=149019",
+    "external_ids": "adventist_directory_id=149019, orgmast_code=ATEISOG"
+  }
+}
