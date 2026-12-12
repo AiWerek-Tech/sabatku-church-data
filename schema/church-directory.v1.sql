@@ -137,10 +137,13 @@ CREATE TABLE entity_redirects (
     redirected_at TEXT NOT NULL
 );
 
-CREATE VIRTUAL TABLE directory_fts USING fts5(
-    entity_id UNINDEXED,
-    entity_category UNINDEXED,
-    country_id UNINDEXED,
+CREATE VIRTUAL TABLE directory_fts USING fts4(
+    entity_id,
+    entity_category,
+    country_id,
     searchable_text,
-    tokenize = 'unicode61 remove_diacritics 2'
+    notindexed=entity_id,
+    notindexed=entity_category,
+    notindexed=country_id,
+    tokenize=unicode61
 );
