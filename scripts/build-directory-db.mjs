@@ -316,6 +316,21 @@ function main() {
   const redirectsDoc = readJson(path.join(ID_DIR, "redirects.json"));
 
   const orgEnrichBySid = new Map(orgEnrichList.map((o) => [o.structure_id, o]));
+  // Merge organization website enrichments from international country folders (MY, TL, etc.)
+  const countriesRoot = path.join(ROOT, "data", "countries");
+  const intlCountryCodes = fs
+    .readdirSync(countriesRoot, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && d.name !== "ID" && fs.existsSync(path.join(countriesRoot, d.name, "directory-entities.json")))
+    .map((d) => d.name)
+    .sort();
+  for (const cc of intlCountryCodes) {
+    const p = path.join(countriesRoot, cc, "organization-enrichment.json");
+    if (fs.existsSync(p)) {
+      for (const o of readJson(p).organizations ?? []) {
+        if (!orgEnrichBySid.has(o.structure_id)) orgEnrichBySid.set(o.structure_id, o);
+      }
+    }
+  }
   const enrichedOrganizations = orgsDoc.organizations.map((o) => {
     const enr = orgEnrichBySid.get(o.structure_id);
     if (!enr) return o;
@@ -903,6 +918,96 @@ function main() {
   const releaseTag = `directory-${datasetVersion}`;
   const releaseBase = `https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/${releaseTag}`;
 
+  const countriesManifest = {
+    ID: {
+      packId: "ID",
+      countryName: "Indonesia",
+      namingConvention: "indonesian_gmahk",
+      fileName: "country-ID.db.gz",
+      url: `${releaseBase}/country-ID.db.gz`,
+      compressedBytes: fs.statSync(idGzPath).size,
+      uncompressedBytes: fs.statSync(idDbPath).size,
+      sha256Compressed: idGzSha,
+      sha256Uncompressed: idDbSha,
+      counts
+    }
+  };
+
+  const shaLines = [
+    `${coreGzSha}  core-org-global.db.gz`,
+    `${idGzSha}  country-ID.db.gz`
+  ];
+
+  // Build additional international country packs (e.g. MY, TL) preserving official English names
+  for (const cc of intlCountryCodes) {
+    const doc = readJson(path.join(countriesRoot, cc, "directory-entities.json"));
+    const intlEntities = (doc.entities ?? []).map((e) => ({
+      ...e,
+      service_schedules_json: e.service_schedules ? JSON.stringify(e.service_schedules) : null,
+      freshness_confirmed_count: e.freshness_confirmed_count ?? 0,
+      is_active: 1,
+      updated_at: nowIso,
+      sources: [
+        {
+          source_name: "Adventist Organizational Directory (GC ASTR)",
+          source_url: e.directory_url ?? e.source_url ?? "https://www.adventistdirectory.org/",
+          retrieved_at: e.retrieved_at ?? doc.retrieved_at ?? nowIso,
+          license_note: doc.license_note
+        }
+      ]
+    }));
+
+    const intlCounts = {
+      total: intlEntities.length,
+      church: intlEntities.filter((e) => e.entity_category === "church").length,
+      school: intlEntities.filter((e) => e.entity_category === "school").length,
+      health: intlEntities.filter((e) => e.entity_category === "health").length,
+      media: intlEntities.filter((e) => e.entity_category === "media").length,
+      publishing: intlEntities.filter((e) => e.entity_category === "publishing").length,
+      with_gps: intlEntities.filter((e) => typeof e.latitude === "number" && typeof e.longitude === "number").length
+    };
+
+    const ccDbPath = path.join(DIST_DIR, `country-${cc}.db`);
+    const ccGzPath = path.join(DIST_DIR, `country-${cc}.db.gz`);
+    insertDataset(ccDbPath, {
+      countries: countriesDoc.countries,
+      organizations: enrichedOrganizations,
+      entities: intlEntities,
+      redirects: [],
+      metadata: {
+        schema_version: "1",
+        pack_id: cc,
+        naming_convention: doc.naming_convention ?? "official_english",
+        dataset_version: datasetVersion,
+        orgmast_period_id: String(orgsDoc.period_id ?? ""),
+        built_at_utc: nowIso,
+        entity_count: String(intlCounts.total),
+        church_count: String(intlCounts.church),
+        school_count: String(intlCounts.school),
+        health_count: String(intlCounts.health),
+        with_gps_count: String(intlCounts.with_gps)
+      }
+    });
+    gzipDeterministic(ccDbPath, ccGzPath);
+
+    const ccGzSha = sha256File(ccGzPath);
+    const ccDbSha = sha256File(ccDbPath);
+    countriesManifest[cc] = {
+      packId: cc,
+      countryName: doc.country_name ?? cc,
+      namingConvention: doc.naming_convention ?? "official_english",
+      fileName: `country-${cc}.db.gz`,
+      url: `${releaseBase}/country-${cc}.db.gz`,
+      compressedBytes: fs.statSync(ccGzPath).size,
+      uncompressedBytes: fs.statSync(ccDbPath).size,
+      sha256Compressed: ccGzSha,
+      sha256Uncompressed: ccDbSha,
+      counts: intlCounts
+    };
+    shaLines.push(`${ccGzSha}  country-${cc}.db.gz`);
+    console.log(`country-${cc}.db.gz:      ${(fs.statSync(ccGzPath).size / 1024).toFixed(1)} KB (raw ${(fs.statSync(ccDbPath).size / 1024).toFixed(1)} KB) | counts:`, intlCounts);
+  }
+
   const manifest = {
     schemaVersion: 1,
     datasetVersion,
@@ -926,19 +1031,7 @@ function main() {
         countryCount: countriesDoc.countries.length,
         organizationCount: orgsDoc.organizations.length
       },
-      countries: {
-        ID: {
-          packId: "ID",
-          countryName: "Indonesia",
-          fileName: "country-ID.db.gz",
-          url: `${releaseBase}/country-ID.db.gz`,
-          compressedBytes: fs.statSync(idGzPath).size,
-          uncompressedBytes: fs.statSync(idDbPath).size,
-          sha256Compressed: idGzSha,
-          sha256Uncompressed: idDbSha,
-          counts
-        }
-      }
+      countries: countriesManifest
     }
   };
 
@@ -951,7 +1044,7 @@ function main() {
   );
   fs.writeFileSync(
     path.join(DIST_DIR, "SHA256SUMS.txt"),
-    `${coreGzSha}  core-org-global.db.gz\n${idGzSha}  country-ID.db.gz\n`,
+    shaLines.join("\n") + "\n",
     "utf8"
   );
 

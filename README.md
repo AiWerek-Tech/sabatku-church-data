@@ -12,7 +12,10 @@ Repositori resmi pipeline data publik untuk **SabatKu Connect v3.0** — menyedi
 | **TOTAL NASIONAL** | **3 Uni · 24 Daerah** | **27** | **2.101** | **378** | **2.479** |
 
 - **Total Entitas `country-ID.db`:** **`2.889`** (`2.490` gereja/jemaat, `377` sekolah Advent Dapodik + Yearbook, `17` RS/klinik/penerbangan, `3` media, `1` penerbit IPH, `1` lembaga bahasa) + **`992`** organisasi global + **`251`** negara + indeks FTS5 offline.
-- **Ukuran Paket Unduhan:** `country-ID.db.gz` **~967 KB** (`< 1 MB`), `core-org-global.db.gz` **~125 KB**.
+- **Paket Negara Tambahan (Bahasa Inggris Resmi — On-Demand):**
+  - **Malaysia (`country-MY.db.gz`):** **`502`** entitas (`496` jemaat [`427` Church + `69` Company] + `4` sekolah/kolej + `1` Penang Adventist Hospital + `1` Home Health Education Service) di bawah `Malaysia Union Mission` (`5` organisasi).
+  - **Timor-Leste (`country-TL.db.gz`):** **`4`** jemaat (`Fomento I`, `Lospalos`, `Timor-Leste Mission`, `Uma Tolu`) di bawah `Timor-Leste Mission` (`SSD`).
+- **Ukuran Paket Unduhan:** `country-ID.db.gz` **~967 KB**, `country-MY.db.gz` **~245 KB**, `country-TL.db.gz` **~126 KB**, `core-org-global.db.gz` **~125 KB**.
 - **Endpoint Distribusi Publik (setelah dipublikasikan):**
   - Manifest (GitHub Pages): `https://aiwerek-tech.github.io/sabatku-church-data/manifest.json`
   - Paket SQLite (GitHub Releases): `https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-<YYYY.MM.DD>/country-ID.db.gz`

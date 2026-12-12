@@ -12,6 +12,7 @@
     "check:directory-access": "node scripts/import-adventist-directory.mjs --check-access",
     "import:directory": "node scripts/import-adventist-directory.mjs",
     "import:unions": "node scripts/import-union-package.mjs",
+    "import:countries": "node scripts/import-country-package.mjs",
     "fetch:osm": "node scripts/fetch-osm-indonesia.mjs",
     "fetch:dapodik": "node scripts/fetch-dapodik-schools.mjs",
     "build:id": "node scripts/build-directory-db.mjs --country ID",

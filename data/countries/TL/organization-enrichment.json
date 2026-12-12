@@ -1,0 +1,25 @@
+{
+  "country_id": "TL",
+  "source": "adventist_organizational_directory",
+  "snapshot_date": "2026-12-13",
+  "count": 1,
+  "organizations": [
+    {
+      "structure_id": 32142,
+      "orgmast_code": "ATXE11",
+      "admfield_id": "ETIM",
+      "name": "Timor-Leste Mission",
+      "directory_url": "https://www.adventistdirectory.org/ViewAdmField.aspx?AdmFieldID=ETIM",
+      "website_url": "https://adventist.tl",
+      "street_address": "Do Fomento, Fomento 1, Comoro, Dili, Timor-Leste",
+      "postal_code": null,
+      "phone_public": "(670) 7737-8598",
+      "email_public": null,
+      "statistics_text": "Churches: 4 Membership: 727 (as of June 30, 2025) Population: 1,413,000 Pop./Member Ratio: 1,944",
+      "latitude": null,
+      "longitude": null,
+      "coord_precision": "none",
+      "last_verified_at": "2024-12-16T15:00:00.000Z"
+    }
+  ]
+}

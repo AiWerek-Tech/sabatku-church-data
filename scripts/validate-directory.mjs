@@ -151,8 +151,61 @@ function main() {
   `).all();
 
   db.close();
-  console.log("=== Directory Validation PASSED ===");
-  console.log("Entity breakdown:", summary);
+  console.log("=== Directory Validation PASSED (ID) ===");
+  console.log("Entity breakdown (ID):", summary);
+
+  // 7. Validate all additional international country packs registered in manifest (e.g. MY, TL)
+  const INTL_BOUNDS = {
+    MY: { minLat: 0.5, maxLat: 7.6, minLng: 99.5, maxLng: 119.5, fts: ["sabah", "sarawak", "penang", "alor"] },
+    TL: { minLat: -9.6, maxLat: -8.1, minLng: 124.0, maxLng: 127.5, fts: ["fomento", "lospalos", "timor"] }
+  };
+
+  for (const [cc, pack] of Object.entries(manifest.packs.countries)) {
+    if (cc === "ID") continue;
+    const ccDbPath = path.join(ROOT, "dist", `country-${cc}.db`);
+    const ccGzPath = path.join(ROOT, "dist", `country-${cc}.db.gz`);
+    assert(fs.existsSync(ccDbPath), `Missing database ${ccDbPath}`);
+    assert(fs.existsSync(ccGzPath), `Missing compressed package ${ccGzPath}`);
+    assert(pack.sha256Compressed === sha256(ccGzPath), `SHA-256 mismatch on country-${cc}.db.gz`);
+    assert(pack.sha256Uncompressed === sha256(ccDbPath), `SHA-256 mismatch on country-${cc}.db`);
+
+    const cdb = new DatabaseSync(ccDbPath, { readOnly: true });
+    try {
+      const ci = cdb.prepare("PRAGMA integrity_check").all();
+      assert(ci.length === 1 && ci[0].integrity_check === "ok", `${cc} integrity_check failed`);
+      const cfk = cdb.prepare("PRAGMA foreign_key_check").all();
+      assert(cfk.length === 0, `${cc} foreign_key_check failed: ${JSON.stringify(cfk)}`);
+
+      const wrongCountry = cdb.prepare("SELECT COUNT(*) AS c FROM entities WHERE country_id != ?").get(cc).c;
+      assert(wrongCountry === 0, `${cc} pack contains entities with wrong country_id`);
+
+      // International packs MUST preserve original English naming (NEVER apply Indonesian GMAHK prefix!)
+      const gmahkLeak = cdb.prepare("SELECT entity_id, name FROM entities WHERE name LIKE 'GMAHK %'").all();
+      assert(gmahkLeak.length === 0, `${cc} pack must preserve English names without Indonesian GMAHK prefix: ${JSON.stringify(gmahkLeak.slice(0, 5))}`);
+
+      const churchPhones = cdb.prepare("SELECT COUNT(*) AS c FROM entities WHERE entity_category='church' AND phone_public IS NOT NULL").get().c;
+      assert(churchPhones === 0, `${cc} pack leaked personal phone numbers on local congregations`);
+
+      const b = INTL_BOUNDS[cc];
+      if (b) {
+        const oob = cdb.prepare(`
+          SELECT entity_id, name, latitude, longitude FROM entities
+          WHERE latitude IS NOT NULL AND (latitude < ? OR latitude > ? OR longitude < ? OR longitude > ?)
+        `).all(b.minLat, b.maxLat, b.minLng, b.maxLng);
+        assert(oob.length === 0, `${cc} pack has out-of-bounds GPS coords: ${JSON.stringify(oob.slice(0, 5))}`);
+
+        for (const term of b.fts) {
+          const hits = cdb.prepare("SELECT entity_id FROM directory_fts WHERE directory_fts MATCH ? LIMIT 3").all(term);
+          assert(hits.length > 0, `${cc} FTS5 search returned 0 results for '${term}'`);
+        }
+      }
+
+      const cSummary = cdb.prepare("SELECT entity_category, COUNT(*) AS count FROM entities GROUP BY entity_category ORDER BY count DESC").all();
+      console.log(`=== Directory Validation PASSED (${cc}) ===`, cSummary);
+    } finally {
+      cdb.close();
+    }
+  }
 }
 
 main();

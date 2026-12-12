@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026.12.13",
-  "generatedAt": "2026-12-12T20:56:41.428Z",
+  "datasetVersion": "2026.12.13.1",
+  "generatedAt": "2026-12-12T21:32:24.461Z",
   "orgmastPeriodId": 2026412,
   "attributions": [
     "GC ASTR / OrgMast, Adventist Organizational Directory & Adventist Yearbook",
@@ -13,11 +13,11 @@
     "coreGlobal": {
       "packId": "CORE-GLOBAL",
       "fileName": "core-org-global.db.gz",
-      "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13/core-org-global.db.gz",
-      "compressedBytes": 127512,
+      "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13.1/core-org-global.db.gz",
+      "compressedBytes": 127585,
       "uncompressedBytes": 413696,
-      "sha256Compressed": "795cfdfb8e8edfeae7389d4d25a470b315244d38ee434733966783f148ba1eb0",
-      "sha256Uncompressed": "22eba7ee778554a2b780266bcb656c8dc55a0f833c2d86cc36bfcad4c118717a",
+      "sha256Compressed": "72fd36d12708385e8fabbe1fdaf7dc2f81b85eb24aa7fa14e81fdfcc1d1a91e0",
+      "sha256Uncompressed": "b4818ec8f82ac53da1d899edbcd27700bee967cac5fa204d2e1abb295b617179",
       "countryCount": 251,
       "organizationCount": 992
     },
@@ -25,12 +25,13 @@
       "ID": {
         "packId": "ID",
         "countryName": "Indonesia",
+        "namingConvention": "indonesian_gmahk",
         "fileName": "country-ID.db.gz",
-        "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13/country-ID.db.gz",
-        "compressedBytes": 990378,
+        "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13.1/country-ID.db.gz",
+        "compressedBytes": 990445,
         "uncompressedBytes": 5177344,
-        "sha256Compressed": "401d261805657cdec6e9d0fcd51bac570699e4bb01af41762a95c1ffc6fa89c7",
-        "sha256Uncompressed": "2fcbdc639dbc883ddae4f3f3c8595f73a178dd44dce94772c96a49c42120d96d",
+        "sha256Compressed": "a51e167a6314dda059aa620328a0ce2fc17fd4fe9926ae717e6fe40bb4b9ddf2",
+        "sha256Uncompressed": "fbd7051b98d62afe77c0ef75df172e7c3bd6a85e609f337d5c3353a481daafe5",
         "counts": {
           "total": 2889,
           "church": 2490,
@@ -39,6 +40,46 @@
           "media": 3,
           "publishing": 1,
           "with_gps": 2205
+        }
+      },
+      "MY": {
+        "packId": "MY",
+        "countryName": "Malaysia",
+        "namingConvention": "official_english",
+        "fileName": "country-MY.db.gz",
+        "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13.1/country-MY.db.gz",
+        "compressedBytes": 255388,
+        "uncompressedBytes": 1052672,
+        "sha256Compressed": "089cd01549f7dc7413ee1ba794b0a9902b27e4361a3271a9e2e5c5c3d8544428",
+        "sha256Uncompressed": "c6e22963936418fb5560bc9cf52c7e69b4d7dc682009f6a5aa956dc6f66aed18",
+        "counts": {
+          "total": 502,
+          "church": 496,
+          "school": 4,
+          "health": 1,
+          "media": 0,
+          "publishing": 1,
+          "with_gps": 282
+        }
+      },
+      "TL": {
+        "packId": "TL",
+        "countryName": "Timor-Leste",
+        "namingConvention": "official_english",
+        "fileName": "country-TL.db.gz",
+        "url": "https://github.com/AiWerek-Tech/sabatku-church-data/releases/download/directory-2026.12.13.1/country-TL.db.gz",
+        "compressedBytes": 128798,
+        "uncompressedBytes": 413696,
+        "sha256Compressed": "87f31dc5b192c662897b1507f75624d08fa1789b955fc1444910bce2f99c48e9",
+        "sha256Uncompressed": "5780a157dbac4479fad5776008fc4001fc4d77d5b21b0ff99055c184dec88124",
+        "counts": {
+          "total": 4,
+          "church": 4,
+          "school": 0,
+          "health": 0,
+          "media": 0,
+          "publishing": 0,
+          "with_gps": 2
         }
       }
     }
