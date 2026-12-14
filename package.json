@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "SabatKu Connect public church, school, and organization directory pipeline (Offline-First SQLite FTS5 + GitHub Pages & Releases).",
+  "description": "SabatKu Connect public church, school, and organization directory pipeline (Offline-First SQLite FTS4 + GitHub Pages & Releases).",
   "engines": {
     "node": ">=22.5.0"
   },
@@ -15,9 +15,20 @@
     "import:countries": "node scripts/import-country-package.mjs",
     "fetch:osm": "node scripts/fetch-osm-indonesia.mjs",
     "fetch:dapodik": "node scripts/fetch-dapodik-schools.mjs",
+    "import:research": "node scripts/import-research-enrichment.mjs",
     "build:id": "node scripts/build-directory-db.mjs --country ID",
     "validate": "node scripts/validate-directory.mjs --country ID",
     "pipeline:id": "node scripts/normalize-orgmast.mjs && node scripts/build-directory-db.mjs --country ID && node scripts/validate-directory.mjs --country ID",
+    "stats:discover": "node scripts/statistics/sources.mjs discover",
+    "stats:fetch": "node scripts/statistics/sources.mjs fetch",
+    "stats:extract": "node scripts/statistics/sources.mjs extract",
+    "stats:normalize": "node scripts/statistics/sources.mjs normalize",
+    "stats:reconcile": "node scripts/statistics/sources.mjs reconcile",
+    "stats:build": "node scripts/statistics/build.mjs",
+    "stats:stage": "node scripts/statistics/stage.mjs",
+    "stats:validate": "node scripts/statistics/verify.mjs",
+    "stats:test": "node --test tests/statistics.test.mjs",
+    "stats:all": "npm run stats:discover && npm run stats:normalize && npm run stats:reconcile && npm run stats:build && npm run stats:validate && npm run stats:test",
     "test": "node --test tests/*.test.mjs"
   }
 }

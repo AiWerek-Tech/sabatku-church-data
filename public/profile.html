@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Direktori SabatKu</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+    main { max-width: 32rem; margin: 1rem; padding: 1.5rem; }
+    h1 { line-height: 1.2; }
+    p { line-height: 1.55; }
+    #open-app { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1rem;
+      border-radius: .75rem; color: white; background-color: #154e84; font-weight: 600; }
+    #open-app[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Profil Direktori SabatKu</h1>
+    <p id="instructions">Buka tautan profil yang dibagikan melalui Direktori SabatKu.</p>
+    <a id="open-app" hidden>Buka di SabatKu</a>
+  </main>
+  <script>
+    const parameters = new URLSearchParams(location.search);
+    const countries = parameters.getAll('country');
+    const entities = parameters.getAll('id');
+    if (countries.length === 1 && /^[A-Z]{2}$/.test(countries[0]) &&
+        entities.length === 1 && /^[\p{L}\p{N}:._-]{2,150}$/u.test(entities[0])) {
+      const request = new URLSearchParams({country: countries[0], id: entities[0]});
+      const openApp = document.getElementById('open-app');
+      openApp.href = `sabatku://church-directory/profile?${request}`;
+      openApp.hidden = false;
+      document.getElementById('instructions').textContent =
+        'Aplikasi Android SabatKu akan membuka profil ini. Jika diminta, pasang paket direktori negara yang terkait.';
+    }
+  </script>
+</body>
+</html>

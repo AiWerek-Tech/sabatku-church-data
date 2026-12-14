@@ -1,0 +1,13 @@
+PRAGMA foreign_keys=ON;
+PRAGMA user_version=1;
+CREATE TABLE package_metadata(version TEXT PRIMARY KEY, org_revision INTEGER NOT NULL, schema_version INTEGER NOT NULL);
+CREATE TABLE org_history(org_id TEXT PRIMARY KEY, name TEXT NOT NULL,name_id TEXT, aliases TEXT,level INTEGER,parent TEXT,country TEXT,latitude REAL,longitude REAL);
+CREATE TABLE org_external_ids(org_id TEXT REFERENCES org_history,namespace TEXT, external_id TEXT,revision INTEGER,PRIMARY KEY(org_id,namespace,revision));
+CREATE TABLE org_events(org_id TEXT REFERENCES org_history,year INTEGER,kind TEXT,source TEXT,PRIMARY KEY(org_id,year));
+CREATE TABLE metrics(code TEXT PRIMARY KEY,kind TEXT,unit TEXT);
+CREATE TABLE periods(end_date TEXT PRIMARY KEY,kind TEXT CHECK(kind IN ('annual','snapshot')));
+CREATE TABLE source_documents(id TEXT PRIMARY KEY,url TEXT NOT NULL,edition TEXT,stage TEXT,extract_sha256 TEXT,original_sha256 TEXT,distribution TEXT NOT NULL);
+CREATE TABLE observations(org_id TEXT REFERENCES org_history,end_date TEXT REFERENCES periods,code TEXT REFERENCES metrics,value INTEGER NOT NULL CHECK(value>=0),source TEXT REFERENCES source_documents,page INTEGER,variant TEXT,PRIMARY KEY(org_id,end_date,code));
+CREATE INDEX by_metric ON observations(code,end_date,org_id);
+CREATE TABLE review(org_id TEXT,end_date TEXT,reason TEXT,source TEXT,payload TEXT);
+CREATE VIEW series AS SELECT o.org_id,o.end_date,o.source,o.page,json_group_object(o.code,o.value) AS measures FROM observations o GROUP BY o.org_id,o.end_date,o.source,o.page;

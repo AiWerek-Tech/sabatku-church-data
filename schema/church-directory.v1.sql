@@ -1,5 +1,5 @@
 -- SabatKu Connect Directory Database Schema v1
--- Read-only offline SQLite + FTS5 package distributed via GitHub Releases.
+-- Read-only offline SQLite + FTS4 package distributed via GitHub Releases.
 
 PRAGMA foreign_keys = ON;
 PRAGMA journal_mode = DELETE;
@@ -136,6 +136,58 @@ CREATE TABLE entity_redirects (
     reason TEXT NOT NULL,
     redirected_at TEXT NOT NULL
 );
+
+CREATE TABLE entity_attributes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    entity_id TEXT NOT NULL,
+    attr_group TEXT NOT NULL,
+    attr_key TEXT NOT NULL,
+    attr_label TEXT,
+    attr_value TEXT NOT NULL,
+    source_name TEXT,
+    source_url TEXT,
+    period_label TEXT,
+    FOREIGN KEY (entity_id) REFERENCES entities(entity_id)
+);
+
+CREATE INDEX idx_attr_entity ON entity_attributes(entity_id, attr_group);
+
+CREATE TABLE organization_statistics (
+    org_id TEXT NOT NULL,
+    period_label TEXT NOT NULL,
+    official_churches INTEGER,
+    official_membership INTEGER,
+    population INTEGER,
+    pop_member_ratio INTEGER,
+    street_address TEXT,
+    phone_public TEXT,
+    email_public TEXT,
+    directory_url TEXT,
+    source_name TEXT NOT NULL,
+    source_url TEXT,
+    retrieved_at TEXT NOT NULL,
+    PRIMARY KEY (org_id, period_label, source_name),
+    FOREIGN KEY (org_id) REFERENCES organizations(org_id)
+);
+
+CREATE INDEX idx_org_stats_org ON organization_statistics(org_id);
+
+CREATE TABLE digital_ministry_snapshots (
+    snapshot_id TEXT PRIMARY KEY NOT NULL,
+    country_id TEXT NOT NULL,
+    org_id TEXT,
+    provider_name TEXT NOT NULL,
+    metric_scope TEXT NOT NULL,
+    total_reach INTEGER,
+    registered_churches INTEGER,
+    connected_social_accounts INTEGER,
+    snapshot_period_label TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    methodology_note TEXT NOT NULL,
+    retrieved_at TEXT NOT NULL
+);
+
+CREATE INDEX idx_digital_snapshots_country ON digital_ministry_snapshots(country_id);
 
 CREATE VIRTUAL TABLE directory_fts USING fts4(
     entity_id,

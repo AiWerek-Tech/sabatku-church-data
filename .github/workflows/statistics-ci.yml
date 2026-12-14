@@ -1,0 +1,51 @@
+name: Review statistics package
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        type: boolean
+        description: Check listed public source files
+        default: false
+  schedule:
+    - cron: '15 3 5 * *'
+  pull_request:
+    paths:
+      - 'data/statistics/**'
+      - 'data/master/**'
+      - 'data/countries/**'
+      - 'schema/statistics.v1.sql'
+      - 'scripts/statistics/**'
+      - 'tests/statistics.test.mjs'
+      - '.github/workflows/statistics-ci.yml'
+
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.14.1'
+      - name: Check source revisions without publishing
+        if: github.event_name == 'schedule' || inputs.refresh
+        id: sources
+        continue-on-error: true
+        run: npm run stats:fetch
+      - run: npm run stats:all
+      - name: Store quality reports for review
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: statistics-checks
+          retention-days: 14
+          path: |
+            dist/statistics/manifest.json
+            dist/statistics/coverage.json
+            dist/statistics/acquisition.json
+            dist/statistics/sources.json
+      - name: Signal unavailable upstream documents
+        if: steps.sources.outcome == 'failure'
+        run: exit 1

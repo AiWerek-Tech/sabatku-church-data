@@ -1,0 +1,4785 @@
+{
+  "sha256": "6eb7835f0c1c7dc74a33d55340a7f7209346d54391af9812b55a0bd326412dc6",
+  "rows": {
+    "13386-2025": [
+      17,
+      392.8,
+      "2 Central Visayan Conference"
+    ],
+    "13395-2025": [
+      17,
+      401.5,
+      "3 East Visayan Conference"
+    ],
+    "13390-2025": [
+      17,
+      410.2,
+      "4 Negros Occidental Conference"
+    ],
+    "13391-2025": [
+      17,
+      418.9,
+      "5 Negros Oriental-Siquijor Mission"
+    ],
+    "180284-2025": [
+      17,
+      427.6,
+      "6 Northwestern Panay Mission"
+    ],
+    "20951-2025": [
+      17,
+      436.3,
+      "7 Romblon Mission"
+    ],
+    "54620-2025": [
+      17,
+      445.0,
+      "8 Samar Mission"
+    ],
+    "13393-2025": [
+      17,
+      453.7,
+      "9 West Visayan Conference"
+    ],
+    "30247-2025": [
+      17,
+      485.2,
+      "11 Bolaang Mongondow & Gorontalo Miss"
+    ],
+    "13409-2025": [
+      17,
+      493.9,
+      "12 Central Sulawesi Mission"
+    ],
+    "53186-2025": [
+      17,
+      502.6,
+      "13 Luwu Tana Toraja Mission"
+    ],
+    "13398-2025": [
+      17,
+      511.3,
+      "14 Maluku Mission"
+    ],
+    "13400-2025": [
+      17,
+      520.0,
+      "15 Manado and North Maluku Conf"
+    ],
+    "13412-2025": [
+      17,
+      528.7,
+      "16 Minahasa Conference"
+    ],
+    "53909-2025": [
+      17,
+      537.4,
+      "17 North Minahasa Bitung Mission"
+    ],
+    "13401-2025": [
+      17,
+      546.1,
+      "18 Northern Island Mission"
+    ],
+    "180273-2025": [
+      17,
+      554.8,
+      "19 Papua Barat Daya Mission"
+    ],
+    "13410-2025": [
+      17,
+      563.4,
+      "20 Papua Mission"
+    ],
+    "180274-2025": [
+      17,
+      572.1,
+      "21 Papua Tengah Mission"
+    ],
+    "13411-2025": [
+      17,
+      580.8,
+      "22 South Sulawesi Conference"
+    ],
+    "52489-2025": [
+      17,
+      589.5,
+      "23 West Papua Mission"
+    ],
+    "13408-2025": [
+      17,
+      598.2,
+      "Totals"
+    ],
+    "1009358-2025": [
+      17,
+      621.0,
+      "25 Northern Sabah Mission"
+    ],
+    "13091-2025": [
+      17,
+      629.7,
+      "26 Peninsular Malaysia Mission"
+    ],
+    "13099-2025": [
+      17,
+      638.4,
+      "27 Sabah Mission"
+    ],
+    "13098-2025": [
+      17,
+      647.1,
+      "28 Sarawak Mission"
+    ],
+    "154443-2025": [
+      17,
+      655.8,
+      "Totals"
+    ],
+    "13413-2025": [
+      17,
+      678.6,
+      "30 Ayeyarwady Mission"
+    ],
+    "13414-2025": [
+      17,
+      687.3,
+      "31 Central Myanmar Mission"
+    ],
+    "13415-2025": [
+      17,
+      696.0,
+      "32 South East Mission"
+    ],
+    "13416-2025": [
+      17,
+      704.7,
+      "33 Upper Myanmar Mission"
+    ],
+    "13417-2025": [
+      17,
+      713.4,
+      "34 Yangon Mission"
+    ],
+    "13406-2025": [
+      17,
+      722.1,
+      "Totals"
+    ],
+    "13437-2025": [
+      17,
+      744.9,
+      "36 Central Luzon Conference"
+    ],
+    "1009475-2025": [
+      18,
+      142.9,
+      "37 Central Luzon Provinces Mission"
+    ],
+    "13077-2025": [
+      18,
+      151.6,
+      "38 Mountain Provinces Mission"
+    ],
+    "53850-2025": [
+      18,
+      160.3,
+      "39 Northeast Luzon Mission"
+    ],
+    "13436-2025": [
+      18,
+      169.0,
+      "40 Northern Luzon Mission"
+    ],
+    "13431-2025": [
+      18,
+      650.3,
+      "84 Northern Luzon Philippine Un Miss"
+    ],
+    "13089-2025": [
+      18,
+      200.5,
+      "42 Cambodia Mission"
+    ],
+    "13090-2025": [
+      18,
+      209.2,
+      "43 Laos Mission"
+    ],
+    "13095-2025": [
+      18,
+      217.9,
+      "44 Thailand Mission"
+    ],
+    "13096-2025": [
+      18,
+      226.6,
+      "45 Vietnam Mission"
+    ],
+    "13088-2025": [
+      18,
+      659.0,
+      "85 Southeastern Asia Union Mission"
+    ],
+    "13108-2025": [
+      18,
+      258.1,
+      "47 Davao Mission"
+    ],
+    "143062-2025": [
+      18,
+      266.8,
+      "48 Northern Davao Mission"
+    ],
+    "180275-2025": [
+      18,
+      275.5,
+      "49 South Central Mindanao Mission"
+    ],
+    "180276-2025": [
+      18,
+      284.2,
+      "50 Southeastern Caraga Mission"
+    ],
+    "13113-2025": [
+      18,
+      292.9,
+      "51 Southern Mindanao Mission"
+    ],
+    "179258-2025": [
+      18,
+      667.7,
+      "86 Southeastern Philippine Un Miss"
+    ],
+    "54621-2025": [
+      18,
+      324.4,
+      "53 Cavite Mission"
+    ],
+    "180317-2025": [
+      18,
+      333.1,
+      "54 Mindoro Island Mission"
+    ],
+    "20952-2025": [
+      18,
+      341.8,
+      "55 Palawan Mission"
+    ],
+    "13073-2025": [
+      18,
+      350.5,
+      "56 South-Central Luzon Conference"
+    ],
+    "13078-2025": [
+      18,
+      359.1,
+      "57 Southern Luzon Mission"
+    ],
+    "1008741-2025": [
+      18,
+      676.4,
+      "87 Southern Luzon Philippine Un Miss"
+    ],
+    "54622-2025": [
+      18,
+      390.6,
+      "59 Central Mindanao Mission"
+    ],
+    "13123-2025": [
+      18,
+      399.3,
+      "60 North Central Mindanao Conf"
+    ],
+    "13109-2025": [
+      18,
+      408.0,
+      "61 Northeastern Mindanao Mission"
+    ],
+    "13115-2025": [
+      18,
+      416.7,
+      "62 Western Mindanao Conference"
+    ],
+    "30246-2025": [
+      18,
+      425.4,
+      "63 Zamboanga Peninsula Mission"
+    ],
+    "13106-2025": [
+      18,
+      685.1,
+      "88 Southwestern Philippine Un Conf"
+    ],
+    "29901-2025": [
+      18,
+      456.9,
+      "65 Central Java Mission"
+    ],
+    "13125-2025": [
+      18,
+      465.6,
+      "66 Central Sumatra Mission"
+    ],
+    "13127-2025": [
+      18,
+      474.3,
+      "67 East Java Conference"
+    ],
+    "20210-2025": [
+      18,
+      483.0,
+      "68 East Kalimantan Mission"
+    ],
+    "13132-2025": [
+      18,
+      491.7,
+      "69 Jakarta Conference"
+    ],
+    "180285-2025": [
+      18,
+      500.4,
+      "70 Jakarta-Banten Conference"
+    ],
+    "13133-2025": [
+      18,
+      509.1,
+      "71 North Sumatra Mission"
+    ],
+    "13134-2025": [
+      18,
+      517.8,
+      "72 Nusa Tenggara Mission"
+    ],
+    "13135-2025": [
+      18,
+      526.5,
+      "73 South Sumatra Mission"
+    ],
+    "13137-2025": [
+      18,
+      535.2,
+      "74 West Java Conference"
+    ],
+    "20211-2025": [
+      18,
+      543.9,
+      "75 West Kalimantan Region"
+    ],
+    "13131-2025": [
+      18,
+      693.8,
+      "89 West Indonesia Union Mission"
+    ],
+    "13094-2025": [
+      18,
+      575.4,
+      "77 Singapore Conference"
+    ],
+    "32142-2025": [
+      18,
+      584.1,
+      "78 Timor-Leste Mission"
+    ],
+    "20731-2025": [
+      22,
+      311.9,
+      "1 East-Central Africa Division"
+    ],
+    "10042-2025": [
+      22,
+      325.9,
+      "2 Euro-Asia Division"
+    ],
+    "13902-2025": [
+      22,
+      340.0,
+      "3 Inter-American Division"
+    ],
+    "13733-2025": [
+      22,
+      354.1,
+      "4 Inter-European Division"
+    ],
+    "14197-2025": [
+      22,
+      368.2,
+      "5 North American Division"
+    ],
+    "10344-2025": [
+      22,
+      382.3,
+      "6 Northern Asia-Paciﬁc Division"
+    ],
+    "10455-2025": [
+      22,
+      396.4,
+      "7 South American Division"
+    ],
+    "13276-2025": [
+      22,
+      410.5,
+      "8 South Paciﬁc Division"
+    ],
+    "20742-2025": [
+      22,
+      424.6,
+      "9 Southern Africa-Indian Ocean Div"
+    ],
+    "13153-2025": [
+      22,
+      438.7,
+      "10 Southern Asia Division"
+    ],
+    "13370-2025": [
+      22,
+      452.8,
+      "11 Southern Asia-Paciﬁc Division"
+    ],
+    "13018-2025": [
+      22,
+      466.9,
+      "12 Trans-European Division"
+    ],
+    "20743-2025": [
+      22,
+      481.0,
+      "13 West-Central Africa Division"
+    ],
+    "10387-2025": [
+      22,
+      509.2,
+      "14 Chinese Union Mission"
+    ],
+    "32980-2025": [
+      22,
+      523.3,
+      "15 Middle East and North Africa Un Miss"
+    ],
+    "10062-2025": [
+      22,
+      537.4,
+      "16 Ukrainian Union Conference"
+    ],
+    "12887-2025": [
+      22,
+      284.2,
+      "1 ISRAEL FIELD"
+    ],
+    "10010-2025": [
+      22,
+      570.1,
+      "WORLD TOTALS 2025"
+    ],
+    "10010-2024": [
+      22,
+      591.4,
+      "WORLD TOTALS 2024"
+    ],
+    "22105-2025": [
+      2,
+      152.6,
+      "2 East Burundi Field"
+    ],
+    "22106-2025": [
+      2,
+      161.3,
+      "3 North Burundi Field"
+    ],
+    "54402-2025": [
+      2,
+      170.0,
+      "4 North-West Burundi Field"
+    ],
+    "54403-2025": [
+      2,
+      178.7,
+      "5 South-West Burundi Field"
+    ],
+    "13590-2025": [
+      2,
+      210.1,
+      "7 East Kasai Field"
+    ],
+    "31611-2025": [
+      2,
+      218.8,
+      "8 East Katanga Mission"
+    ],
+    "13480-2025": [
+      2,
+      227.5,
+      "9 North Katanga Field"
+    ],
+    "13483-2025": [
+      2,
+      236.2,
+      "10 South Katanga Field"
+    ],
+    "42589-2025": [
+      2,
+      244.9,
+      "11 West Katanga Field"
+    ],
+    "13614-2025": [
+      2,
+      277.0,
+      "13 Central Kenya Conference"
+    ],
+    "52600-2025": [
+      2,
+      285.7,
+      "14 Central Rift Valley Conference"
+    ],
+    "143006-2025": [
+      2,
+      294.4,
+      "15 East Nairobi Field"
+    ],
+    "13616-2025": [
+      2,
+      303.1,
+      "16 Kenya Coast Field"
+    ],
+    "143007-2025": [
+      2,
+      311.8,
+      "17 North East Kenya Field"
+    ],
+    "13622-2025": [
+      2,
+      320.5,
+      "18 Nyamira Conference"
+    ],
+    "143009-2025": [
+      2,
+      329.2,
+      "19 Nyamira West Field"
+    ],
+    "13621-2025": [
+      2,
+      337.9,
+      "20 South Kenya Conference"
+    ],
+    "143008-2025": [
+      2,
+      346.6,
+      "21 South Nairobi Kajiado Field"
+    ],
+    "143010-2025": [
+      2,
+      355.3,
+      "22 South Rift Valley Field"
+    ],
+    "54657-2025": [
+      2,
+      364.0,
+      "23 South-East Kenya Field"
+    ],
+    "13632-2025": [
+      2,
+      396.0,
+      "25 Central Ethiopia Field"
+    ],
+    "1010024-2025": [
+      2,
+      404.7,
+      "26 Genale Basin Ethiopia Field"
+    ],
+    "13637-2025": [
+      2,
+      413.4,
+      "27 North Ethiopia Field"
+    ],
+    "13635-2025": [
+      2,
+      422.1,
+      "28 Northwest Ethiopia Field"
+    ],
+    "53922-2025": [
+      2,
+      430.8,
+      "29 South Central Ethiopia Field"
+    ],
+    "52598-2025": [
+      2,
+      439.5,
+      "30 South East Ethiopia Field"
+    ],
+    "13636-2025": [
+      2,
+      448.2,
+      "31 South Ethiopia Field"
+    ],
+    "143059-2025": [
+      2,
+      456.9,
+      "32 South Green Ethiopia Field"
+    ],
+    "143060-2025": [
+      2,
+      465.6,
+      "33 South Shewa Ethiopia Field"
+    ],
+    "13479-2025": [
+      2,
+      497.6,
+      "35 Central Kivu Field"
+    ],
+    "42588-2025": [
+      2,
+      506.3,
+      "36 Kibali Ituri Mission"
+    ],
+    "31612-2025": [
+      2,
+      515.0,
+      "37 Maniema Mission"
+    ],
+    "13482-2025": [
+      2,
+      523.7,
+      "38 North Kivu Field"
+    ],
+    "13484-2025": [
+      2,
+      532.4,
+      "39 South Kivu Field"
+    ],
+    "13485-2025": [
+      2,
+      541.1,
+      "40 Upper Congo Field"
+    ],
+    "13664-2025": [
+      2,
+      573.2,
+      "42 Mara Conference"
+    ],
+    "180600-2025": [
+      2,
+      581.9,
+      "43 North Mara Field"
+    ],
+    "13663-2025": [
+      2,
+      590.6,
+      "44 North-East Tanzania Conference"
+    ],
+    "180602-2025": [
+      2,
+      599.3,
+      "45 North-West Tanzania Field"
+    ],
+    "55039-2025": [
+      2,
+      608.0,
+      "46 Nyanza Gold Belt Field"
+    ],
+    "180601-2025": [
+      2,
+      616.6,
+      "47 Simiyu River Field"
+    ],
+    "13665-2025": [
+      2,
+      625.3,
+      "48 South Nyanza Conference"
+    ],
+    "55038-2025": [
+      2,
+      634.0,
+      "49 Tanzania Rift Valley Field"
+    ],
+    "13667-2025": [
+      2,
+      642.7,
+      "50 Western Tanzania Conference"
+    ],
+    "13512-2025": [
+      2,
+      674.8,
+      "52 Central Rwanda Field"
+    ],
+    "13511-2025": [
+      2,
+      683.5,
+      "53 East Central Rwanda Field"
+    ],
+    "13513-2025": [
+      2,
+      692.2,
+      "54 North Rwanda Field"
+    ],
+    "54404-2025": [
+      2,
+      700.9,
+      "55 North-East Rwanda Field"
+    ],
+    "42562-2025": [
+      2,
+      709.6,
+      "56 North-West Rwanda Field"
+    ],
+    "13514-2025": [
+      2,
+      718.3,
+      "57 South Rwanda Field"
+    ],
+    "54405-2025": [
+      2,
+      727.0,
+      "58 South-East Rwanda Field"
+    ],
+    "13515-2025": [
+      2,
+      735.7,
+      "59 West Rwanda Field"
+    ],
+    "143096-2025": [
+      3,
+      151.6,
+      "61 Eastern Upper Nile Field"
+    ],
+    "42600-2025": [
+      3,
+      160.3,
+      "62 Greater Bahr el Ghazal Field"
+    ],
+    "12861-2025": [
+      3,
+      169.0,
+      "63 Greater Equatoria Field"
+    ],
+    "42560-2025": [
+      3,
+      177.7,
+      "64 North-Central Nile Field"
+    ],
+    "54660-2025": [
+      3,
+      209.2,
+      "66 Central Tanzania Field"
+    ],
+    "13662-2025": [
+      3,
+      217.9,
+      "67 East Tanzania Conference"
+    ],
+    "1010184-2025": [
+      3,
+      226.6,
+      "68 East-Coastal Tanzania Field"
+    ],
+    "55037-2025": [
+      3,
+      235.3,
+      "69 Lake Tanganyika Field"
+    ],
+    "53017-2025": [
+      3,
+      244.0,
+      "70 South-East Tanzania Conference"
+    ],
+    "13668-2025": [
+      3,
+      252.7,
+      "71 Southern Highlands Conference"
+    ],
+    "1010195-2025": [
+      3,
+      261.4,
+      "72 Zanzibar Field Station"
+    ],
+    "955396-2025": [
+      3,
+      292.9,
+      "74 Busoga Field"
+    ],
+    "13675-2025": [
+      3,
+      301.6,
+      "75 Central Uganda Conference"
+    ],
+    "955398-2025": [
+      3,
+      310.3,
+      "76 East Buganda Field"
+    ],
+    "13676-2025": [
+      3,
+      319.0,
+      "77 Mid-Eastern Uganda Field"
+    ],
+    "955400-2025": [
+      3,
+      327.7,
+      "78 Mid-Western Uganda Field"
+    ],
+    "955397-2025": [
+      3,
+      336.4,
+      "79 Mount Elgon Field"
+    ],
+    "144001-2025": [
+      3,
+      345.1,
+      "80 North Buganda Field"
+    ],
+    "13677-2025": [
+      3,
+      353.7,
+      "81 Northern Uganda Field"
+    ],
+    "13678-2025": [
+      3,
+      362.4,
+      "82 Rwenzori Field"
+    ],
+    "42584-2025": [
+      3,
+      371.1,
+      "83 Southwestern Uganda Field"
+    ],
+    "144002-2025": [
+      3,
+      379.8,
+      "84 West Buganda Field"
+    ],
+    "13679-2025": [
+      3,
+      388.5,
+      "85 Western Uganda Field"
+    ],
+    "30185-2025": [
+      3,
+      420.0,
+      "87 Central Kasai Field"
+    ],
+    "13589-2025": [
+      3,
+      428.7,
+      "88 Congo Equatorial Field"
+    ],
+    "30186-2025": [
+      3,
+      437.4,
+      "89 Lower Congo Field"
+    ],
+    "13591-2025": [
+      3,
+      446.1,
+      "90 West Congo Field"
+    ],
+    "13592-2025": [
+      3,
+      454.8,
+      "91 West Kasai Field"
+    ],
+    "13615-2025": [
+      3,
+      486.3,
+      "93 Central Nyanza Conference"
+    ],
+    "13623-2025": [
+      3,
+      495.0,
+      "94 Greater Rift Valley Conference"
+    ],
+    "13617-2025": [
+      3,
+      503.7,
+      "95 Kenya Lake Conference"
+    ],
+    "54390-2025": [
+      3,
+      512.4,
+      "96 Lake Victoria Field"
+    ],
+    "154442-2025": [
+      3,
+      521.1,
+      "97 North Rift Valley Field"
+    ],
+    "1010197-2025": [
+      3,
+      529.8,
+      "98 North-West Nyanza Field"
+    ],
+    "13618-2025": [
+      3,
+      538.5,
+      "99 Ranen Conference"
+    ],
+    "156572-2025": [
+      3,
+      547.2,
+      "100 South East Nyanza Field"
+    ],
+    "156573-2025": [
+      3,
+      555.9,
+      "101 South West Nyanza Field"
+    ],
+    "156570-2025": [
+      3,
+      564.6,
+      "102 Southern Kenya Lake Field"
+    ],
+    "154441-2025": [
+      3,
+      573.3,
+      "103 West Rift Valley Field"
+    ],
+    "53182-2025": [
+      3,
+      582.0,
+      "104 Western Kenya Conference"
+    ],
+    "54423-2025": [
+      3,
+      613.4,
+      "106 Gambella Field Station"
+    ],
+    "156944-2025": [
+      3,
+      622.1,
+      "107 Kellem Ethiopia Field"
+    ],
+    "52599-2025": [
+      3,
+      630.8,
+      "108 South West Ethiopia Field"
+    ],
+    "53923-2025": [
+      3,
+      639.5,
+      "109 West Central Ethiopia Field"
+    ],
+    "13638-2025": [
+      3,
+      648.2,
+      "110 West Ethiopia Conference"
+    ],
+    "13707-2025": [
+      3,
+      679.7,
+      "112 Eritrea Mission Field"
+    ],
+    "1008282-2025": [
+      3,
+      688.4,
+      "113 Sudan Field"
+    ],
+    "13597-2025": [
+      3,
+      719.9,
+      "115 Burundi Union Mission"
+    ],
+    "13481-2025": [
+      3,
+      728.6,
+      "116 East Congo Union Mission"
+    ],
+    "52478-2025": [
+      3,
+      737.3,
+      "117 East Kenya Union Conference"
+    ],
+    "54861-2025": [
+      3,
+      746.0,
+      "118 Eastern Ethiopia Union Mission"
+    ],
+    "22108-2025": [
+      4,
+      142.9,
+      "119 North East Congo Union Mission"
+    ],
+    "52480-2025": [
+      4,
+      151.6,
+      "120 Northern Tanzania Union Conf"
+    ],
+    "13510-2025": [
+      4,
+      160.3,
+      "121 Rwanda Union Mission"
+    ],
+    "53303-2025": [
+      4,
+      169.0,
+      "122 South Sudan Union Mission"
+    ],
+    "52481-2025": [
+      4,
+      177.7,
+      "123 Southern Tanzania Union Mission"
+    ],
+    "13673-2025": [
+      4,
+      186.4,
+      "124 Uganda Union Mission"
+    ],
+    "13593-2025": [
+      4,
+      195.1,
+      "125 West Congo Union Mission"
+    ],
+    "52479-2025": [
+      4,
+      203.8,
+      "126 West Kenya Union Conference"
+    ],
+    "54862-2025": [
+      4,
+      212.5,
+      "127 Western Ethiopia Union Mission"
+    ],
+    "10080-2025": [
+      4,
+      260.3,
+      "1 BELARUS UN OF CHURCHES CONF"
+    ],
+    "20750-2025": [
+      4,
+      286.9,
+      "3 Kubano-Chernomorskaya Conf"
+    ],
+    "10073-2025": [
+      4,
+      295.6,
+      "4 North Caucasus Mission"
+    ],
+    "20751-2025": [
+      4,
+      304.3,
+      "5 Rostov-Kalmykia Conference"
+    ],
+    "20752-2025": [
+      4,
+      335.8,
+      "7 Central Siberian Mission"
+    ],
+    "30375-2025": [
+      4,
+      344.5,
+      "8 East Siberian Mission"
+    ],
+    "10049-2025": [
+      4,
+      353.1,
+      "9 West Siberian Mission"
+    ],
+    "10048-2025": [
+      4,
+      375.9,
+      "10 FAR EASTERN UN OF CHURCHES MISS"
+    ],
+    "10050-2025": [
+      4,
+      392.6,
+      "11 MOLDOVA UNION OF CHURCHES CONF"
+    ],
+    "10057-2025": [
+      4,
+      415.4,
+      "13 Kazakhstan Mission"
+    ],
+    "21990-2025": [
+      4,
+      424.1,
+      "14 Kyrgyzstan Mission"
+    ],
+    "21991-2025": [
+      4,
+      432.8,
+      "15 Tajikistan Field"
+    ],
+    "21992-2025": [
+      4,
+      441.5,
+      "16 Turkmenistan Field"
+    ],
+    "21993-2025": [
+      4,
+      450.2,
+      "17 Uzbekistan Field"
+    ],
+    "10072-2025": [
+      4,
+      481.7,
+      "19 Central Conference"
+    ],
+    "21994-2025": [
+      4,
+      490.4,
+      "20 Moscow Conference"
+    ],
+    "10074-2025": [
+      4,
+      499.1,
+      "21 Northwestern Conference"
+    ],
+    "10075-2025": [
+      4,
+      507.8,
+      "22 Southern Conference"
+    ],
+    "10076-2025": [
+      4,
+      516.5,
+      "23 Ural Conference"
+    ],
+    "10077-2025": [
+      4,
+      525.2,
+      "24 Volga Conference"
+    ],
+    "10078-2025": [
+      4,
+      533.9,
+      "25 Volgo-Vyatskaya Conference"
+    ],
+    "20741-2025": [
+      4,
+      565.9,
+      "27 Armenian Field"
+    ],
+    "53007-2025": [
+      4,
+      574.6,
+      "28 Crimea Mission"
+    ],
+    "10066-2025": [
+      4,
+      583.3,
+      "29 Don Field"
+    ],
+    "20749-2025": [
+      4,
+      592.0,
+      "30 Georgian Field"
+    ],
+    "20722-2025": [
+      4,
+      632.1,
+      "33 Caucasus Union Mission"
+    ],
+    "10046-2025": [
+      4,
+      640.8,
+      "34 East Russian Union Mission"
+    ],
+    "10054-2025": [
+      4,
+      666.9,
+      "37 Southern Union Mission"
+    ],
+    "10071-2025": [
+      4,
+      675.6,
+      "38 West Russian Union Conference"
+    ],
+    "14151-2025": [
+      4,
+      732.1,
+      "2 Cayman Islands Conference"
+    ],
+    "21365-2025": [
+      4,
+      740.8,
+      "3 North Bahamas Conference"
+    ],
+    "14149-2025": [
+      4,
+      749.5,
+      "4 South Bahamas Conference"
+    ],
+    "14164-2025": [
+      5,
+      142.9,
+      "5 Turks and Caicos Islands Conf"
+    ],
+    "54983-2025": [
+      5,
+      174.4,
+      "7 Central Belize Mission"
+    ],
+    "54984-2025": [
+      5,
+      183.1,
+      "8 North Belize Mission"
+    ],
+    "54985-2025": [
+      5,
+      191.8,
+      "9 South West Belize Mission"
+    ],
+    "13963-2025": [
+      5,
+      223.3,
+      "11 East Caribbean Conference"
+    ],
+    "13958-2025": [
+      5,
+      232.0,
+      "12 Grenada Conference"
+    ],
+    "13959-2025": [
+      5,
+      240.7,
+      "13 Guyana Conference"
+    ],
+    "13962-2025": [
+      5,
+      249.4,
+      "14 North Caribbean Conference"
+    ],
+    "13968-2025": [
+      5,
+      258.1,
+      "15 South Caribbean Conference"
+    ],
+    "32974-2025": [
+      5,
+      266.8,
+      "16 South Leeward Conference"
+    ],
+    "13970-2025": [
+      5,
+      275.5,
+      "17 St Lucia Mission"
+    ],
+    "52731-2025": [
+      5,
+      284.2,
+      "18 St Vincent and the Grenadines Miss"
+    ],
+    "13971-2025": [
+      5,
+      292.9,
+      "19 Suriname Mission"
+    ],
+    "29897-2025": [
+      5,
+      301.6,
+      "20 Tobago Conference"
+    ],
+    "30946-2025": [
+      5,
+      333.1,
+      "22 Azteca Mexican Conference"
+    ],
+    "30372-2025": [
+      5,
+      341.8,
+      "23 Bajio Mexican Conference"
+    ],
+    "20202-2025": [
+      5,
+      350.4,
+      "24 Metropolitan Mexican Conference"
+    ],
+    "53720-2025": [
+      5,
+      359.1,
+      "25 Mexiquense Mexican Mission"
+    ],
+    "14103-2025": [
+      5,
+      367.8,
+      "26 Valley Mexican Conference"
+    ],
+    "14113-2025": [
+      5,
+      399.3,
+      "28 Central Chiapas Conference"
+    ],
+    "53721-2025": [
+      5,
+      416.7,
+      "30 Grijalva Conference"
+    ],
+    "14116-2025": [
+      5,
+      425.4,
+      "31 North Chiapas Conference"
+    ],
+    "53910-2025": [
+      5,
+      434.1,
+      "32 Palenque Mission"
+    ],
+    "14119-2025": [
+      5,
+      442.8,
+      "33 Soconusco Conference"
+    ],
+    "32977-2025": [
+      5,
+      451.5,
+      "34 South Chiapas Conference"
+    ],
+    "30948-2025": [
+      5,
+      460.2,
+      "35 Upper Chiapas Conference"
+    ],
+    "31775-2025": [
+      5,
+      468.9,
+      "36 West Chiapas Conference"
+    ],
+    "30072-2025": [
+      5,
+      500.4,
+      "38 Caribbean Costa Rica Mission"
+    ],
+    "30073-2025": [
+      5,
+      509.1,
+      "39 North Costa Rica Conference"
+    ],
+    "13998-2025": [
+      5,
+      517.8,
+      "40 South-Central Costa Rica Conf"
+    ],
+    "14042-2025": [
+      5,
+      549.3,
+      "42 Central Conference"
+    ],
+    "32487-2025": [
+      5,
+      558.0,
+      "43 Del Amanecer Conference"
+    ],
+    "14043-2025": [
+      5,
+      566.7,
+      "44 East Conference"
+    ],
+    "54694-2025": [
+      5,
+      575.4,
+      "45 Pinarena Mission"
+    ],
+    "143058-2025": [
+      5,
+      584.1,
+      "46 Villa Perla Mission"
+    ],
+    "14044-2025": [
+      5,
+      592.8,
+      "47 West Conference"
+    ],
+    "14063-2025": [
+      5,
+      624.2,
+      "49 Central Dominican Conference"
+    ],
+    "14059-2025": [
+      5,
+      632.9,
+      "50 East Dominican Conference"
+    ],
+    "14060-2025": [
+      5,
+      641.6,
+      "51 North Dominican Conference"
+    ],
+    "30071-2025": [
+      5,
+      650.3,
+      "52 Northeast Dominican Conference"
+    ],
+    "14061-2025": [
+      5,
+      659.0,
+      "53 South Dominican Conference"
+    ],
+    "14062-2025": [
+      5,
+      667.7,
+      "54 Southeast Dominican Conference"
+    ],
+    "31348-2025": [
+      5,
+      699.2,
+      "56 Aruba Mission"
+    ],
+    "54042-2025": [
+      5,
+      707.9,
+      "57 Bonaire Mission"
+    ],
+    "14131-2025": [
+      5,
+      716.6,
+      "58 Curacao Conference"
+    ],
+    "32984-2025": [
+      5,
+      748.1,
+      "60 Central East Venezuela Conf"
+    ],
+    "53722-2025": [
+      6,
+      142.9,
+      "61 Central Llanos Venezuela Mission"
+    ],
+    "14136-2025": [
+      6,
+      151.6,
+      "62 Central Venezuela Conference"
+    ],
+    "14130-2025": [
+      6,
+      160.3,
+      "63 East Venezuela Conference"
+    ],
+    "53723-2025": [
+      6,
+      169.0,
+      "64 Northeast Venezuela Mission"
+    ],
+    "53063-2025": [
+      6,
+      177.7,
+      "65 South Bolivar Venezuela Mission"
+    ],
+    "21363-2025": [
+      6,
+      186.4,
+      "66 South Central Venezuela Conf"
+    ],
+    "20209-2025": [
+      6,
+      195.1,
+      "67 Southeast Venezuela Conference"
+    ],
+    "31723-2025": [
+      6,
+      226.6,
+      "69 Central El Salvador Conference"
+    ],
+    "14002-2025": [
+      6,
+      235.3,
+      "70 East El Salvador Conference"
+    ],
+    "14010-2025": [
+      6,
+      244.0,
+      "71 Metropolitan El Salvador Conf"
+    ],
+    "31788-2025": [
+      6,
+      252.7,
+      "72 Paracentral El Salvador Conf"
+    ],
+    "30949-2025": [
+      6,
+      261.4,
+      "73 West El Salvador Conference"
+    ],
+    "14087-2025": [
+      6,
+      292.9,
+      "75 French Guiana Mission"
+    ],
+    "14088-2025": [
+      6,
+      301.6,
+      "76 Guadeloupe Conference"
+    ],
+    "14078-2025": [
+      6,
+      310.3,
+      "77 Martinique Conference"
+    ],
+    "53724-2025": [
+      6,
+      341.8,
+      "79 Altiplano Guatemala Mission"
+    ],
+    "30370-2025": [
+      6,
+      350.4,
+      "80 Central Guatemala Conference"
+    ],
+    "14005-2025": [
+      6,
+      359.1,
+      "81 East Guatemala Mission"
+    ],
+    "53725-2025": [
+      6,
+      367.8,
+      "82 Lago Guatemala Mission"
+    ],
+    "14009-2025": [
+      6,
+      376.5,
+      "83 Metropolitan Guatemala Conf"
+    ],
+    "31025-2025": [
+      6,
+      385.2,
+      "84 North Guatemala Mission"
+    ],
+    "30371-2025": [
+      6,
+      393.9,
+      "85 South Guatemala Mission"
+    ],
+    "14013-2025": [
+      6,
+      402.6,
+      "86 West Guatemala Conference"
+    ],
+    "14092-2025": [
+      6,
+      434.1,
+      "88 Central Haiti Conference"
+    ],
+    "14093-2025": [
+      6,
+      442.8,
+      "89 North Haiti Mission"
+    ],
+    "14094-2025": [
+      6,
+      451.5,
+      "90 Northwest Haiti Mission"
+    ],
+    "54043-2025": [
+      6,
+      460.2,
+      "91 Plaine du cul de Sac Mission"
+    ],
+    "14095-2025": [
+      6,
+      468.9,
+      "92 South Haiti Mission"
+    ],
+    "32108-2025": [
+      6,
+      500.4,
+      "94 Atlantic Honduras Conference"
+    ],
+    "14008-2025": [
+      6,
+      509.1,
+      "95 Bay Islands Conference"
+    ],
+    "20919-2025": [
+      6,
+      517.8,
+      "96 Central Honduras Conference"
+    ],
+    "53726-2025": [
+      6,
+      526.5,
+      "97 Comayaguela Conference"
+    ],
+    "20920-2025": [
+      6,
+      535.2,
+      "98 Northwest Honduras Conference"
+    ],
+    "52729-2025": [
+      6,
+      566.7,
+      "100 Alpine Conference"
+    ],
+    "52730-2025": [
+      6,
+      575.4,
+      "101 Central Veracruz Conference"
+    ],
+    "53412-2025": [
+      6,
+      584.1,
+      "102 Chontalpa Conference"
+    ],
+    "31722-2025": [
+      6,
+      592.8,
+      "103 Isthmus Conference"
+    ],
+    "53413-2025": [
+      6,
+      601.4,
+      "104 Los Tuxtlas Conference"
+    ],
+    "14114-2025": [
+      6,
+      610.1,
+      "105 North Veracruz Conference"
+    ],
+    "14117-2025": [
+      6,
+      618.8,
+      "106 Oaxaca Conference"
+    ],
+    "20203-2025": [
+      6,
+      627.5,
+      "107 Olmeca Conference"
+    ],
+    "14118-2025": [
+      6,
+      636.2,
+      "108 South Paciﬁc Conference"
+    ],
+    "14121-2025": [
+      6,
+      644.9,
+      "109 South Veracruz Conference"
+    ],
+    "32488-2025": [
+      6,
+      653.6,
+      "110 Southeast Veracruz Mexican Conf"
+    ],
+    "14154-2025": [
+      6,
+      685.1,
+      "112 Central Jamaica Conference"
+    ],
+    "14157-2025": [
+      6,
+      693.8,
+      "113 East Jamaica Conference"
+    ],
+    "32489-2025": [
+      6,
+      702.5,
+      "114 North East Jamaica Conference"
+    ],
+    "21366-2025": [
+      6,
+      711.2,
+      "115 North Jamaica Conference"
+    ],
+    "14160-2025": [
+      6,
+      719.9,
+      "116 West Jamaica Conference"
+    ],
+    "14007-2025": [
+      7,
+      151.6,
+      "118 Central Nicaragua Mission"
+    ],
+    "32975-2025": [
+      7,
+      160.3,
+      "119 Northwestern Nicaragua Mission"
+    ],
+    "52909-2025": [
+      7,
+      169.0,
+      "120 South Atlantic Nicaragua Mission"
+    ],
+    "14032-2025": [
+      7,
+      200.5,
+      "122 Atlantic Colombian Conference"
+    ],
+    "30945-2025": [
+      7,
+      209.2,
+      "123 Caribbean Colombian Conf"
+    ],
+    "14033-2025": [
+      7,
+      217.9,
+      "124 Colombian Islands Mission"
+    ],
+    "53728-2025": [
+      7,
+      226.6,
+      "125 East Central Colombian Conf"
+    ],
+    "14034-2025": [
+      7,
+      235.3,
+      "126 East Colombian Conference"
+    ],
+    "31774-2025": [
+      7,
+      244.0,
+      "127 Northeast Colombian Conf"
+    ],
+    "53911-2025": [
+      7,
+      252.7,
+      "128 Southwest Colombian Mission"
+    ],
+    "14039-2025": [
+      7,
+      261.4,
+      "129 West Central Colombian Conf"
+    ],
+    "14102-2025": [
+      7,
+      292.9,
+      "131 Baja California Conference"
+    ],
+    "14105-2025": [
+      7,
+      301.6,
+      "132 Chihuahua Mexican Conference"
+    ],
+    "14104-2025": [
+      7,
+      310.3,
+      "133 Gulf Mexican Conference"
+    ],
+    "32137-2025": [
+      7,
+      319.0,
+      "134 North Tamaulipas Mexican Conf"
+    ],
+    "14106-2025": [
+      7,
+      327.7,
+      "135 Northeast Mexican Conference"
+    ],
+    "54046-2025": [
+      7,
+      345.1,
+      "137 Regiomontana Conference"
+    ],
+    "21362-2025": [
+      7,
+      353.7,
+      "138 Sinaloa Mexican Conference"
+    ],
+    "14107-2025": [
+      7,
+      362.4,
+      "139 Sonora Mexican Conference"
+    ],
+    "54717-2025": [
+      7,
+      371.1,
+      "140 South Baja California Mission"
+    ],
+    "14108-2025": [
+      7,
+      379.8,
+      "141 West Mexican Conference"
+    ],
+    "52794-2025": [
+      7,
+      411.3,
+      "143 Atlantic Panama Conference"
+    ],
+    "53912-2025": [
+      7,
+      420.0,
+      "144 Bocas del Toro Mission"
+    ],
+    "31357-2025": [
+      7,
+      428.7,
+      "145 Central Panama Conference"
+    ],
+    "14006-2025": [
+      7,
+      437.4,
+      "146 Metropolitan Panama Conference"
+    ],
+    "52910-2025": [
+      7,
+      446.1,
+      "147 Southeast Panama Mission"
+    ],
+    "14012-2025": [
+      7,
+      454.8,
+      "148 West Panama Conference"
+    ],
+    "13934-2025": [
+      7,
+      486.3,
+      "150 East Puerto Rico Conference"
+    ],
+    "20207-2025": [
+      7,
+      495.0,
+      "151 North Puerto Rico Conference"
+    ],
+    "20208-2025": [
+      7,
+      503.7,
+      "152 South Puerto Rico Conference"
+    ],
+    "13936-2025": [
+      7,
+      512.7,
+      "153 West Puerto Rico Conference"
+    ],
+    "31773-2025": [
+      7,
+      544.2,
+      "155 Central Colombian Conference"
+    ],
+    "32107-2025": [
+      7,
+      552.9,
+      "156 East Los Llanos Conference"
+    ],
+    "54045-2025": [
+      7,
+      561.6,
+      "157 Northwestern Bogota and Boyaca Miss"
+    ],
+    "14035-2025": [
+      7,
+      570.3,
+      "158 Paciﬁc Colombian Conference"
+    ],
+    "54044-2025": [
+      7,
+      579.0,
+      "159 South Andean Mission"
+    ],
+    "32976-2025": [
+      7,
+      587.7,
+      "160 South Bogota Conference"
+    ],
+    "30950-2025": [
+      7,
+      596.4,
+      "161 South Colombian Conference"
+    ],
+    "53000-2025": [
+      7,
+      605.1,
+      "162 South Paciﬁc Mission"
+    ],
+    "14038-2025": [
+      7,
+      613.8,
+      "163 Upper Magdalena Conference"
+    ],
+    "32466-2025": [
+      7,
+      645.3,
+      "165 Campeche Conference"
+    ],
+    "14122-2025": [
+      7,
+      654.0,
+      "166 Central Tabasco Conference"
+    ],
+    "53266-2025": [
+      7,
+      662.7,
+      "167 East Tabasco Mission"
+    ],
+    "14115-2025": [
+      7,
+      671.4,
+      "168 Mayab Conference"
+    ],
+    "52793-2025": [
+      7,
+      680.1,
+      "169 North Quintana Roo Conference"
+    ],
+    "30947-2025": [
+      7,
+      688.8,
+      "170 South Quintana Roo Mission"
+    ],
+    "32055-2025": [
+      7,
+      697.5,
+      "171 South Tabasco Conference"
+    ],
+    "53264-2025": [
+      7,
+      729.0,
+      "173 Central Andean Venezuela Miss"
+    ],
+    "54057-2025": [
+      7,
+      737.7,
+      "174 East Andean Venezuela Mission"
+    ],
+    "30074-2025": [
+      7,
+      746.3,
+      "175 North Central Venezuela Conf"
+    ],
+    "53265-2025": [
+      8,
+      142.9,
+      "176 Northwestern Venezuela Mission"
+    ],
+    "54513-2025": [
+      8,
+      151.6,
+      "177 Portuguese Venezuela Mission"
+    ],
+    "21364-2025": [
+      8,
+      160.3,
+      "178 Southwest Venezuela Conf"
+    ],
+    "14135-2025": [
+      8,
+      169.0,
+      "179 West Central Venezuela Conf"
+    ],
+    "31724-2025": [
+      8,
+      177.7,
+      "180 West Los Llanos Venezuela Conf"
+    ],
+    "14134-2025": [
+      8,
+      186.4,
+      "181 West Venezuela Conference"
+    ],
+    "53263-2025": [
+      8,
+      195.1,
+      "182 Yaracuy Venezuela Mission"
+    ],
+    "32461-2025": [
+      8,
+      226.6,
+      "184 Atlantic Caribbean Union Mission"
+    ],
+    "13997-2025": [
+      8,
+      235.3,
+      "185 Belize Union Mission"
+    ],
+    "13961-2025": [
+      8,
+      244.0,
+      "186 Caribbean Union Conference"
+    ],
+    "31719-2025": [
+      8,
+      252.7,
+      "187 Central Mexican Union Mission"
+    ],
+    "14112-2025": [
+      8,
+      261.4,
+      "188 Chiapas Mexican Union Conf"
+    ],
+    "21216-2025": [
+      8,
+      270.1,
+      "189 Costa Rica Union Mission"
+    ],
+    "14041-2025": [
+      8,
+      278.8,
+      "190 Cuban Union Conference"
+    ],
+    "14058-2025": [
+      8,
+      287.5,
+      "191 Dominican Union Conference"
+    ],
+    "53071-2025": [
+      8,
+      296.2,
+      "192 Dutch Caribbean Union Mission"
+    ],
+    "31960-2025": [
+      8,
+      304.9,
+      "193 East Venezuela Union Mission"
+    ],
+    "32674-2025": [
+      8,
+      313.6,
+      "194 El Salvador Union Mission"
+    ],
+    "14077-2025": [
+      8,
+      322.3,
+      "195 French Antilles-Guiana Un Conf"
+    ],
+    "21214-2025": [
+      8,
+      331.0,
+      "196 Guatemala Union Mission"
+    ],
+    "14091-2025": [
+      8,
+      339.7,
+      "197 Haitian Union Mission"
+    ],
+    "21215-2025": [
+      8,
+      348.3,
+      "198 Honduras Union Mission"
+    ],
+    "20200-2025": [
+      8,
+      357.0,
+      "199 Inter-Oceanic Mexican Un Conf"
+    ],
+    "14141-2025": [
+      8,
+      365.7,
+      "200 Jamaica Union Conference"
+    ],
+    "1008743-2025": [
+      8,
+      374.4,
+      "201 Nicaragua Union Mission"
+    ],
+    "14037-2025": [
+      8,
+      383.1,
+      "202 North Colombian Union Conf"
+    ],
+    "14101-2025": [
+      8,
+      391.8,
+      "203 North Mexican Union Conference"
+    ],
+    "52942-2025": [
+      8,
+      400.5,
+      "204 Panama Union Mission"
+    ],
+    "13918-2025": [
+      8,
+      409.2,
+      "205 Puerto Rican Union Conference"
+    ],
+    "31968-2025": [
+      8,
+      417.9,
+      "206 South Colombian Union Conf"
+    ],
+    "51728-2025": [
+      8,
+      426.6,
+      "207 Southeast Mexican Union Mission"
+    ],
+    "14133-2025": [
+      8,
+      435.3,
+      "208 West Venezuela Union Mission"
+    ],
+    "13766-2025": [
+      8,
+      474.4,
+      "1 AUSTRIAN UN OF CHURCHES CONF"
+    ],
+    "13790-2025": [
+      8,
+      488.5,
+      "2 BULGARIAN UN OF CHURCHES CONF"
+    ],
+    "13775-2025": [
+      8,
+      511.3,
+      "4 Bohemian Conference"
+    ],
+    "13776-2025": [
+      8,
+      520.0,
+      "5 Moravia-Silesian Conference"
+    ],
+    "13777-2025": [
+      8,
+      528.7,
+      "6 Slovakian Conference"
+    ],
+    "13785-2025": [
+      8,
+      560.2,
+      "8 Belgian-Luxembourg Conference"
+    ],
+    "13786-2025": [
+      8,
+      568.8,
+      "9 North France Conference"
+    ],
+    "13788-2025": [
+      8,
+      577.5,
+      "10 South France Conference"
+    ],
+    "13794-2025": [
+      8,
+      600.3,
+      "11 ITALIAN UN OF CHURCHES CONF"
+    ],
+    "13809-2025": [
+      8,
+      623.1,
+      "13 Berlin-Central German Conf"
+    ],
+    "13810-2025": [
+      8,
+      631.8,
+      "14 Hanseatic Conference"
+    ],
+    "13818-2025": [
+      8,
+      640.5,
+      "15 Northern Rhenish-Westfalian Conf"
+    ],
+    "13823-2025": [
+      8,
+      663.3,
+      "16 PORTUGUESE UN OF CHURCHES CONF"
+    ],
+    "13828-2025": [
+      8,
+      686.1,
+      "18 Banat Conference"
+    ],
+    "13829-2025": [
+      8,
+      694.8,
+      "19 Moldavia Conference"
+    ],
+    "13832-2025": [
+      8,
+      703.5,
+      "20 Muntenia Conference"
+    ],
+    "13830-2025": [
+      8,
+      712.2,
+      "21 North Transylvania Conference"
+    ],
+    "13831-2025": [
+      8,
+      720.9,
+      "22 Oltenia Conference"
+    ],
+    "13833-2025": [
+      8,
+      729.6,
+      "23 South Transylvania Conference"
+    ],
+    "13840-2025": [
+      9,
+      151.6,
+      "25 Baden-Wuerttemberg Conference"
+    ],
+    "32228-2025": [
+      9,
+      160.3,
+      "26 Bavarian Conference"
+    ],
+    "13841-2025": [
+      9,
+      169.0,
+      "27 Central Rhenish Conference"
+    ],
+    "13866-2025": [
+      9,
+      191.8,
+      "28 SPANISH UN OF CHURCHES CONF"
+    ],
+    "13857-2025": [
+      9,
+      214.6,
+      "30 French-Italian Swiss Conference"
+    ],
+    "13856-2025": [
+      9,
+      223.3,
+      "31 German Swiss Conference"
+    ],
+    "13774-2025": [
+      9,
+      272.2,
+      "35 Czecho-Slovakian Union Conf"
+    ],
+    "13779-2025": [
+      9,
+      280.9,
+      "36 Franco-Belgian Union Conference"
+    ],
+    "13807-2025": [
+      9,
+      298.3,
+      "38 North German Union Conference"
+    ],
+    "13827-2025": [
+      9,
+      315.7,
+      "40 Romanian Union Conference"
+    ],
+    "13836-2025": [
+      9,
+      324.4,
+      "41 South German Union Conference"
+    ],
+    "13849-2025": [
+      9,
+      341.8,
+      "43 Swiss Union Conference"
+    ],
+    "14245-2025": [
+      9,
+      398.2,
+      "3 Greater New York Conference"
+    ],
+    "14366-2025": [
+      9,
+      406.9,
+      "4 New York Conference"
+    ],
+    "14448-2025": [
+      9,
+      415.6,
+      "5 Northeastern Conference"
+    ],
+    "14596-2025": [
+      9,
+      424.3,
+      "6 Northern New England Conf"
+    ],
+    "14678-2025": [
+      9,
+      433.0,
+      "7 Southern New England Conf"
+    ],
+    "14846-2025": [
+      9,
+      464.5,
+      "9 Alberta Conference"
+    ],
+    "14930-2025": [
+      9,
+      473.2,
+      "10 British Columbia Conference"
+    ],
+    "15039-2025": [
+      9,
+      481.9,
+      "11 Manitoba-Saskatchewan Conf"
+    ],
+    "15090-2025": [
+      9,
+      490.6,
+      "12 Maritime Conf of the SDA Church, Inc"
+    ],
+    "15131-2025": [
+      9,
+      499.3,
+      "13 Ontario Conference"
+    ],
+    "15244-2025": [
+      9,
+      508.0,
+      "14 Quebec Conference"
+    ],
+    "15274-2025": [
+      9,
+      516.7,
+      "15 SDA Church in Newfoundland and Labrador"
+    ],
+    "15317-2025": [
+      9,
+      548.2,
+      "17 Allegheny East Conference"
+    ],
+    "15487-2025": [
+      9,
+      565.5,
+      "19 Chesapeake Conference"
+    ],
+    "15628-2025": [
+      9,
+      582.9,
+      "21 New Jersey Conf of SDA, Inc"
+    ],
+    "15724-2025": [
+      9,
+      591.6,
+      "22 Ohio Conference"
+    ],
+    "15857-2025": [
+      9,
+      600.3,
+      "23 Pennsylvania Conference"
+    ],
+    "16003-2025": [
+      9,
+      609.0,
+      "24 Potomac Conference"
+    ],
+    "16294-2025": [
+      9,
+      649.2,
+      "27 Indiana Conference"
+    ],
+    "16392-2025": [
+      9,
+      657.9,
+      "28 Lake Region Conference"
+    ],
+    "16502-2025": [
+      9,
+      666.6,
+      "29 Michigan Conference"
+    ],
+    "16736-2025": [
+      9,
+      675.3,
+      "30 Wisconsin Conference"
+    ],
+    "16872-2025": [
+      9,
+      706.8,
+      "32 Central States Conference"
+    ],
+    "16922-2025": [
+      9,
+      715.5,
+      "33 Dakota Conference"
+    ],
+    "17006-2025": [
+      9,
+      724.2,
+      "34 Iowa-Missouri Conference"
+    ],
+    "17170-2025": [
+      9,
+      732.9,
+      "35 Kansas-Nebraska Conference"
+    ],
+    "17320-2025": [
+      9,
+      741.6,
+      "36 Minnesota Conference"
+    ],
+    "17405-2025": [
+      10,
+      144.7,
+      "37 Rocky Mountain Conference"
+    ],
+    "17569-2025": [
+      10,
+      176.1,
+      "39 Alaska Conference"
+    ],
+    "17684-2025": [
+      10,
+      193.5,
+      "41 Montana Conference"
+    ],
+    "17748-2025": [
+      10,
+      202.2,
+      "42 Oregon Conference"
+    ],
+    "18332-2025": [
+      10,
+      259.8,
+      "47 Central California Conf of SDA"
+    ],
+    "18525-2025": [
+      10,
+      277.2,
+      "49 Nevada-Utah Conference"
+    ],
+    "18584-2025": [
+      10,
+      285.9,
+      "50 Northern California Conf of SDA"
+    ],
+    "18976-2025": [
+      10,
+      303.3,
+      "52 Southern California Conference"
+    ],
+    "12648-2025": [
+      10,
+      334.8,
+      "54 Carolina Conference"
+    ],
+    "12801-2025": [
+      10,
+      343.5,
+      "55 Florida Conference"
+    ],
+    "12118-2025": [
+      10,
+      352.2,
+      "56 Georgia-Cumberland Conference"
+    ],
+    "12327-2025": [
+      10,
+      360.9,
+      "57 Gulf States Conference"
+    ],
+    "11959-2025": [
+      10,
+      369.6,
+      "58 Kentucky-Tennessee Conference"
+    ],
+    "11754-2025": [
+      10,
+      387.0,
+      "60 South Central Conference"
+    ],
+    "11425-2025": [
+      10,
+      395.7,
+      "61 Southeastern Conference"
+    ],
+    "11199-2025": [
+      10,
+      435.8,
+      "64 Oklahoma Conference"
+    ],
+    "11285-2025": [
+      10,
+      444.5,
+      "65 Southwest Region Conference"
+    ],
+    "11371-2025": [
+      10,
+      453.2,
+      "66 Texas Conference"
+    ],
+    "11101-2025": [
+      10,
+      461.9,
+      "67 Texico Conference"
+    ],
+    "14212-2025": [
+      10,
+      516.2,
+      "71 Atlantic Union Conference"
+    ],
+    "14799-2025": [
+      10,
+      524.9,
+      "72 Canada, SDA Church in"
+    ],
+    "15298-2025": [
+      10,
+      533.6,
+      "73 Columbia Union Conference"
+    ],
+    "16144-2025": [
+      10,
+      542.3,
+      "74 Lake Union Conference"
+    ],
+    "16854-2025": [
+      10,
+      551.0,
+      "75 Mid-America Union Conference"
+    ],
+    "17552-2025": [
+      10,
+      559.7,
+      "76 North Paciﬁc Union Conference"
+    ],
+    "18227-2025": [
+      10,
+      568.4,
+      "77 Paciﬁc Union Conference"
+    ],
+    "12629-2025": [
+      10,
+      577.1,
+      "78 Southern Union Conference"
+    ],
+    "11550-2025": [
+      10,
+      585.8,
+      "79 Southwestern Union Conference"
+    ],
+    "13376-2025": [
+      10,
+      642.2,
+      "2 East Bangladesh Mission"
+    ],
+    "13377-2025": [
+      10,
+      650.9,
+      "3 North Bangladesh Mission"
+    ],
+    "13378-2025": [
+      10,
+      659.6,
+      "4 South Bangladesh Mission"
+    ],
+    "13379-2025": [
+      10,
+      668.3,
+      "5 West Bangladesh Mission"
+    ],
+    "10425-2025": [
+      10,
+      699.8,
+      "7 East Japan Conference"
+    ],
+    "10426-2025": [
+      10,
+      708.5,
+      "8 Okinawa Mission"
+    ],
+    "10427-2025": [
+      10,
+      717.2,
+      "9 West Japan Conference"
+    ],
+    "10166-2025": [
+      11,
+      151.6,
+      "11 East Central Korean Conference"
+    ],
+    "32140-2025": [
+      11,
+      160.3,
+      "12 Jeju Mission"
+    ],
+    "10164-2025": [
+      11,
+      169.0,
+      "13 Middlewest Korean Conference"
+    ],
+    "10167-2025": [
+      11,
+      177.7,
+      "14 North Korean Mission*"
+    ],
+    "10169-2025": [
+      11,
+      186.4,
+      "15 Southeast Korean Conference"
+    ],
+    "10171-2025": [
+      11,
+      195.1,
+      "16 Southwest Korean Conference"
+    ],
+    "10173-2025": [
+      11,
+      203.8,
+      "17 West Central Korean Conference"
+    ],
+    "12834-2025": [
+      11,
+      245.8,
+      "19 Northern Section"
+    ],
+    "12835-2025": [
+      11,
+      254.5,
+      "20 Southern Section"
+    ],
+    "13152-2025": [
+      11,
+      286.0,
+      "22 Ceylon Mission of SDA"
+    ],
+    "13261-2025": [
+      11,
+      294.7,
+      "23 Mongolia Mission"
+    ],
+    "12924-2025": [
+      11,
+      303.4,
+      "24 Nepal Section"
+    ],
+    "10395-2025": [
+      11,
+      312.1,
+      "25 Taiwan Conference"
+    ],
+    "13385-2025": [
+      11,
+      343.6,
+      "27 Bangladesh Union Mission"
+    ],
+    "10408-2025": [
+      11,
+      352.3,
+      "28 Japan Union Conference"
+    ],
+    "10435-2025": [
+      11,
+      360.9,
+      "29 Korean Union Conference"
+    ],
+    "12831-2025": [
+      11,
+      369.6,
+      "30 Pakistan Union Section"
+    ],
+    "10502-2025": [
+      11,
+      426.1,
+      "2 Buenos Aires Conference"
+    ],
+    "10506-2025": [
+      11,
+      434.8,
+      "3 Central Argentine Conference"
+    ],
+    "52430-2025": [
+      11,
+      443.5,
+      "4 Central West Argentine Mission"
+    ],
+    "10507-2025": [
+      11,
+      452.2,
+      "5 North Argentine Conference"
+    ],
+    "54417-2025": [
+      11,
+      460.9,
+      "6 North Buenos Aires Mission"
+    ],
+    "10508-2025": [
+      11,
+      469.6,
+      "7 Northwest Argentine Mission"
+    ],
+    "10514-2025": [
+      11,
+      478.3,
+      "8 South Argentine Conference"
+    ],
+    "22025-2025": [
+      11,
+      509.8,
+      "10 Central Bolivia Mission"
+    ],
+    "10572-2025": [
+      11,
+      518.5,
+      "11 East Bolivia Mission"
+    ],
+    "10573-2025": [
+      11,
+      527.2,
+      "12 North Western Bolivia Mission"
+    ],
+    "156895-2025": [
+      11,
+      535.9,
+      "13 South Western Bolivia Mission"
+    ],
+    "10528-2025": [
+      11,
+      567.4,
+      "15 Central Sao Paulo Conference"
+    ],
+    "10537-2025": [
+      11,
+      576.0,
+      "16 East Sao Paulo Conference"
+    ],
+    "10543-2025": [
+      11,
+      584.7,
+      "17 Sao Paulo Conference"
+    ],
+    "20903-2025": [
+      11,
+      593.4,
+      "18 Sao Paulo Valley Conference"
+    ],
+    "10530-2025": [
+      11,
+      602.1,
+      "19 South Sao Paulo Conference"
+    ],
+    "53173-2025": [
+      11,
+      610.8,
+      "20 Southeast Sao Paulo Conference"
+    ],
+    "32501-2025": [
+      11,
+      619.5,
+      "21 Southwest Sao Paulo Conference"
+    ],
+    "10544-2025": [
+      11,
+      628.2,
+      "22 West Sao Paulo Conference"
+    ],
+    "10560-2025": [
+      11,
+      659.7,
+      "24 Central Chile Mission"
+    ],
+    "10565-2025": [
+      11,
+      668.4,
+      "25 Central South Chile Conference"
+    ],
+    "10563-2025": [
+      11,
+      677.1,
+      "26 Metropolitan Chile Conference"
+    ],
+    "10561-2025": [
+      11,
+      685.8,
+      "27 North Chile Conference"
+    ],
+    "10562-2025": [
+      11,
+      694.5,
+      "28 Paciﬁc Chile Mission"
+    ],
+    "20904-2025": [
+      11,
+      703.2,
+      "29 South Austral Chile Conference"
+    ],
+    "51815-2025": [
+      11,
+      711.9,
+      "30 South Metropolitan Chile Mission"
+    ],
+    "10265-2025": [
+      11,
+      743.4,
+      "32 Bahia Conference"
+    ],
+    "52788-2025": [
+      12,
+      162.0,
+      "35 North Bahia Conference"
+    ],
+    "10266-2025": [
+      12,
+      170.7,
+      "36 Sergipe Mission"
+    ],
+    "10267-2025": [
+      12,
+      179.4,
+      "37 South Bahia Conference"
+    ],
+    "32159-2025": [
+      12,
+      188.1,
+      "38 Southwest Bahia Mission"
+    ],
+    "10332-2025": [
+      12,
+      219.6,
+      "40 North Ecuador Mission"
+    ],
+    "10333-2025": [
+      12,
+      228.3,
+      "41 South Ecuador Mission"
+    ],
+    "10644-2025": [
+      12,
+      259.8,
+      "43 Maranhao Conference"
+    ],
+    "10642-2025": [
+      12,
+      268.5,
+      "44 North Para Conference"
+    ],
+    "54601-2025": [
+      12,
+      277.2,
+      "45 Northeast Maranhao Mission"
+    ],
+    "53656-2025": [
+      12,
+      285.9,
+      "46 Para-Amapa Mission"
+    ],
+    "30988-2025": [
+      12,
+      294.6,
+      "47 South Maranhao Conference"
+    ],
+    "20905-2025": [
+      12,
+      303.3,
+      "48 South Para Conference"
+    ],
+    "32158-2025": [
+      12,
+      312.0,
+      "49 West Para Mission"
+    ],
+    "10280-2025": [
+      12,
+      343.5,
+      "51 East Central Peru Conference"
+    ],
+    "20206-2025": [
+      12,
+      352.2,
+      "52 North Paciﬁc Conference"
+    ],
+    "10281-2025": [
+      12,
+      360.9,
+      "53 North Peru Mission"
+    ],
+    "22033-2025": [
+      12,
+      369.6,
+      "54 Northeast Peru Mission"
+    ],
+    "33609-2025": [
+      12,
+      378.3,
+      "55 West Central Peru Mission"
+    ],
+    "33610-2025": [
+      12,
+      409.7,
+      "57 Alagoas Mission"
+    ],
+    "10651-2025": [
+      12,
+      418.4,
+      "58 Ceara Conference"
+    ],
+    "31888-2025": [
+      12,
+      427.1,
+      "59 Central Pernambuco Conference"
+    ],
+    "10654-2025": [
+      12,
+      435.8,
+      "60 Pernambuco Conference"
+    ],
+    "53655-2025": [
+      12,
+      444.5,
+      "61 Piaui Mission"
+    ],
+    "10653-2025": [
+      12,
+      453.2,
+      "62 Rio Grande do Norte-Paraiba Miss"
+    ],
+    "30987-2025": [
+      12,
+      484.7,
+      "64 Amazonas-Roraima Conference"
+    ],
+    "10647-2025": [
+      12,
+      493.4,
+      "65 Central Amazon Conference"
+    ],
+    "1010065-2025": [
+      12,
+      502.1,
+      "66 East Amazon Mission"
+    ],
+    "10645-2025": [
+      12,
+      510.8,
+      "67 North Rondonia and Acre Conf"
+    ],
+    "31887-2025": [
+      12,
+      519.5,
+      "68 South Rondonia Conference"
+    ],
+    "32184-2025": [
+      12,
+      542.3,
+      "69 PARAGUAY UN OF CHURCHES MISS"
+    ],
+    "32502-2025": [
+      12,
+      565.1,
+      "71 Central Parana Conference"
+    ],
+    "31508-2025": [
+      12,
+      573.8,
+      "72 Central Rio Grande do Sul Conf"
+    ],
+    "10329-2025": [
+      12,
+      582.5,
+      "73 North Parana Conference"
+    ],
+    "10341-2025": [
+      12,
+      591.2,
+      "74 North Rio Grande do Sul Conf"
+    ],
+    "51816-2025": [
+      12,
+      599.9,
+      "75 North Santa Catarina Conference"
+    ],
+    "10343-2025": [
+      12,
+      608.6,
+      "76 South Parana Conference"
+    ],
+    "10326-2025": [
+      12,
+      617.3,
+      "77 South Rio Grande do Sul Conf"
+    ],
+    "10340-2025": [
+      12,
+      626.0,
+      "78 South Santa Catarina Conference"
+    ],
+    "52118-2025": [
+      12,
+      634.7,
+      "79 West Parana Conference"
+    ],
+    "10282-2025": [
+      12,
+      666.1,
+      "81 Central Peru Conference"
+    ],
+    "10276-2025": [
+      12,
+      674.8,
+      "82 Central Peru Mission"
+    ],
+    "53954-2025": [
+      12,
+      683.5,
+      "83 Central South Peru Mission"
+    ],
+    "10278-2025": [
+      12,
+      692.2,
+      "84 East Peru Mission"
+    ],
+    "10279-2025": [
+      12,
+      700.9,
+      "85 Lake Titicaca Peru Mission"
+    ],
+    "10283-2025": [
+      12,
+      709.6,
+      "86 South Peru Conference"
+    ],
+    "32160-2025": [
+      12,
+      718.3,
+      "87 Southeast Peru Mission"
+    ],
+    "10595-2025": [
+      12,
+      749.8,
+      "89 Central Minas Conference"
+    ],
+    "20205-2025": [
+      13,
+      144.7,
+      "90 East Minas Conference"
+    ],
+    "10598-2025": [
+      13,
+      153.3,
+      "91 Espirito Santo Conference"
+    ],
+    "52431-2025": [
+      13,
+      162.0,
+      "92 North Minas Mission"
+    ],
+    "10599-2025": [
+      13,
+      170.7,
+      "93 Rio de Janeiro Conference"
+    ],
+    "22026-2025": [
+      13,
+      179.4,
+      "94 Rio Fluminense Conference"
+    ],
+    "32156-2025": [
+      13,
+      188.1,
+      "95 South Espirito Santo Conference"
+    ],
+    "10600-2025": [
+      13,
+      196.8,
+      "96 South Minas Conference"
+    ],
+    "10601-2025": [
+      13,
+      205.5,
+      "97 South Rio Conference"
+    ],
+    "54909-2025": [
+      13,
+      214.2,
+      "98 West Minas Mission"
+    ],
+    "32185-2025": [
+      13,
+      237.0,
+      "99 URUGUAY UN OF CHURCHES MISS"
+    ],
+    "10531-2025": [
+      13,
+      259.8,
+      "101 Central Brazil Conference"
+    ],
+    "10529-2025": [
+      13,
+      268.5,
+      "102 Central Planalto Conference"
+    ],
+    "10535-2025": [
+      13,
+      277.2,
+      "103 East Mato Grosso Conference"
+    ],
+    "10342-2025": [
+      13,
+      285.9,
+      "104 South Mato Grosso Conference"
+    ],
+    "32161-2025": [
+      13,
+      294.6,
+      "105 Tocantins Mission"
+    ],
+    "54908-2025": [
+      13,
+      303.3,
+      "106 West Mato Grosso Conference"
+    ],
+    "54366-2025": [
+      13,
+      334.8,
+      "108 Falkland Islands (Malvinas) Field Station"
+    ],
+    "32186-2025": [
+      13,
+      357.6,
+      "110 Argentina Union Conference"
+    ],
+    "10570-2025": [
+      13,
+      366.3,
+      "111 Bolivia Union Mission"
+    ],
+    "10536-2025": [
+      13,
+      375.0,
+      "112 Central Brazil Union Conference"
+    ],
+    "10547-2025": [
+      13,
+      383.7,
+      "113 Chile Union Mission"
+    ],
+    "52116-2025": [
+      13,
+      392.4,
+      "114 East Brazil Union Mission"
+    ],
+    "20201-2025": [
+      13,
+      401.1,
+      "115 Ecuador Union Mission"
+    ],
+    "10634-2025": [
+      13,
+      409.7,
+      "116 North Brazil Union Mission"
+    ],
+    "30989-2025": [
+      13,
+      418.4,
+      "117 North Peru Union Mission"
+    ],
+    "10264-2025": [
+      13,
+      427.1,
+      "118 Northeast Brazil Union Mission"
+    ],
+    "32157-2025": [
+      13,
+      435.8,
+      "119 Northwest Brazil Union Mission"
+    ],
+    "10328-2025": [
+      13,
+      453.2,
+      "121 South Brazil Union Conference"
+    ],
+    "30990-2025": [
+      13,
+      461.9,
+      "122 South Peru Union Mission"
+    ],
+    "10577-2025": [
+      13,
+      470.6,
+      "123 Southeast Brazil Union Conf"
+    ],
+    "30153-2025": [
+      13,
+      488.0,
+      "125 West Central Brazil Union Miss"
+    ],
+    "13351-2025": [
+      13,
+      544.5,
+      "2 Greater Sydney Conference"
+    ],
+    "13352-2025": [
+      13,
+      553.2,
+      "3 North New South Wales Conf"
+    ],
+    "13363-2025": [
+      13,
+      561.9,
+      "4 Northern Australian Conference"
+    ],
+    "13327-2025": [
+      13,
+      570.6,
+      "5 South Australian Conference"
+    ],
+    "13330-2025": [
+      13,
+      579.3,
+      "6 South New South Wales Conf"
+    ],
+    "13356-2025": [
+      13,
+      588.0,
+      "7 South Queensland Conference"
+    ],
+    "13328-2025": [
+      13,
+      596.7,
+      "8 Tasmanian Conference"
+    ],
+    "13331-2025": [
+      13,
+      614.0,
+      "10 Western Australian Conference"
+    ],
+    "13286-2025": [
+      13,
+      645.5,
+      "12 Cook Islands Mission"
+    ],
+    "13288-2025": [
+      13,
+      654.2,
+      "13 French Polynesia Mission"
+    ],
+    "13294-2025": [
+      13,
+      662.9,
+      "14 New Caledonia Mission"
+    ],
+    "13353-2025": [
+      13,
+      671.6,
+      "15 North New Zealand Conference"
+    ],
+    "13289-2025": [
+      13,
+      680.3,
+      "16 Pitcairn Field Station"
+    ],
+    "13355-2025": [
+      13,
+      689.0,
+      "17 South New Zealand Conference"
+    ],
+    "13302-2025": [
+      13,
+      720.5,
+      "19 Bougainville Mission"
+    ],
+    "13300-2025": [
+      13,
+      729.2,
+      "20 Central Papua Conference"
+    ],
+    "13301-2025": [
+      13,
+      737.9,
+      "21 Eastern Highlands Simbu Mission"
+    ],
+    "13303-2025": [
+      13,
+      746.6,
+      "22 Madang Manus Mission"
+    ],
+    "13304-2025": [
+      14,
+      142.8,
+      "23 Morobe Mission"
+    ],
+    "13307-2025": [
+      14,
+      151.5,
+      "24 New Britain New Ireland Mission"
+    ],
+    "13306-2025": [
+      14,
+      160.2,
+      "25 Northern and Milne Bay Mission"
+    ],
+    "13308-2025": [
+      14,
+      168.9,
+      "26 Sepik Mission"
+    ],
+    "13309-2025": [
+      14,
+      177.6,
+      "27 South West Papua Mission"
+    ],
+    "13310-2025": [
+      14,
+      186.3,
+      "28 Western Highlands Mission"
+    ],
+    "53819-2025": [
+      14,
+      217.8,
+      "30 American Samoa Mission"
+    ],
+    "13287-2025": [
+      14,
+      226.5,
+      "31 Fiji Mission"
+    ],
+    "13366-2025": [
+      14,
+      235.2,
+      "32 Kiribati Mission"
+    ],
+    "30404-2025": [
+      14,
+      243.9,
+      "33 Niue Field Station"
+    ],
+    "13290-2025": [
+      14,
+      252.6,
+      "34 Samoa-Tokelau Mission"
+    ],
+    "31579-2025": [
+      14,
+      261.3,
+      "35 Solomon Islands Mission"
+    ],
+    "13291-2025": [
+      14,
+      270.0,
+      "36 Tonga Mission"
+    ],
+    "13292-2025": [
+      14,
+      278.7,
+      "37 Tuvalu Region"
+    ],
+    "13368-2025": [
+      14,
+      287.4,
+      "38 Vanuatu Mission"
+    ],
+    "20197-2025": [
+      14,
+      329.3,
+      "40 Australian Union Conference"
+    ],
+    "20198-2025": [
+      14,
+      338.0,
+      "41 New Zealand Paciﬁc Union Conf"
+    ],
+    "13305-2025": [
+      14,
+      346.7,
+      "42 Papua New Guinea Union Miss"
+    ],
+    "20199-2025": [
+      14,
+      355.4,
+      "43 Trans Paciﬁc Union Mission"
+    ],
+    "13708-2025": [
+      14,
+      403.2,
+      "2 North Botswana Conference"
+    ],
+    "13709-2025": [
+      14,
+      411.9,
+      "3 South Botswana Conference"
+    ],
+    "13469-2025": [
+      14,
+      443.4,
+      "5 Central Malagasy Conference"
+    ],
+    "54235-2025": [
+      14,
+      452.1,
+      "6 East Malagasy Conference"
+    ],
+    "13472-2025": [
+      14,
+      460.8,
+      "7 Mauritius Conference"
+    ],
+    "53791-2025": [
+      14,
+      469.5,
+      "8 Mayotte Field Station"
+    ],
+    "29823-2025": [
+      14,
+      478.2,
+      "9 North Malagasy Conference"
+    ],
+    "29964-2025": [
+      14,
+      486.9,
+      "10 North West Malagasy Conference"
+    ],
+    "13471-2025": [
+      14,
+      495.6,
+      "11 Reunion Conference"
+    ],
+    "13473-2025": [
+      14,
+      504.3,
+      "12 Seychelles Mission"
+    ],
+    "13474-2025": [
+      14,
+      512.9,
+      "13 South East Malagasy Conference"
+    ],
+    "54413-2025": [
+      14,
+      521.6,
+      "14 South West Malagasy Conference"
+    ],
+    "13651-2025": [
+      14,
+      553.1,
+      "16 Central Malawi Conference"
+    ],
+    "1009359-2025": [
+      14,
+      561.8,
+      "17 Eastern Malawi Conference"
+    ],
+    "13652-2025": [
+      14,
+      570.5,
+      "18 North Malawi Conference"
+    ],
+    "1009360-2025": [
+      14,
+      579.2,
+      "19 South East Malawi Conference"
+    ],
+    "13653-2025": [
+      14,
+      587.9,
+      "20 South West Malawi Conference"
+    ],
+    "13800-2025": [
+      14,
+      619.4,
+      "22 Central Mission"
+    ],
+    "13801-2025": [
+      14,
+      628.1,
+      "23 North Mission"
+    ],
+    "30588-2025": [
+      14,
+      636.8,
+      "24 North-East Mission"
+    ],
+    "13802-2025": [
+      14,
+      645.5,
+      "25 South Mission"
+    ],
+    "13759-2025": [
+      14,
+      677.0,
+      "27 Angola East Mission"
+    ],
+    "13760-2025": [
+      14,
+      685.7,
+      "28 Angola North Mission"
+    ],
+    "54392-2025": [
+      14,
+      694.4,
+      "29 Angola North-Eastern Mission"
+    ],
+    "54393-2025": [
+      14,
+      703.1,
+      "30 Angola South Luanda and Cabinda Miss"
+    ],
+    "13701-2025": [
+      14,
+      734.6,
+      "32 Copperbelt Zambia Conference"
+    ],
+    "31596-2025": [
+      14,
+      743.3,
+      "33 Luapula Zambia Conference"
+    ],
+    "13700-2025": [
+      15,
+      142.9,
+      "34 Midlands East Zambia Conf"
+    ],
+    "54579-2025": [
+      15,
+      151.6,
+      "35 Midlands West Zambia Conf"
+    ],
+    "13699-2025": [
+      15,
+      160.3,
+      "36 North Zambia Field"
+    ],
+    "55044-2025": [
+      15,
+      169.0,
+      "37 Northwest Zambia Conference"
+    ],
+    "13758-2025": [
+      15,
+      200.5,
+      "39 Angola Central Mission"
+    ],
+    "1009521-2025": [
+      15,
+      209.2,
+      "40 Angola Coastal Mission"
+    ],
+    "13761-2025": [
+      15,
+      217.9,
+      "41 South Association Mission"
+    ],
+    "12958-2025": [
+      15,
+      249.4,
+      "43 Cape Conference"
+    ],
+    "12964-2025": [
+      15,
+      258.1,
+      "44 Eswatini Conference"
+    ],
+    "12965-2025": [
+      15,
+      266.8,
+      "45 KwaZulu Natal-Free State Conf"
+    ],
+    "12960-2025": [
+      15,
+      275.5,
+      "46 Lesotho Conference"
+    ],
+    "53638-2025": [
+      15,
+      284.2,
+      "47 Namibia North Conference"
+    ],
+    "12961-2025": [
+      15,
+      292.9,
+      "48 Namibia South Conference"
+    ],
+    "12972-2025": [
+      15,
+      301.6,
+      "49 Northern Conference"
+    ],
+    "12963-2025": [
+      15,
+      310.3,
+      "50 Trans-Orange Conference"
+    ],
+    "13702-2025": [
+      15,
+      341.8,
+      "52 East Zambia Field"
+    ],
+    "52475-2025": [
+      15,
+      350.4,
+      "53 Lusaka Conference"
+    ],
+    "179299-2025": [
+      15,
+      359.1,
+      "54 Mosi O Tunya Conference"
+    ],
+    "13703-2025": [
+      15,
+      367.8,
+      "55 Rusangu Conference"
+    ],
+    "13704-2025": [
+      15,
+      376.5,
+      "56 West Zambia Conference"
+    ],
+    "54570-2025": [
+      15,
+      385.2,
+      "57 Woodlands Conference"
+    ],
+    "13690-2025": [
+      15,
+      416.7,
+      "59 Central Zimbabwe Conference"
+    ],
+    "53021-2025": [
+      15,
+      425.4,
+      "60 North-West Zimbabwe Conf"
+    ],
+    "13691-2025": [
+      15,
+      456.9,
+      "62 East Zimbabwe Conference"
+    ],
+    "53022-2025": [
+      15,
+      465.6,
+      "63 North Zimbabwe Conference"
+    ],
+    "53023-2025": [
+      15,
+      497.1,
+      "65 South Zimbabwe Conference"
+    ],
+    "13692-2025": [
+      15,
+      505.8,
+      "66 West Zimbabwe Conference"
+    ],
+    "13762-2025": [
+      15,
+      537.3,
+      "68 Sao Tome and Principe Miss"
+    ],
+    "29889-2025": [
+      15,
+      560.1,
+      "70 Botswana Union Conference"
+    ],
+    "13465-2025": [
+      15,
+      568.8,
+      "71 Indian Ocean Union Conference"
+    ],
+    "13649-2025": [
+      15,
+      577.5,
+      "72 Malawi Union Conference"
+    ],
+    "13798-2025": [
+      15,
+      586.2,
+      "73 Mozambique Union Mission"
+    ],
+    "32666-2025": [
+      15,
+      594.9,
+      "74 North-Eastern Angola Union Miss"
+    ],
+    "53174-2025": [
+      15,
+      603.8,
+      "75 Northern Zambia Union Conf"
+    ],
+    "13754-2025": [
+      15,
+      612.5,
+      "76 South-Western Angola Un Miss"
+    ],
+    "12959-2025": [
+      15,
+      621.2,
+      "77 Southern Africa Union Conf"
+    ],
+    "53175-2025": [
+      15,
+      629.9,
+      "78 Southern Zambia Union Conf"
+    ],
+    "54215-2025": [
+      15,
+      638.6,
+      "79 Zimbabwe Central Union Conf"
+    ],
+    "54216-2025": [
+      15,
+      647.3,
+      "80 Zimbabwe East Union Conf"
+    ],
+    "54225-2025": [
+      15,
+      655.9,
+      "81 Zimbabwe West Union Conf"
+    ],
+    "29827-2025": [
+      15,
+      712.4,
+      "2 East Telangana Section"
+    ],
+    "31794-2025": [
+      15,
+      721.1,
+      "3 Guntur Section"
+    ],
+    "20215-2025": [
+      15,
+      729.8,
+      "4 Hyderabad Metro Section"
+    ],
+    "13202-2025": [
+      15,
+      738.5,
+      "5 North Andhra Section"
+    ],
+    "29825-2025": [
+      15,
+      747.2,
+      "6 North Orissa Region"
+    ],
+    "29826-2025": [
+      16,
+      142.9,
+      "7 North Rayalaseema Section"
+    ],
+    "13207-2025": [
+      16,
+      151.6,
+      "8 Northeast Andhra Section"
+    ],
+    "13203-2025": [
+      16,
+      160.3,
+      "9 Orissa Section"
+    ],
+    "13206-2025": [
+      16,
+      169.0,
+      "10 South Andhra Section"
+    ],
+    "13208-2025": [
+      16,
+      177.7,
+      "11 South Rayalaseema Section"
+    ],
+    "20218-2025": [
+      16,
+      186.4,
+      "12 Southeast Andhra Section"
+    ],
+    "30980-2025": [
+      16,
+      195.1,
+      "13 Vishaka Metro Section"
+    ],
+    "13209-2025": [
+      16,
+      203.8,
+      "14 West Telangana Section"
+    ],
+    "13212-2025": [
+      16,
+      235.3,
+      "16 Arunachal Pradesh Region"
+    ],
+    "13213-2025": [
+      16,
+      244.0,
+      "17 Assam Region"
+    ],
+    "13214-2025": [
+      16,
+      252.7,
+      "18 Garo Section"
+    ],
+    "13216-2025": [
+      16,
+      261.4,
+      "19 Khasi Jaintia Conference"
+    ],
+    "13218-2025": [
+      16,
+      270.1,
+      "20 Manipur Conference"
+    ],
+    "13217-2025": [
+      16,
+      278.8,
+      "21 Mizo Conference"
+    ],
+    "13219-2025": [
+      16,
+      287.5,
+      "22 Nagaland Region"
+    ],
+    "55080-2025": [
+      16,
+      296.2,
+      "23 Tripura Region"
+    ],
+    "32118-2025": [
+      16,
+      327.7,
+      "25 Bihar Region"
+    ],
+    "54647-2025": [
+      16,
+      336.4,
+      "26 Central Uttar Pradesh Region"
+    ],
+    "20216-2025": [
+      16,
+      345.1,
+      "27 Chhattisgarh Region"
+    ],
+    "29891-2025": [
+      16,
+      353.7,
+      "28 Delhi Metro Region"
+    ],
+    "20217-2025": [
+      16,
+      362.4,
+      "29 Eastern Jharkhand Section"
+    ],
+    "13238-2025": [
+      16,
+      371.1,
+      "30 Eastern Uttar Pradesh Section"
+    ],
+    "13239-2025": [
+      16,
+      379.8,
+      "31 Haryana Region"
+    ],
+    "51781-2025": [
+      16,
+      388.5,
+      "32 Himachal Pradesh Region"
+    ],
+    "54648-2025": [
+      16,
+      397.2,
+      "33 Kolkata Metro Region"
+    ],
+    "54223-2025": [
+      16,
+      405.9,
+      "34 Madhya Pradesh Region"
+    ],
+    "13244-2025": [
+      16,
+      414.6,
+      "35 North Bengal Section"
+    ],
+    "13241-2025": [
+      16,
+      423.3,
+      "36 North India Section"
+    ],
+    "13240-2025": [
+      16,
+      432.0,
+      "37 Rajasthan Section"
+    ],
+    "13242-2025": [
+      16,
+      440.7,
+      "38 South Bengal Section"
+    ],
+    "13243-2025": [
+      16,
+      449.4,
+      "39 Upper Ganges Section"
+    ],
+    "54408-2025": [
+      16,
+      458.1,
+      "40 Uttarakhand Region"
+    ],
+    "13237-2025": [
+      16,
+      466.8,
+      "41 Western Jharkhand Section"
+    ],
+    "20219-2025": [
+      16,
+      500.9,
+      "43 Bangalore Metro Conference"
+    ],
+    "12905-2025": [
+      16,
+      509.6,
+      "44 Goa-West Karnataka Section"
+    ],
+    "20220-2025": [
+      16,
+      518.3,
+      "45 Kolar-Chinthamani Region"
+    ],
+    "12906-2025": [
+      16,
+      527.0,
+      "46 North Karnataka Section"
+    ],
+    "30062-2025": [
+      16,
+      535.7,
+      "47 Raichur-Bellary Region"
+    ],
+    "12902-2025": [
+      16,
+      544.4,
+      "48 South Karnataka Section"
+    ],
+    "12900-2025": [
+      16,
+      575.9,
+      "50 Chennai Metro Section"
+    ],
+    "32119-2025": [
+      16,
+      584.6,
+      "51 Coimbatore Tirupur Section"
+    ],
+    "32875-2025": [
+      16,
+      593.2,
+      "52 Dharmapuri Section"
+    ],
+    "12901-2025": [
+      16,
+      601.9,
+      "53 Erode Nilgiris Section"
+    ],
+    "30981-2025": [
+      16,
+      610.6,
+      "54 Kanchipuram-Chengalpattu Section"
+    ],
+    "12908-2025": [
+      16,
+      619.3,
+      "55 North Tamil Conference"
+    ],
+    "30982-2025": [
+      16,
+      628.0,
+      "56 Pudukottai-Thirumayam Region"
+    ],
+    "12916-2025": [
+      16,
+      636.7,
+      "57 Sivagangai Ramanathapuram Section"
+    ],
+    "12915-2025": [
+      16,
+      645.4,
+      "58 South Tamil Conference"
+    ],
+    "20954-2025": [
+      16,
+      654.1,
+      "59 Thanjavur-Karaikal Section"
+    ],
+    "20953-2025": [
+      16,
+      662.8,
+      "60 Theni-Periyakulam Region"
+    ],
+    "32876-2025": [
+      16,
+      671.5,
+      "61 Vellore Section"
+    ],
+    "20955-2025": [
+      16,
+      680.2,
+      "62 Villupuram-Tindivanam Region"
+    ],
+    "29893-2025": [
+      16,
+      711.7,
+      "64 Alappuzha-Pathanamthitta Section"
+    ],
+    "29894-2025": [
+      16,
+      720.4,
+      "65 Idukki Section"
+    ],
+    "12907-2025": [
+      16,
+      729.1,
+      "66 North Kerala Section"
+    ],
+    "12911-2025": [
+      16,
+      737.8,
+      "67 South Kerala Section"
+    ],
+    "13200-2025": [
+      17,
+      151.6,
+      "69 Central Maharashtra Conference"
+    ],
+    "13199-2025": [
+      17,
+      160.3,
+      "70 Gujarat Conference"
+    ],
+    "12925-2025": [
+      17,
+      169.0,
+      "71 Mumbai Metro Section"
+    ],
+    "13204-2025": [
+      17,
+      177.7,
+      "72 North Maharashtra Section"
+    ],
+    "30063-2025": [
+      17,
+      186.4,
+      "73 Saurashtra Region"
+    ],
+    "30064-2025": [
+      17,
+      203.8,
+      "75 South Maharashtra Section"
+    ],
+    "20221-2025": [
+      17,
+      212.5,
+      "76 Vidarbha Region (Nagpur)"
+    ],
+    "12923-2025": [
+      17,
+      244.0,
+      "78 Andaman and Nicobar Island Reg"
+    ],
+    "32617-2025": [
+      17,
+      252.7,
+      "79 East Himalayan Field"
+    ],
+    "13188-2025": [
+      17,
+      284.2,
+      "81 East-Central India Union Section"
+    ],
+    "13211-2025": [
+      17,
+      292.9,
+      "82 Northeast India Union Section"
+    ],
+    "13227-2025": [
+      17,
+      301.6,
+      "83 Northern India Union Section"
+    ],
+    "20212-2025": [
+      17,
+      310.3,
+      "84 South-Central India Union Section"
+    ],
+    "12890-2025": [
+      17,
+      319.0,
+      "85 Southeast India Union Section"
+    ],
+    "20213-2025": [
+      17,
+      327.7,
+      "86 Southwest India Union Section"
+    ],
+    "20214-2025": [
+      17,
+      336.4,
+      "87 Western India Union Section"
+    ],
+    "13049-2025": [
+      18,
+      750.3,
+      "2 Albanian Mission of SDA"
+    ],
+    "13050-2025": [
+      19,
+      142.9,
+      "3 Croatian Conference"
+    ],
+    "13051-2025": [
+      19,
+      151.6,
+      "4 Slovenian Conference"
+    ],
+    "13061-2025": [
+      19,
+      183.1,
+      "6 Estonian Conference"
+    ],
+    "13062-2025": [
+      19,
+      191.8,
+      "7 Latvian Conference"
+    ],
+    "13063-2025": [
+      19,
+      200.5,
+      "8 Lithuanian Conference"
+    ],
+    "13034-2025": [
+      19,
+      232.0,
+      "10 Irish Mission"
+    ],
+    "13035-2025": [
+      19,
+      240.7,
+      "11 North England Conference"
+    ],
+    "13036-2025": [
+      19,
+      249.4,
+      "12 Scottish Mission"
+    ],
+    "13037-2025": [
+      19,
+      258.1,
+      "13 South England Conference"
+    ],
+    "13038-2025": [
+      19,
+      266.8,
+      "14 Welsh Mission"
+    ],
+    "13044-2025": [
+      19,
+      289.6,
+      "15 DANISH UN OF CHURCHES CONF"
+    ],
+    "13056-2025": [
+      19,
+      303.7,
+      "16 FINLAND UN OF CHURCHES CONF"
+    ],
+    "13070-2025": [
+      19,
+      326.5,
+      "18 Duna Conference"
+    ],
+    "13071-2025": [
+      19,
+      335.2,
+      "19 Tisza Conference"
+    ],
+    "12817-2025": [
+      19,
+      358.0,
+      "20 NETHERLANDS UN OF CHURCHES CONF"
+    ],
+    "12824-2025": [
+      19,
+      380.7,
+      "22 East Norway Conference"
+    ],
+    "12825-2025": [
+      19,
+      389.4,
+      "23 North Norway Conference"
+    ],
+    "12826-2025": [
+      19,
+      398.1,
+      "24 West Norway Conference"
+    ],
+    "12841-2025": [
+      19,
+      429.6,
+      "26 East Polish Conference"
+    ],
+    "12843-2025": [
+      19,
+      438.3,
+      "27 South Polish Conference"
+    ],
+    "12844-2025": [
+      19,
+      447.0,
+      "28 West Polish Conference"
+    ],
+    "12874-2025": [
+      19,
+      478.5,
+      "30 Bosnia and Herzegovina Conf"
+    ],
+    "12871-2025": [
+      19,
+      487.2,
+      "31 Macedonian Mission"
+    ],
+    "12872-2025": [
+      19,
+      495.9,
+      "32 North Conference"
+    ],
+    "12873-2025": [
+      19,
+      504.6,
+      "33 South Conference"
+    ],
+    "12866-2025": [
+      19,
+      527.4,
+      "34 SWEDISH UN OF CHURCHES CONF"
+    ],
+    "12856-2025": [
+      19,
+      550.2,
+      "36 Cyprus Region"
+    ],
+    "12884-2025": [
+      19,
+      558.9,
+      "37 Greek Mission"
+    ],
+    "12886-2025": [
+      19,
+      567.6,
+      "38 Iceland Conference"
+    ],
+    "13048-2025": [
+      19,
+      599.1,
+      "40 Adriatic Union Conference"
+    ],
+    "13060-2025": [
+      19,
+      607.8,
+      "41 Baltic Union Conference"
+    ],
+    "13031-2025": [
+      19,
+      616.5,
+      "42 British Union Conference"
+    ],
+    "13069-2025": [
+      19,
+      642.5,
+      "45 Hungarian Union Conference"
+    ],
+    "12823-2025": [
+      19,
+      659.9,
+      "47 Norwegian Union Conference"
+    ],
+    "12839-2025": [
+      19,
+      668.6,
+      "48 Polish Union Conference"
+    ],
+    "12870-2025": [
+      19,
+      677.3,
+      "49 South-East European Union Conf"
+    ],
+    "10157-2025": [
+      19,
+      742.5,
+      "2 Central African Republic Mission"
+    ],
+    "13439-2025": [
+      20,
+      142.9,
+      "3 Chad Mission"
+    ],
+    "13444-2025": [
+      20,
+      151.6,
+      "4 Congo Mission"
+    ],
+    "13441-2025": [
+      20,
+      160.3,
+      "5 Equatorial Guinea Mission"
+    ],
+    "13442-2025": [
+      20,
+      169.0,
+      "6 Gabon Mission"
+    ],
+    "13498-2025": [
+      20,
+      200.5,
+      "8 Aba East Conference"
+    ],
+    "52311-2025": [
+      20,
+      209.2,
+      "9 Aba North Conference"
+    ],
+    "52312-2025": [
+      20,
+      217.9,
+      "10 Aba South Conference"
+    ],
+    "54697-2025": [
+      20,
+      226.6,
+      "11 Aba West Conference"
+    ],
+    "13497-2025": [
+      20,
+      235.3,
+      "12 Abia North-Central Conference"
+    ],
+    "53058-2025": [
+      20,
+      244.0,
+      "13 Akwa Ibom Conference"
+    ],
+    "13503-2025": [
+      20,
+      270.1,
+      "16 Cross River Conference"
+    ],
+    "53059-2025": [
+      20,
+      278.8,
+      "17 Ebonyi Conference"
+    ],
+    "52313-2025": [
+      20,
+      287.5,
+      "18 Enugu Conference"
+    ],
+    "29902-2025": [
+      20,
+      296.2,
+      "19 Imo Conference"
+    ],
+    "54698-2025": [
+      20,
+      304.9,
+      "20 Northern Cross River Mission"
+    ],
+    "13502-2025": [
+      20,
+      331.0,
+      "23 Port Harcourt East Conference"
+    ],
+    "179909-2025": [
+      20,
+      339.7,
+      "24 Port Harcourt West Conference"
+    ],
+    "53062-2025": [
+      20,
+      348.3,
+      "25 Rivers East Conference"
+    ],
+    "13547-2025": [
+      20,
+      379.8,
+      "27 Benin Conference"
+    ],
+    "13559-2025": [
+      20,
+      388.5,
+      "28 Burkina Faso Mission"
+    ],
+    "13551-2025": [
+      20,
+      397.2,
+      "29 Niger Region"
+    ],
+    "156786-2025": [
+      20,
+      405.9,
+      "30 North-central Cote d’Ivoire Miss"
+    ],
+    "13554-2025": [
+      20,
+      414.6,
+      "31 Southeast Cote d’Ivoire Conf"
+    ],
+    "13553-2025": [
+      20,
+      432.0,
+      "33 Togo Conference"
+    ],
+    "53029-2025": [
+      20,
+      463.5,
+      "35 Ashanti Central Ghana Conf"
+    ],
+    "53030-2025": [
+      20,
+      472.2,
+      "36 Ashanti South Ghana Conf"
+    ],
+    "13529-2025": [
+      20,
+      480.9,
+      "37 Central Ghana Conference"
+    ],
+    "53031-2025": [
+      20,
+      489.6,
+      "38 Green View Ghana Conference"
+    ],
+    "53033-2025": [
+      20,
+      498.3,
+      "39 Mid-Central Ghana Conference"
+    ],
+    "53034-2025": [
+      20,
+      507.0,
+      "40 Mountain View Ghana Conf"
+    ],
+    "13533-2025": [
+      20,
+      515.7,
+      "41 South Central Ghana Conference"
+    ],
+    "53032-2025": [
+      20,
+      547.2,
+      "43 Mid-North Ghana Conference"
+    ],
+    "13531-2025": [
+      20,
+      555.9,
+      "44 Mid-West Ghana Conference"
+    ],
+    "13532-2025": [
+      20,
+      564.6,
+      "45 North Ghana Mission"
+    ],
+    "179852-2025": [
+      20,
+      573.3,
+      "46 Upper East Ghana Mission"
+    ],
+    "54695-2025": [
+      20,
+      604.7,
+      "48 Adamaoua-Mayo Rey Conference"
+    ],
+    "54696-2025": [
+      20,
+      613.4,
+      "49 Benoue-Faro Mission"
+    ],
+    "13440-2025": [
+      20,
+      622.1,
+      "50 East Cameroon Conference"
+    ],
+    "13443-2025": [
+      20,
+      630.8,
+      "51 North Cameroon Conference"
+    ],
+    "52364-2025": [
+      20,
+      662.3,
+      "53 Abuja East Nigeria Conference"
+    ],
+    "179926-2025": [
+      20,
+      671.0,
+      "54 Abuja West Nigeria Mission"
+    ],
+    "179927-2025": [
+      20,
+      679.7,
+      "55 Kaduna East Nigeria Mission"
+    ],
+    "13501-2025": [
+      20,
+      688.4,
+      "56 Kaduna West Nigeria Conference"
+    ],
+    "13500-2025": [
+      20,
+      697.1,
+      "57 Plateau-Bauchi Conference"
+    ],
+    "179928-2025": [
+      20,
+      705.8,
+      "58 Savannah Nigeria Mission"
+    ],
+    "13535-2025": [
+      20,
+      737.3,
+      "60 Accra City Conference"
+    ],
+    "54210-2025": [
+      20,
+      746.0,
+      "61 Diamond Field Ghana Conference"
+    ],
+    "13530-2025": [
+      21,
+      142.9,
+      "62 East Ghana Conference"
+    ],
+    "54211-2025": [
+      21,
+      151.6,
+      "63 Eastern View Ghana Conference"
+    ],
+    "54206-2025": [
+      21,
+      160.3,
+      "64 Meridian Ghana Conference"
+    ],
+    "53028-2025": [
+      21,
+      169.0,
+      "65 Mid-South Ghana Conference"
+    ],
+    "54208-2025": [
+      21,
+      177.7,
+      "66 Oti Ghana Mission"
+    ],
+    "54212-2025": [
+      21,
+      186.4,
+      "67 Pioneer Ghana Conference"
+    ],
+    "13534-2025": [
+      21,
+      195.1,
+      "68 South West Ghana Conference"
+    ],
+    "54209-2025": [
+      21,
+      203.8,
+      "69 Volta Ghana Mission"
+    ],
+    "54213-2025": [
+      21,
+      212.5,
+      "70 West-Central Ghana Conference"
+    ],
+    "54214-2025": [
+      21,
+      221.2,
+      "71 Western North Ghana Conference"
+    ],
+    "29903-2025": [
+      21,
+      261.4,
+      "74 Guinea Region"
+    ],
+    "13574-2025": [
+      21,
+      270.1,
+      "75 Sierra Leone Conference"
+    ],
+    "52316-2025": [
+      21,
+      278.8,
+      "76 South-East Liberia Mission"
+    ],
+    "52317-2025": [
+      21,
+      287.5,
+      "77 South-West Liberia Conference"
+    ],
+    "10158-2025": [
+      21,
+      319.0,
+      "79 Central-South Cameroon Conf"
+    ],
+    "143957-2025": [
+      21,
+      327.7,
+      "80 Mbam-Sanaga Conference"
+    ],
+    "143958-2025": [
+      21,
+      336.4,
+      "81 Nyong-Afamba Conference"
+    ],
+    "13445-2025": [
+      21,
+      345.1,
+      "82 West Cameroon Conference"
+    ],
+    "52304-2025": [
+      21,
+      376.5,
+      "84 Delta Conference"
+    ],
+    "13499-2025": [
+      21,
+      385.2,
+      "85 Edo Conference"
+    ],
+    "52305-2025": [
+      21,
+      393.9,
+      "86 Ekiti Conference"
+    ],
+    "52363-2025": [
+      21,
+      402.6,
+      "87 Kogi Region"
+    ],
+    "52308-2025": [
+      21,
+      411.3,
+      "88 Kwara Conference"
+    ],
+    "52307-2025": [
+      21,
+      437.4,
+      "91 Ogun Conference"
+    ],
+    "13505-2025": [
+      21,
+      446.1,
+      "92 Ondo Mission"
+    ],
+    "52310-2025": [
+      21,
+      454.8,
+      "93 Osun Conference"
+    ],
+    "13504-2025": [
+      21,
+      463.5,
+      "94 Oyo Conference"
+    ],
+    "13548-2025": [
+      21,
+      495.0,
+      "96 Cabo Verde Conference"
+    ],
+    "13575-2025": [
+      21,
+      503.7,
+      "97 Gambia Region"
+    ],
+    "13549-2025": [
+      21,
+      512.4,
+      "98 Guinea-Bissau Mission"
+    ],
+    "13550-2025": [
+      21,
+      521.1,
+      "99 Mali Mission"
+    ],
+    "13552-2025": [
+      21,
+      529.8,
+      "100 Senegal/Mauritania Mission"
+    ],
+    "52482-2025": [
+      21,
+      561.3,
+      "102 Central African Union Mission"
+    ],
+    "30232-2025": [
+      21,
+      570.0,
+      "103 Eastern Nigeria Union Conf"
+    ],
+    "13539-2025": [
+      21,
+      578.7,
+      "104 Eastern Sahel Union Mission"
+    ],
+    "52483-2025": [
+      21,
+      587.4,
+      "105 Mid-Ghana Union Conference"
+    ],
+    "1008734-2025": [
+      21,
+      596.0,
+      "106 North-Central Ghana Union Miss"
+    ],
+    "1008736-2025": [
+      21,
+      604.7,
+      "107 North-East Cameroon Union Miss"
+    ],
+    "52484-2025": [
+      21,
+      613.4,
+      "108 Northern Nigeria Union Conf"
+    ],
+    "13555-2025": [
+      21,
+      630.8,
+      "110 West African Union Mission"
+    ],
+    "10156-2025": [
+      21,
+      639.5,
+      "111 West-Central Cameroon Un Miss"
+    ],
+    "13492-2025": [
+      21,
+      648.2,
+      "112 Western Nigeria Union Conf"
+    ],
+    "52485-2025": [
+      21,
+      656.9,
+      "113 Western Sahel Union Mission"
+    ],
+    "10388-2025": [
+      21,
+      704.7,
+      "2 China"
+    ],
+    "10394-2025": [
+      21,
+      713.4,
+      "3 Hong Kong-Macao Conference"
+    ],
+    "12857-2025": [
+      21,
+      744.9,
+      "2 East Mediterranean Region"
+    ],
+    "12858-2025": [
+      22,
+      142.9,
+      "3 Egypt Field"
+    ],
+    "20950-2025": [
+      22,
+      151.6,
+      "4 Gulf Field"
+    ],
+    "20204-2025": [
+      22,
+      160.3,
+      "5 North Africa Region"
+    ],
+    "13861-2025": [
+      22,
+      169.0,
+      "6 West Asia Field"
+    ],
+    "10063-2025": [
+      22,
+      200.5,
+      "2 Bukovinskaya Conference"
+    ],
+    "10064-2025": [
+      22,
+      209.2,
+      "3 Central Ukrainian Conference"
+    ],
+    "10065-2025": [
+      22,
+      217.9,
+      "4 Dnieper Conference"
+    ],
+    "10067-2025": [
+      22,
+      226.6,
+      "5 Eastern Dnieper Conference"
+    ],
+    "20889-2025": [
+      22,
+      235.3,
+      "6 Kyiv Conference"
+    ],
+    "10068-2025": [
+      22,
+      244.0,
+      "7 Podolsk Conference"
+    ],
+    "10069-2025": [
+      22,
+      252.7,
+      "8 Southern Ukrainian Conference"
+    ],
+    "10070-2025": [
+      22,
+      261.4,
+      "9 Western Ukrainian Conference"
+    ]
+  },
+  "eiuc_summary": [
+    18,
+    624.2,
+    "81 East Indonesia Union Conference"
+  ]
+}

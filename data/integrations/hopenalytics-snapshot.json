@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "description": "Read-only public digital ministry snapshots (strictly separated from official GC ASTR / Annual Statistical Report membership).",
+  "snapshots": [
+    {
+      "snapshot_id": "hopenalytics:ID:2026-12-12",
+      "country_id": "ID",
+      "org_id": null,
+      "provider_name": "Hopenalytics",
+      "metric_scope": "Pelayanan Digital Gereja Indonesia (Publik)",
+      "total_reach": 1267236,
+      "registered_churches": 1860,
+      "connected_social_accounts": 1452,
+      "snapshot_period_label": "12 Desember 2026, 11.02 WIB",
+      "source_url": "https://hopenalytics.id/gereja/presentation",
+      "methodology_note": "Snapshot publik read-only dari Hopenalytics (Total Reach All Church, Registered Church, dan Connected Social Accounts). Jangkauan media digital berbeda dengan jumlah keanggotaan resmi gereja.",
+      "retrieved_at": "2026-12-12T04:02:00Z"
+    }
+  ]
+}

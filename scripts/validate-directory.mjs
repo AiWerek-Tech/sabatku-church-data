@@ -1,8 +1,10 @@
+import { optionalOrganizationData } from "./directory-capabilities.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { DatabaseSync } from "node:sqlite";
 import { fileURLToPath } from "node:url";
+import { gunzipSync } from "node:zlib";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -17,19 +19,33 @@ function assert(condition, message) {
   }
 }
 
-function sha256(filePath) {
-  return crypto.createHash("sha256").update(fs.readFileSync(filePath)).digest("hex");
+function sha256(bytes) {
+  return crypto.createHash("sha256").update(bytes).digest("hex");
 }
 
-function main() {
+function verifyReleaseBytes(pack, compressed) {
+  assert(compressed.length === pack.compressedBytes, `${pack.packId} compressed size mismatch`);
+  assert(sha256(compressed) === pack.sha256Compressed, `${pack.packId} compressed SHA-256 mismatch`);
+  const db = gunzipSync(compressed, { maxOutputLength: pack.uncompressedBytes });
+  assert(db.length === pack.uncompressedBytes, `${pack.packId} uncompressed size mismatch`);
+  assert(sha256(db) === pack.sha256Uncompressed, `${pack.packId} uncompressed SHA-256 mismatch`);
+}
+
+async function main() {
   assert(fs.existsSync(DB_PATH), `Missing database ${DB_PATH}`);
   assert(fs.existsSync(GZ_PATH), `Missing compressed package ${GZ_PATH}`);
   assert(fs.existsSync(MANIFEST_PATH), `Missing manifest ${MANIFEST_PATH}`);
 
   const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8"));
   assert(manifest.schemaVersion === 1, "Manifest schemaVersion must be 1");
-  assert(manifest.packs.countries.ID.sha256Compressed === sha256(GZ_PATH), "SHA-256 mismatch on country-ID.db.gz");
-  assert(manifest.packs.countries.ID.sha256Uncompressed === sha256(DB_PATH), "SHA-256 mismatch on country-ID.db");
+  const packs = [manifest.packs.coreGlobal, ...Object.values(manifest.packs.countries)];
+  for (const pack of packs) {
+    const compressedFile = path.join(ROOT, "dist", pack.fileName);
+    const databaseFile = compressedFile.replace(/\.gz$/, "");
+    verifyReleaseBytes(pack, fs.readFileSync(compressedFile));
+    assert(sha256(fs.readFileSync(databaseFile)) === pack.sha256Uncompressed, `${pack.packId} local database SHA-256 mismatch`);
+    assert(pack.url.endsWith(`/directory-${manifest.datasetVersion}/${pack.fileName}`), `${pack.packId} release URL does not match the manifest version`);
+  }
 
   const db = new DatabaseSync(DB_PATH, { readOnly: true });
 
@@ -140,10 +156,86 @@ function main() {
   `).all();
   assert(unmappedDapodik.length === 0, `Unmapped Dapodik schools (null region_id): ${unmappedDapodik.length}`);
 
-  // 6. FTS5 search smoke tests (Indonesian churches, schools, aliases, Union UI abbrevs, Indonesian org names across all 3 Unions)
+  // FTS4 search smoke tests across names, aliases, and all three Indonesian unions.
   for (const term of ["sogokmo", "maima", "unai", "wamena", "kalimantan", "bandung", "medan", "pekanbaru", "ukikt", "uikt", "uikb", "cium"]) {
     const hits = db.prepare("SELECT entity_id FROM directory_fts WHERE directory_fts MATCH ? LIMIT 5").all(term);
-    assert(hits.length > 0, `FTS5 search returned 0 results for '${term}'`);
+    assert(hits.length > 0, `Offline search returned 0 results for '${term}'`);
+  }
+
+  // 6b. Phase 6 official organization statistics & separated Hopenalytics digital snapshot validation
+  const { official, stats: orgStatsRows, reach: digitalRows } = optionalOrganizationData(db);
+  if (official) assert(orgStatsRows.length > 0, "Empty official statistics table");
+  assert(orgStatsRows.every(r => r.source_name && r.period_label && [r.official_churches,r.official_membership].every(v => v == null || Number.isSafeInteger(v) && v >= 0)), "Invalid official statistics");
+
+  assert(!digitalRows.length || process.env.HOPENALYTICS_WRITTEN_APPROVAL === "verified", "Written approval required for digital data");
+  for (const row of digitalRows) {
+    assert(row.country_id === "ID" && row.provider_name === "Hopenalytics" && row.source_url.startsWith("https://hopenalytics.id/") &&
+      row.methodology_note && row.snapshot_period_label && Number.isSafeInteger(row.total_reach) && row.total_reach >= 0, "Invalid digital data");
+  }
+
+  // 6c. Address sanitation guard: no raw Adventist Directory "Additional Information:" tags or double commas
+  const dirtyAddresses = db.prepare(`
+    SELECT entity_id, street_address FROM entities
+    WHERE street_address LIKE '%Additional Information%' OR street_address LIKE '%,,%'
+  `).all();
+  assert(dirtyAddresses.length === 0, `Unsanitized entity street_address found (${dirtyAddresses.length}): ${JSON.stringify(dirtyAddresses.slice(0, 3))}`);
+  const dirtyOrgAddresses = !official ? [] : db.prepare(`
+    SELECT org_id, street_address FROM organization_statistics
+    WHERE street_address LIKE '%Additional Information%' OR street_address LIKE '%,,%'
+  `).all();
+  assert(dirtyOrgAddresses.length === 0, `Unsanitized org street_address found: ${JSON.stringify(dirtyOrgAddresses)}`);
+
+  // 6d. Phase 1 research enrichment & governance guards
+  const inactiveProjectLeak = db.prepare(`
+    SELECT entity_id, name FROM entities
+    WHERE entity_id = 'id:rs-kupang-project' OR name LIKE '%Proyek Rumah Sakit Advent Noelbaki%'
+  `).all();
+  assert(inactiveProjectLeak.length === 0, `Inactive hospital project leaked into active entities: ${JSON.stringify(inactiveProjectLeak)}`);
+
+  const badPictureUrls = db.prepare(`
+    SELECT entity_id, picture_url FROM entities
+    WHERE picture_url IS NOT NULL AND picture_url NOT LIKE 'https://commons.wikimedia.org/%'
+  `).all();
+  assert(badPictureUrls.length === 0, `Unlicensed or non-Wikimedia picture_url found: ${JSON.stringify(badPictureUrls.slice(0, 5))}`);
+
+  const googleMapsSourceLeak = db.prepare(`
+    SELECT entity_id, source_url FROM entity_sources
+    WHERE source_url LIKE '%google.com/maps%' OR source_url LIKE '%maps.app.goo.gl%'
+  `).all();
+  assert(googleMapsSourceLeak.length === 0, `Google Maps scraped URL leaked into entity_sources: ${JSON.stringify(googleMapsSourceLeak.slice(0, 5))}`);
+
+  const googleMapsAttrLeak = db.prepare(`
+    SELECT entity_id, attr_key, attr_value, source_url FROM entity_attributes
+    WHERE attr_value LIKE '%google.com/maps%' OR attr_value LIKE '%maps.app.goo.gl%' OR attr_value LIKE '%ChIJ%'
+       OR source_url LIKE '%google.com/maps%' OR source_url LIKE '%maps.app.goo.gl%'
+  `).all();
+  assert(googleMapsAttrLeak.length === 0, `Google Maps URL or Place ID leaked into entity_attributes: ${JSON.stringify(googleMapsAttrLeak.slice(0, 5))}`);
+
+  const missingGpsQueue = db.prepare(`
+    SELECT COUNT(DISTINCT entity_id) AS c FROM entity_attributes
+    WHERE attr_group = 'verification_queue' AND attr_key = 'gps_review_code' AND attr_value = 'missing_gps'
+  `).get().c;
+  assert(missingGpsQueue >= 600, `Expected >= 600 missing_gps verification queue flags, got ${missingGpsQueue}`);
+  const conflictGpsQueue = db.prepare(`
+    SELECT COUNT(DISTINCT entity_id) AS c FROM entity_attributes
+    WHERE attr_group = 'verification_queue' AND attr_key = 'gps_review_code' AND attr_value != 'missing_gps'
+  `).get().c;
+  assert(conflictGpsQueue >= 30, `Expected >= 30 GPS conflict verification queue flags, got ${conflictGpsQueue}`);
+
+  const abcCount = db.prepare("SELECT COUNT(*) AS c FROM entities WHERE entity_subtype = 'abc_bookstore'").get().c;
+  assert(abcCount === 24, `Expected 24 Advent Book Centers (ABC), got ${abcCount}`);
+  const palangkaHospital = db.prepare("SELECT entity_id, name FROM entities WHERE entity_id = 'kemkes:6271080' AND entity_subtype = 'hospital'").get();
+  assert(palangkaHospital != null, "RS Advent Palangka Raya (kemkes:6271080) must be present");
+  const adra = db.prepare("SELECT entity_id, name FROM entities WHERE entity_id = 'id:adra' AND entity_subtype = 'humanitarian'").get();
+  assert(adra != null, "ADRA Indonesia (id:adra) must be present");
+  const accreditedSchools = db.prepare("SELECT COUNT(*) AS c FROM entities WHERE entity_category = 'school' AND accreditation IS NOT NULL AND TRIM(accreditation) != ''").get().c;
+  assert(accreditedSchools >= 40, `Expected >= 40 accredited schools, got ${accreditedSchools}`);
+  const ccPhotos = db.prepare("SELECT COUNT(*) AS c FROM entities WHERE entity_category = 'church' AND picture_url IS NOT NULL").get().c;
+  assert(ccPhotos >= 6, `Expected >= 6 Wikimedia CC-licensed church photos, got ${ccPhotos}`);
+
+  for (const term of ["palangka raya", "adra", "saharjo", "timika", "salemba"]) {
+    const hits = db.prepare("SELECT entity_id FROM directory_fts WHERE directory_fts MATCH ? LIMIT 5").all(term);
+    assert(hits.length > 0, `Offline search returned 0 results for Phase 1 enriched term '${term}'`);
   }
 
   const summary = db.prepare(`
@@ -166,8 +258,6 @@ function main() {
     const ccGzPath = path.join(ROOT, "dist", `country-${cc}.db.gz`);
     assert(fs.existsSync(ccDbPath), `Missing database ${ccDbPath}`);
     assert(fs.existsSync(ccGzPath), `Missing compressed package ${ccGzPath}`);
-    assert(pack.sha256Compressed === sha256(ccGzPath), `SHA-256 mismatch on country-${cc}.db.gz`);
-    assert(pack.sha256Uncompressed === sha256(ccDbPath), `SHA-256 mismatch on country-${cc}.db`);
 
     const cdb = new DatabaseSync(ccDbPath, { readOnly: true });
     try {
@@ -196,7 +286,7 @@ function main() {
 
         for (const term of b.fts) {
           const hits = cdb.prepare("SELECT entity_id FROM directory_fts WHERE directory_fts MATCH ? LIMIT 3").all(term);
-          assert(hits.length > 0, `${cc} FTS5 search returned 0 results for '${term}'`);
+          assert(hits.length > 0, `${cc} offline search returned 0 results for '${term}'`);
         }
       }
 
@@ -206,6 +296,15 @@ function main() {
       cdb.close();
     }
   }
+
+  if (process.argv.includes("--release-assets")) {
+    for (const pack of packs) {
+      const response = await fetch(pack.url, { signal: AbortSignal.timeout(60_000) });
+      assert(response.ok, `${pack.packId} release asset returned HTTP ${response.status}`);
+      verifyReleaseBytes(pack, Buffer.from(await response.arrayBuffer()));
+      console.log(`Verified release download for ${pack.packId}: ${manifest.datasetVersion}`);
+    }
+  }
 }
 
-main();
+await main();

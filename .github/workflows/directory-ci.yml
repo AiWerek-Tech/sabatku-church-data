@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - name: Build Indonesia SQLite FTS5 directory package
+      - name: Build SQLite FTS4 directory packages
         run: npm run build:id
       - name: Validate SQLite integrity, schema, and data honesty rules
         run: npm run validate

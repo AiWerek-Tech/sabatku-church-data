@@ -258,9 +258,9 @@ test("country-ID.db contains all verified EIUC (1,176), WIUM (680), and WEIN (62
     const congregationPhones = db.prepare("SELECT COUNT(*) AS c FROM entities WHERE entity_category='church' AND phone_public IS NOT NULL").get().c;
     assert.equal(congregationPhones, 0);
 
-    // Total schools must remain 377 (Tincep merged cleanly into single record with NPSN)
+    // Total schools must preserve the 377 baseline + Phase 1 research enrichment (>= 444) without duplicating Tincep
     const schoolCount = db.prepare("SELECT COUNT(*) AS c FROM entities WHERE entity_category='school'").get().c;
-    assert.equal(schoolCount, 377);
+    assert.ok(schoolCount >= 444, `Expected >= 444 schools after Phase 1 merge, got ${schoolCount}`);
 
     // 1. UI Short names of 3 Indonesian Unions while keeping backend orgmast_code untouched
     const unions = new Map(

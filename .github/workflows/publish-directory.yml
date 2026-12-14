@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       dataset_version:
-        description: "Versi dataset (format YYYY.MM.DD, kosongkan untuk tanggal UTC hari ini)"
+        description: "Versi dataset (YYYY.MM.DD atau YYYY.MM.DD.N)"
         required: false
         type: string
 
@@ -35,22 +35,27 @@ jobs:
       - name: Resolve dataset version & release tag
         id: ver
         shell: bash
+        env:
+          REQUESTED_VERSION: ${{ inputs.dataset_version }}
         run: |
           if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
             TAG="${GITHUB_REF_NAME}"
             VERSION="${TAG#directory-}"
-          elif [[ -n "${{ inputs.dataset_version }}" ]]; then
-            VERSION="${{ inputs.dataset_version }}"
-            VERSION="${VERSION#directory-}"
+          elif [[ -n "$REQUESTED_VERSION" ]]; then
+            VERSION="${REQUESTED_VERSION#directory-}"
             TAG="directory-${VERSION}"
           else
             VERSION="$(date -u +%Y.%m.%d)"
             TAG="directory-${VERSION}"
           fi
+          if [[ ! "$VERSION" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]{2}(\.[0-9]+)?$ ]]; then
+            echo "Unsupported directory version: $VERSION" >&2
+            exit 1
+          fi
           echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
           echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
 
-      - name: Build SQLite FTS5 directory packages & manifest
+      - name: Build SQLite FTS4 directory packages & manifest
         run: node scripts/build-directory-db.mjs --country ID --version "${{ steps.ver.outputs.version }}"
 
       - name: Validate SQLite integrity, localization & data honesty gates
@@ -69,6 +74,9 @@ jobs:
             dist/country-*.db.gz
             dist/core-org-global.db.gz
             dist/SHA256SUMS.txt
+
+      - name: Verify downloadable release assets before updating Pages
+        run: npm run validate -- --release-assets
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

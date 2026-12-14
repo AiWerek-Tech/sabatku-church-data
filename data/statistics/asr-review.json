@@ -1,0 +1,328 @@
+[
+  [
+    4,
+    221.2,
+    "128 Attached Fields",
+    [],
+    "mapping"
+  ],
+  [
+    4,
+    684.3,
+    "39 Attached Fields",
+    [],
+    "mapping"
+  ],
+  [
+    5,
+    408.0,
+    "29 Chiapas Bosques Mission",
+    [],
+    "mapping"
+  ],
+  [
+    7,
+    336.4,
+    "136 Northwest Mexican Mission",
+    [
+      53727
+    ],
+    "cells"
+  ],
+  [
+    8,
+    217.9,
+    "183 INTER-AMERICAN DIVISION",
+    [],
+    "mapping"
+  ],
+  [
+    9,
+    389.5,
+    "2 Bermuda Conference",
+    [
+      14231
+    ],
+    "cells"
+  ],
+  [
+    9,
+    556.9,
+    "18 Allegheny West Conference",
+    [
+      15428
+    ],
+    "cells"
+  ],
+  [
+    9,
+    574.2,
+    "20 Mountain View Conference",
+    [
+      15568
+    ],
+    "cells"
+  ],
+  [
+    9,
+    640.5,
+    "26 Illinois Conference",
+    [
+      16156
+    ],
+    "cells"
+  ],
+  [
+    10,
+    184.8,
+    "40 Idaho Conference of SDA, Inc",
+    [
+      17619
+    ],
+    "cells"
+  ],
+  [
+    10,
+    210.9,
+    "43 Upper Columbia Conference",
+    [
+      17933
+    ],
+    "cells"
+  ],
+  [
+    10,
+    219.6,
+    "44 Washington Conference",
+    [
+      18092
+    ],
+    "cells"
+  ],
+  [
+    10,
+    251.1,
+    "46 Arizona Conference",
+    [],
+    "mapping"
+  ],
+  [
+    10,
+    268.5,
+    "48 Hawaii Conference",
+    [
+      18488
+    ],
+    "cells"
+  ],
+  [
+    10,
+    294.6,
+    "51 Southeastern California Conf",
+    [
+      18803
+    ],
+    "cells"
+  ],
+  [
+    10,
+    378.3,
+    "59 South Atlantic Conference",
+    [
+      12093
+    ],
+    "cells"
+  ],
+  [
+    10,
+    427.1,
+    "63 Arkansas-Louisiana Conference",
+    [
+      11578
+    ],
+    "cells"
+  ],
+  [
+    10,
+    493.4,
+    "69 Guam-Micronesia Mission",
+    [
+      13151
+    ],
+    "cells"
+  ],
+  [
+    10,
+    507.5,
+    "70 NORTH AMERICAN DIVISION",
+    [],
+    "mapping"
+  ],
+  [
+    10,
+    594.5,
+    "80 Attached Field",
+    [],
+    "cells"
+  ],
+  [
+    11,
+    378.3,
+    "31 Attached Fields",
+    [],
+    "mapping"
+  ],
+  [
+    12,
+    144.7,
+    "33 Central Bahia Conference",
+    [
+      30154
+    ],
+    "cells"
+  ],
+  [
+    12,
+    153.3,
+    "34 Extreme South Bahia Conference",
+    [],
+    "mapping"
+  ],
+  [
+    13,
+    496.7,
+    "126 Attached Field",
+    [],
+    "mapping"
+  ],
+  [
+    13,
+    605.4,
+    "9 Victorian Conference",
+    [
+      13329
+    ],
+    "cells"
+  ],
+  [
+    14,
+    209.1,
+    "29 TRANS PACIFIC UNION MISS",
+    [
+      20199
+    ],
+    "direct-only"
+  ],
+  [
+    15,
+    664.6,
+    "82 Attached Field",
+    [],
+    "mapping"
+  ],
+  [
+    17,
+    195.1,
+    "74 South Gujarat Region",
+    [],
+    "mapping"
+  ],
+  [
+    17,
+    345.1,
+    "88 Attached Fields",
+    [],
+    "mapping"
+  ],
+  [
+    18,
+    615.5,
+    "80 Central Philippine Union Conf",
+    [],
+    "mapping"
+  ],
+  [
+    18,
+    702.5,
+    "90 Attached Fields",
+    [],
+    "mapping"
+  ],
+  [
+    19,
+    694.7,
+    "51 Attached Fields",
+    [],
+    "mapping"
+  ],
+  [
+    20,
+    252.7,
+    "14 Anambra Mission",
+    [],
+    "mapping"
+  ],
+  [
+    20,
+    261.4,
+    "15 Bayelsa Mission",
+    [],
+    "mapping"
+  ],
+  [
+    20,
+    313.6,
+    "21 Orashi North Mission",
+    [],
+    "mapping"
+  ],
+  [
+    20,
+    322.3,
+    "22 Orashi South Conference",
+    [],
+    "mapping"
+  ],
+  [
+    20,
+    423.3,
+    "32 Southwest Cote d’Ivoire Mission",
+    [],
+    "mapping"
+  ],
+  [
+    21,
+    252.7,
+    "73 Central Liberia Mission",
+    [],
+    "mapping"
+  ],
+  [
+    21,
+    420.0,
+    "89 Lagos Atlantic Conference",
+    [],
+    "mapping"
+  ],
+  [
+    21,
+    428.7,
+    "90 Lagos Mainland Conference",
+    [],
+    "mapping"
+  ],
+  [
+    21,
+    622.1,
+    "109 Southern Ghana Union Conf",
+    [],
+    "mapping"
+  ],
+  [
+    22,
+    284.2,
+    "1 ISRAEL FIELD",
+    [],
+    "mapping"
+  ]
+]
