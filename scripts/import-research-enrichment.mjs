@@ -255,6 +255,26 @@ function extractSchools(schoolDbPath, resolveGeo, existingDapodikByNpsn) {
   const db = new DatabaseSync(schoolDbPath, { readOnly: true });
   try {
     const rows = db.prepare("SELECT npsn, name, level, province, payload_json FROM schools ORDER BY npsn").all();
+    const statsByNpsn = new Map();
+    for (const sr of db.prepare("SELECT npsn, payload_json FROM statistics ORDER BY id").all()) {
+      const npsnKey = cleanStr(sr.npsn);
+      if (!npsnKey) continue;
+      statsByNpsn.set(npsnKey, JSON.parse(sr.payload_json));
+    }
+    const mediaByNpsn = new Map();
+    for (const mr of db.prepare("SELECT npsn, payload_json FROM media_links ORDER BY id").all()) {
+      const npsnKey = cleanStr(mr.npsn);
+      if (!npsnKey) continue;
+      const mp = JSON.parse(mr.payload_json);
+      const url = validHttpsUrl(mp.source_url);
+      if (!url) continue;
+      const cat = cleanStr(mp.category) ?? "Dokumentasi Sekolah";
+      const list = mediaByNpsn.get(npsnKey) ?? [];
+      if (!list.some((x) => x.url === url)) {
+        list.push({ label: cat, url, status: cleanStr(mp.status) ?? "DOCUMENTATION_PAGE" });
+      }
+      mediaByNpsn.set(npsnKey, list);
+    }
     const conflictRows = db.prepare("SELECT npsn, payload_json FROM location_conflicts ORDER BY id").all();
     const schoolLocationConflicts = new Map();
     for (const cr of conflictRows) {
@@ -294,7 +314,13 @@ function extractSchools(schoolDbPath, resolveGeo, existingDapodikByNpsn) {
         unmapped.push({ npsn, name, province: p.province, regency_city: p.regency_city });
       }
       const { school_level, entity_subtype } = normalizeSchoolLevelForDirectory(p.level ?? r.level);
-      const sourceUrl = validHttpsUrl(p.profile_url) ?? "https://referensi.data.kemdikbud.go.id/";
+      const sourceUrl = validHttpsUrl(p.profile_url) ?? "https://referensi.data.kemendikdasmen.go.id/";
+      const st = statsByNpsn.get(npsn) ?? {};
+
+      const numField = (primary, fallback) => {
+        const raw = primary ?? fallback;
+        return raw != null && raw !== "" && Number.isFinite(Number(raw)) ? Number(raw) : null;
+      };
 
       const attributes = {};
       if (cleanStr(p.foundation)) attributes.foundation = cleanStr(p.foundation);
@@ -303,8 +329,25 @@ function extractSchools(schoolDbPath, resolveGeo, existingDapodikByNpsn) {
       if (cleanStr(p.operational_permit)) attributes.operational_permit = cleanStr(p.operational_permit);
       if (cleanStr(p.permit_date)) attributes.permit_date = cleanStr(p.permit_date);
       if (cleanStr(p.principal)) attributes.principal = cleanStr(p.principal);
-      if (p.students != null && Number.isFinite(Number(p.students))) attributes.students = Number(p.students);
-      if (p.teachers != null && Number.isFinite(Number(p.teachers))) attributes.teachers = Number(p.teachers);
+      if (cleanStr(p.curriculum)) attributes.curriculum = cleanStr(p.curriculum);
+      if (cleanStr(p.schedule)) attributes.schedule = cleanStr(p.schedule);
+      if (cleanStr(p.semester ?? st.period)) attributes.semester = cleanStr(p.semester ?? st.period);
+      if (cleanStr(p.electricity)) attributes.electricity = cleanStr(p.electricity);
+      if (numField(p.power_va, null) != null) attributes.power_va = numField(p.power_va, null);
+      if (cleanStr(p.internet)) attributes.internet = cleanStr(p.internet);
+      if (cleanStr(p.bos)) attributes.bos = cleanStr(p.bos);
+      if (numField(p.land_m2, null) != null) attributes.land_m2 = numField(p.land_m2, null);
+      if (numField(p.students, st.students) != null) attributes.students = numField(p.students, st.students);
+      if (numField(p.male_students, st.male_students) != null) attributes.male_students = numField(p.male_students, st.male_students);
+      if (numField(p.female_students, st.female_students) != null) attributes.female_students = numField(p.female_students, st.female_students);
+      if (numField(p.teachers, st.teachers) != null) attributes.teachers = numField(p.teachers, st.teachers);
+      if (numField(p.class_groups, st.class_groups) != null) attributes.class_groups = numField(p.class_groups, st.class_groups);
+      if (numField(p.classrooms, st.classrooms) != null) attributes.classrooms = numField(p.classrooms, st.classrooms);
+      if (numField(p.laboratories, st.laboratories) != null) attributes.laboratories = numField(p.laboratories, st.laboratories);
+      if (numField(p.libraries, st.libraries) != null) attributes.libraries = numField(p.libraries, st.libraries);
+      if (numField(p.teacher_qualified_pct, st.teacher_qualified_pct) != null) attributes.teacher_qualified_pct = numField(p.teacher_qualified_pct, st.teacher_qualified_pct);
+      if (numField(p.teacher_certified_pct, st.teacher_certified_pct) != null) attributes.teacher_certified_pct = numField(p.teacher_certified_pct, st.teacher_certified_pct);
+      if (validHttpsUrl(p.school_kita_url)) attributes.school_kita_url = validHttpsUrl(p.school_kita_url);
       if (cleanStr(p.statistics_source)) attributes.statistics_source = cleanStr(p.statistics_source);
 
       out.push({
@@ -320,6 +363,7 @@ function extractSchools(schoolDbPath, resolveGeo, existingDapodikByNpsn) {
         district_kecamatan: cleanStr(p.district),
         locality_village: cleanStr(p.village),
         street_address: cleanStr(p.address),
+        postal_code: cleanStr(p.postal_code),
         latitude: coord?.lat ?? null,
         longitude: coord?.lng ?? null,
         coord_precision: coord ? "street" : "none",
@@ -329,6 +373,7 @@ function extractSchools(schoolDbPath, resolveGeo, existingDapodikByNpsn) {
         source_url: sourceUrl,
         last_checked_at: cleanStr(p.last_checked_at) ?? "2026-12-15",
         attributes,
+        gallery_links: mediaByNpsn.get(npsn) ?? [],
       });
     }
 
@@ -374,6 +419,24 @@ function extractInstitutions(instDbPath, resolveGeo) {
     const instRows = db.prepare("SELECT * FROM institutions ORDER BY institution_id").all();
     const coordRows = db.prepare("SELECT * FROM coordinates").all();
     const statRows = db.prepare("SELECT * FROM health_statistics ORDER BY institution_id, metric, category").all();
+    const mediaByInst = new Map();
+    for (const mr of db.prepare("SELECT institution_id, source_name, page_url, description, checked_on FROM media_links ORDER BY institution_id").all()) {
+      const iid = cleanStr(mr.institution_id);
+      const url = validHttpsUrl(mr.page_url);
+      if (!iid || !url || iid === "id:rs-kupang-project") continue;
+      const list = mediaByInst.get(iid) ?? [];
+      if (!list.some((x) => x.source_url === url)) {
+        const cap = cleanStr(mr.description);
+        const sname = cleanStr(mr.source_name) ?? "Referensi Resmi";
+        list.push({
+          source_name: cap ? `Galeri & Info · ${sname} (${cap})` : `Galeri & Info · ${sname}`,
+          source_url: url,
+          retrieved_at: `${cleanStr(mr.checked_on) ?? "2026-12-15"}T00:00:00Z`,
+          license_note: "Public official/news documentation reference link (not redistributed image).",
+        });
+      }
+      mediaByInst.set(iid, list);
+    }
     const compRows = db.prepare("SELECT institution_id, distance_m, status FROM coordinate_comparisons ORDER BY institution_id").all();
     const institutionGpsConflicts = [];
     for (const cr of compRows) {
@@ -454,6 +517,10 @@ function extractInstitutions(instDbPath, resolveGeo) {
             retrieved_at: `${cleanStr(r.checked_on) ?? "2026-12-15"}T00:00:00Z`,
             license_note: "Public official institution reference.",
           });
+        }
+
+        for (const ml of mediaByInst.get(iid) ?? []) {
+          if (!srcList.some((x) => x.source_url === ml.source_url)) srcList.push(ml);
         }
 
         enrichments[dirId] = {
@@ -589,6 +656,7 @@ function extractInstitutions(instDbPath, resolveGeo) {
                 ? "Public Indonesian Ministry of Health (Kemenkes RI) hospital registry."
                 : "Public institutional reference; operational details subject to direct confirmation.",
           },
+          ...(mediaByInst.get(iid) ?? []).filter((ml) => ml.source_url !== sourceUrl),
         ],
         services_summary: cleanStr(r.services_summary),
         hospital_profile: hospitalProfile,

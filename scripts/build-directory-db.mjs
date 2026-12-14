@@ -780,19 +780,49 @@ function main() {
   // Layer 2B: Governed research enrichment for schools (merge by NPSN, reconcile Yearbook schools, add net-new NPSNs)
   function buildSchoolAttributeRows(rs) {
     const attrs = rs.attributes ?? {};
-    const srcName = "Kemendikbudristek Referensi Data Pendidikan";
-    const srcUrl = rs.source_url ?? "https://referensi.data.kemdikbud.go.id/";
-    const period = rs.last_checked_at ?? "2026-12-15";
+    const srcName = "Kemendikdasmen Referensi Data Pendidikan";
+    const srcUrl = rs.source_url ?? "https://referensi.data.kemendikdasmen.go.id/";
+    const period = attrs.semester ?? rs.last_checked_at ?? "2026-12-15";
+    const statSrc = attrs.statistics_source ?? srcName;
     const out = [];
-    if (attrs.foundation) out.push({ attr_group: "school_profile", attr_key: "foundation", attr_label: "Yayasan", attr_value: attrs.foundation, source_name: srcName, source_url: srcUrl, period_label: period });
-    if (attrs.npyp) out.push({ attr_group: "school_profile", attr_key: "npyp", attr_label: "NPYP", attr_value: attrs.npyp, source_name: srcName, source_url: srcUrl, period_label: period });
-    if (attrs.email) out.push({ attr_group: "school_profile", attr_key: "email", attr_label: "Email", attr_value: attrs.email, source_name: srcName, source_url: srcUrl, period_label: period });
-    if (attrs.operational_permit) out.push({ attr_group: "school_profile", attr_key: "operational_permit", attr_label: "SK Izin Operasional", attr_value: attrs.operational_permit, source_name: srcName, source_url: srcUrl, period_label: period });
-    if (attrs.permit_date) out.push({ attr_group: "school_profile", attr_key: "permit_date", attr_label: "Tanggal SK Operasional", attr_value: attrs.permit_date, source_name: srcName, source_url: srcUrl, period_label: period });
-    if (attrs.principal) out.push({ attr_group: "school_profile", attr_key: "principal", attr_label: "Kepala Sekolah", attr_value: attrs.principal, source_name: srcName, source_url: srcUrl, period_label: period });
-    if (attrs.students != null) out.push({ attr_group: "school_profile", attr_key: "students", attr_label: "Siswa (Observasi)", attr_value: String(attrs.students), source_name: attrs.statistics_source ?? srcName, source_url: srcUrl, period_label: period });
-    if (attrs.teachers != null) out.push({ attr_group: "school_profile", attr_key: "teachers", attr_label: "PTK / Guru (Observasi)", attr_value: String(attrs.teachers), source_name: attrs.statistics_source ?? srcName, source_url: srcUrl, period_label: period });
+    if (attrs.foundation) out.push({ attr_group: "school_profile", attr_key: "foundation", attr_label: "Yayasan", attr_value: attrs.foundation, source_name: srcName, source_url: srcUrl, period_label: rs.last_checked_at ?? "2026-12-15" });
+    if (attrs.npyp) out.push({ attr_group: "school_profile", attr_key: "npyp", attr_label: "NPYP", attr_value: attrs.npyp, source_name: srcName, source_url: srcUrl, period_label: rs.last_checked_at ?? "2026-12-15" });
+    if (attrs.email) out.push({ attr_group: "school_profile", attr_key: "email", attr_label: "Email", attr_value: attrs.email, source_name: srcName, source_url: srcUrl, period_label: rs.last_checked_at ?? "2026-12-15" });
+    if (attrs.operational_permit) out.push({ attr_group: "school_profile", attr_key: "operational_permit", attr_label: "SK Izin Operasional", attr_value: attrs.operational_permit, source_name: srcName, source_url: srcUrl, period_label: rs.last_checked_at ?? "2026-12-15" });
+    if (attrs.permit_date) out.push({ attr_group: "school_profile", attr_key: "permit_date", attr_label: "Tanggal SK Operasional", attr_value: attrs.permit_date, source_name: srcName, source_url: srcUrl, period_label: rs.last_checked_at ?? "2026-12-15" });
+    if (attrs.principal) out.push({ attr_group: "school_profile", attr_key: "principal", attr_label: "Kepala Sekolah", attr_value: attrs.principal, source_name: srcName, source_url: srcUrl, period_label: rs.last_checked_at ?? "2026-12-15" });
+    if (attrs.curriculum) out.push({ attr_group: "school_profile", attr_key: "curriculum", attr_label: "Kurikulum", attr_value: attrs.curriculum, source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.schedule) out.push({ attr_group: "school_profile", attr_key: "schedule", attr_label: "Waktu Belajar", attr_value: attrs.schedule, source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.semester) out.push({ attr_group: "school_profile", attr_key: "semester", attr_label: "Semester Data", attr_value: attrs.semester, source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.students != null) out.push({ attr_group: "school_profile", attr_key: "students", attr_label: "Siswa (Observasi)", attr_value: String(attrs.students), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.male_students != null) out.push({ attr_group: "school_profile", attr_key: "male_students", attr_label: "Siswa Putra", attr_value: String(attrs.male_students), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.female_students != null) out.push({ attr_group: "school_profile", attr_key: "female_students", attr_label: "Siswa Putri", attr_value: String(attrs.female_students), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.teachers != null) out.push({ attr_group: "school_profile", attr_key: "teachers", attr_label: "Guru / PTK", attr_value: String(attrs.teachers), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.class_groups != null) out.push({ attr_group: "school_profile", attr_key: "class_groups", attr_label: "Rombel", attr_value: String(attrs.class_groups), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.classrooms != null) out.push({ attr_group: "school_profile", attr_key: "classrooms", attr_label: "Ruang Kelas", attr_value: String(attrs.classrooms), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.laboratories != null) out.push({ attr_group: "school_profile", attr_key: "laboratories", attr_label: "Laboratorium", attr_value: String(attrs.laboratories), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.libraries != null) out.push({ attr_group: "school_profile", attr_key: "libraries", attr_label: "Perpustakaan", attr_value: String(attrs.libraries), source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.land_m2 != null) out.push({ attr_group: "school_profile", attr_key: "land_m2", attr_label: "Luas Tanah", attr_value: String(attrs.land_m2), unit: "m²", source_name: srcName, source_url: srcUrl, period_label: period });
+    if (attrs.electricity) out.push({ attr_group: "school_profile", attr_key: "electricity", attr_label: "Sumber Listrik", attr_value: attrs.electricity, source_name: srcName, source_url: srcUrl, period_label: period });
+    if (attrs.power_va != null) out.push({ attr_group: "school_profile", attr_key: "power_va", attr_label: "Daya Listrik", attr_value: String(attrs.power_va), unit: "VA", source_name: srcName, source_url: srcUrl, period_label: period });
+    if (attrs.internet) out.push({ attr_group: "school_profile", attr_key: "internet", attr_label: "Akses Internet", attr_value: attrs.internet, source_name: srcName, source_url: srcUrl, period_label: period });
+    if (attrs.bos) out.push({ attr_group: "school_profile", attr_key: "bos", attr_label: "Dana BOS", attr_value: attrs.bos, source_name: srcName, source_url: srcUrl, period_label: period });
+    if (attrs.teacher_qualified_pct != null) out.push({ attr_group: "school_profile", attr_key: "teacher_qualified_pct", attr_label: "Guru S1/D4", attr_value: String(attrs.teacher_qualified_pct), unit: "%", source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.teacher_certified_pct != null) out.push({ attr_group: "school_profile", attr_key: "teacher_certified_pct", attr_label: "Guru Tersertifikasi", attr_value: String(attrs.teacher_certified_pct), unit: "%", source_name: statSrc, source_url: srcUrl, period_label: period });
+    if (attrs.school_kita_url) out.push({ attr_group: "school_profile", attr_key: "school_kita_url", attr_label: "Profil Sekolah Kita", attr_value: attrs.school_kita_url, source_name: "Sekolah Kita (Kemendikdasmen)", source_url: attrs.school_kita_url, period_label: period });
     return out;
+  }
+
+  function appendSchoolGallerySources(target, rs) {
+    for (const gl of rs.gallery_links ?? []) {
+      if (!gl.url || target.sources.some((s) => s.source_url === gl.url)) continue;
+      target.sources.push({
+        source_name: `Galeri & Info · ${gl.label}`,
+        source_url: gl.url,
+        retrieved_at: `${rs.last_checked_at ?? "2026-12-15"}T00:00:00Z`,
+        license_note: "Public official/news documentation reference link (not redistributed image).",
+      });
+    }
   }
 
   let researchSchoolEnriched = 0;
@@ -816,6 +846,7 @@ function main() {
         existing.phone_public = existing.phone_public ?? rs.phone_public ?? null;
         existing.website_url = existing.website_url ?? rs.website_url ?? null;
         existing.street_address = existing.street_address ?? rs.street_address ?? null;
+        existing.postal_code = existing.postal_code ?? rs.postal_code ?? null;
         existing.district_kecamatan = existing.district_kecamatan ?? rs.district_kecamatan ?? null;
         existing.locality_village = existing.locality_village ?? rs.locality_village ?? null;
         existing.region_id = existing.region_id ?? rs.region_id ?? null;
@@ -836,6 +867,7 @@ function main() {
           });
         }
         existing.attributes = [...(existing.attributes ?? []), ...buildSchoolAttributeRows(rs)];
+        appendSchoolGallerySources(existing, rs);
         researchSchoolEnriched++;
         continue;
       }
@@ -857,6 +889,7 @@ function main() {
         bestYb.phone_public = bestYb.phone_public ?? rs.phone_public ?? null;
         bestYb.website_url = bestYb.website_url ?? rs.website_url ?? null;
         bestYb.street_address = bestYb.street_address ?? rs.street_address ?? null;
+        bestYb.postal_code = bestYb.postal_code ?? rs.postal_code ?? null;
         bestYb.district_kecamatan = bestYb.district_kecamatan ?? rs.district_kecamatan ?? null;
         bestYb.locality_village = bestYb.locality_village ?? rs.locality_village ?? null;
         bestYb.region_id = rs.region_id ?? bestYb.region_id ?? null;
@@ -879,6 +912,7 @@ function main() {
           license_note: "Public Indonesian Ministry of Education school registry profile.",
         });
         bestYb.attributes = [...(bestYb.attributes ?? []), ...buildSchoolAttributeRows(rs)];
+        appendSchoolGallerySources(bestYb, rs);
         schoolByNpsn.set(npsn, bestYb);
         researchSchoolYbMerged++;
         continue;
@@ -909,7 +943,7 @@ function main() {
         district_kecamatan: rs.district_kecamatan ?? null,
         locality_village: rs.locality_village ?? null,
         street_address: rs.street_address ?? null,
-        postal_code: null,
+        postal_code: rs.postal_code ?? null,
         latitude: typeof rs.latitude === "number" ? rs.latitude : null,
         longitude: typeof rs.longitude === "number" ? rs.longitude : null,
         coord_precision: typeof rs.latitude === "number" ? (rs.coord_precision ?? "street") : "none",
@@ -944,6 +978,7 @@ function main() {
         ],
         attributes: buildSchoolAttributeRows(rs),
       };
+      appendSchoolGallerySources(addedSchool, rs);
       mergedEntities.push(addedSchool);
       entityById.set(entityId, addedSchool);
       schoolByNpsn.set(npsn, addedSchool);

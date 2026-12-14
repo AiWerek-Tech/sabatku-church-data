@@ -38,6 +38,7 @@
       "district_kecamatan": null,
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -46,7 +47,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10205540",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "10208564",
@@ -61,6 +63,7 @@
       "district_kecamatan": "Porsea",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -69,7 +72,14 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10208564",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": [
+        {
+          "label": "Perkemahan 2023",
+          "url": "https://hopechannel.id/news/perkemahan-perdana-sekolah-advent-sipitupitu-dan-porsea",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "10210249",
@@ -84,6 +94,7 @@
       "district_kecamatan": "Medan Baru",
       "locality_village": "Titi Rantai",
       "street_address": "Jl. Bahagia Gg. Tapian Nauli No. 6",
+      "postal_code": null,
       "latitude": 3.5946,
       "longitude": 98.6533,
       "coord_precision": "street",
@@ -97,8 +108,22 @@
         "npyp": "AE9677",
         "email": "smpadvent4@gmail.com",
         "operational_permit": "0059/ISPF/DPMPTSP/MDN/1.11/03/2023",
-        "permit_date": "2023-03-02"
-      }
+        "permit_date": "2023-03-02",
+        "electricity": "PLN",
+        "land_m2": 525
+      },
+      "gallery_links": [
+        {
+          "label": "Kegiatan sosial 2026",
+          "url": "https://hopechannel.id/news/perguruan-advent-4-medan-kunjungi-panti-asuhan-jesyka-gloria",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        },
+        {
+          "label": "Kegiatan sosial 2026",
+          "url": "https://hopechannel.id/news/kpa-keluaran-rs-advent-medan-berbagi-kasih",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "10210255",
@@ -113,6 +138,7 @@
       "district_kecamatan": "Medan Amplas",
       "locality_village": "Timbang Deli",
       "street_address": "Jl. S.M. Raja Km. 10 Jl. Dame No. 11 A",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -126,7 +152,8 @@
         "npyp": "AE9677",
         "operational_permit": "420/13.971.DIKDAS/2017",
         "permit_date": "2017-08-08"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "10210270",
@@ -141,6 +168,7 @@
       "district_kecamatan": "Medan Timur",
       "locality_village": "Gang Buntu",
       "street_address": "Jl. Veteran No. 34",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -155,7 +183,14 @@
         "operational_permit": "420/11471.PPD/2009",
         "permit_date": "2009-07-30",
         "principal": "Liratna Mendrofa"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Kegiatan edukasi 2025",
+          "url": "https://hopechannel.id/news/sekolah-sd-advent-1-medan-berkunjung-ke-sekolah-alam-gemari",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "10210271",
@@ -170,6 +205,7 @@
       "district_kecamatan": "Medan Baru",
       "locality_village": "Titi Rantai",
       "street_address": "Jl. Bahagia Gg. Tapian Nauli No. 6",
+      "postal_code": null,
       "latitude": 3.5538,
       "longitude": 98.6614,
       "coord_precision": "street",
@@ -183,8 +219,22 @@
         "npyp": "AE9677",
         "email": "sdsadvent4@gmail.com",
         "operational_permit": "420/15121.PPD/2009",
-        "permit_date": "2009-10-30"
-      }
+        "permit_date": "2009-10-30",
+        "electricity": "PLN",
+        "land_m2": 525
+      },
+      "gallery_links": [
+        {
+          "label": "Kegiatan sosial 2026",
+          "url": "https://hopechannel.id/news/perguruan-advent-4-medan-kunjungi-panti-asuhan-jesyka-gloria",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        },
+        {
+          "label": "Kegiatan sosial 2026",
+          "url": "https://hopechannel.id/news/kpa-keluaran-rs-advent-medan-berbagi-kasih",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "10210309",
@@ -199,6 +249,7 @@
       "district_kecamatan": "Medan Selayang",
       "locality_village": "Padang Bulan Selayang I",
       "street_address": "Jl Dr Mansur Gg. Berkat No 9",
+      "postal_code": null,
       "latitude": 3.5562,
       "longitude": 98.6427,
       "coord_precision": "street",
@@ -211,8 +262,12 @@
         "foundation": "Yayasan Pendidikan Gereja Masehi Advent Hari Ketujuh Sumatera Utara",
         "npyp": "AE9677",
         "operational_permit": "420/8353.PPD/2010",
-        "permit_date": "2010-06-07"
-      }
+        "permit_date": "2010-06-07",
+        "electricity": "PLN",
+        "internet": "Wireless; Dedicated",
+        "land_m2": 2430
+      },
+      "gallery_links": []
     },
     {
       "npsn": "10210815",
@@ -227,6 +282,7 @@
       "district_kecamatan": null,
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -235,7 +291,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10210815",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "10211681",
@@ -250,6 +307,7 @@
       "district_kecamatan": "Siantar Selatan",
       "locality_village": "Martimbang",
       "street_address": "Jl. Nias Ujung No. 67",
+      "postal_code": null,
       "latitude": 2.955,
       "longitude": 99.0567,
       "coord_precision": "street",
@@ -264,8 +322,11 @@
         "email": "advent.perguruan@yahoo.co.id",
         "operational_permit": "421.3/401/2025",
         "permit_date": "2025-09-23",
-        "principal": "Victor Santoso Simangunsong"
-      }
+        "principal": "Victor Santoso Simangunsong",
+        "electricity": "PLN",
+        "land_m2": 7500
+      },
+      "gallery_links": []
     },
     {
       "npsn": "10211810",
@@ -280,6 +341,7 @@
       "district_kecamatan": "Siantar Selatan",
       "locality_village": "Martimbang",
       "street_address": "Jln. Nias Ujung No. 67",
+      "postal_code": null,
       "latitude": 2.9446,
       "longitude": 99.0647,
       "coord_precision": "street",
@@ -293,8 +355,11 @@
         "npyp": "AE9677",
         "email": "advent.perguruan@yahoo.co.id",
         "operational_permit": "006/400.3.5/2627/VII/2024",
-        "permit_date": "1998-01-08"
-      }
+        "permit_date": "1998-01-08",
+        "electricity": "PLN",
+        "land_m2": 7500
+      },
+      "gallery_links": []
     },
     {
       "npsn": "10211885",
@@ -309,6 +374,7 @@
       "district_kecamatan": "Siantar Barat",
       "locality_village": "Teladan",
       "street_address": "Jln. Simbolon No.6",
+      "postal_code": null,
       "latitude": 2.9507,
       "longitude": 99.059,
       "coord_precision": "street",
@@ -322,8 +388,12 @@
         "npyp": "AE9677",
         "email": "sdadventjlsimbolon@yahoo.co.id",
         "operational_permit": "420/1513/PP/IV/2021",
-        "permit_date": "2021-04-27"
-      }
+        "permit_date": "2021-04-27",
+        "electricity": "PLN",
+        "internet": "Dedicated",
+        "land_m2": 200000
+      },
+      "gallery_links": []
     },
     {
       "npsn": "10211886",
@@ -338,6 +408,7 @@
       "district_kecamatan": "Siantar Utara",
       "locality_village": "Sigulang Gulang",
       "street_address": "Jln. Bah Biak No. 1",
+      "postal_code": null,
       "latitude": 2.9825,
       "longitude": 99.0556,
       "coord_precision": "street",
@@ -352,10 +423,26 @@
         "email": "sdadventbahbiak01@gmail.com",
         "operational_permit": "472/I05/A/1994",
         "permit_date": "1994-12-12",
+        "curriculum": "Kurikulum SD Merdeka",
+        "schedule": "Sehari Penuh/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 1300,
+        "internet": "Dedicated",
+        "land_m2": 342,
         "students": 135,
+        "male_students": 67,
+        "female_students": 68,
         "teachers": 5,
+        "class_groups": 6,
+        "classrooms": 6,
+        "laboratories": 0,
+        "libraries": 0,
+        "teacher_qualified_pct": 100,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/10067DD9-2EF5-E011-B3FD-776C8166B31E",
         "statistics_source": "S143"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "10258737",
@@ -370,6 +457,7 @@
       "district_kecamatan": null,
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -378,7 +466,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10258737",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "10495298",
@@ -393,6 +482,7 @@
       "district_kecamatan": "Pinggir",
       "locality_village": "Titian Antui",
       "street_address": "Jl. Advent Sebanga",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -406,7 +496,8 @@
         "npyp": "AM1021",
         "operational_permit": "02946/I09.F5/I3-87",
         "permit_date": "1987-03-11"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20100175",
@@ -421,6 +512,7 @@
       "district_kecamatan": "Senen",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -432,7 +524,8 @@
       "attributes": {
         "foundation": "Yayasan Perguruan Advent Salemba GMAHK Salemba",
         "npyp": "AD1629"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20104801",
@@ -447,6 +540,7 @@
       "district_kecamatan": "Senen",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -458,7 +552,8 @@
       "attributes": {
         "foundation": "Yayasan Perguruan Advent Salemba GMAHK Salemba",
         "npyp": "AD1629"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20106225",
@@ -473,6 +568,7 @@
       "district_kecamatan": "Jagakarsa",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -484,7 +580,8 @@
       "attributes": {
         "foundation": "Perguruan Advent XI Tanjung Barat",
         "npyp": "AM7420"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20106349",
@@ -499,6 +596,7 @@
       "district_kecamatan": "Senen",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -507,7 +605,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20106349",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "20106350",
@@ -522,6 +621,7 @@
       "district_kecamatan": "Senen",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -533,7 +633,8 @@
       "attributes": {
         "foundation": "Yayasan Perguruan Advent Salemba GMAHK Salemba",
         "npyp": "AD1629"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20108498",
@@ -548,6 +649,7 @@
       "district_kecamatan": "Senen",
       "locality_village": null,
       "street_address": "Jl. Kramat Pulo No.16",
+      "postal_code": "10450",
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -560,10 +662,25 @@
         "foundation": "Perguruan Advent 1 Jakarta",
         "email": "smaadvent85@gmail.com",
         "principal": "Romauli Naibaho",
+        "curriculum": "Lainnya",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 5500,
+        "internet": "Broadband",
+        "land_m2": 1800,
         "students": 161,
+        "male_students": 70,
+        "female_students": 91,
         "teachers": 18,
+        "class_groups": 5,
+        "classrooms": 14,
+        "laboratories": 9,
+        "libraries": 1,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/E4B8EF4E-86E6-4DA4-8C8E-4BDA27DBE7C1",
         "statistics_source": "S045"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20219531",
@@ -578,6 +695,7 @@
       "district_kecamatan": null,
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -587,10 +705,27 @@
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20219531",
       "last_checked_at": "2026-12-15",
       "attributes": {
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "Tidak Ada",
+        "power_va": 0,
+        "internet": "Tidak Ada",
+        "bos": "Ya",
         "students": 161,
+        "male_students": 90,
+        "female_students": 71,
         "teachers": 11,
+        "class_groups": 8,
+        "classrooms": 9,
         "statistics_source": "S053"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Galeri papan nama, gerbang, gedung",
+          "url": "https://simdik.bandung.go.id/npsn/20219531",
+          "status": "GALLERY_PAGE_FOUND"
+        }
+      ]
     },
     {
       "npsn": "20219751",
@@ -605,6 +740,7 @@
       "district_kecamatan": "Sumur Bandung",
       "locality_village": "Kebon Pisang",
       "street_address": "Jl. Naripan No.91",
+      "postal_code": null,
       "latitude": -6.9208,
       "longitude": 107.6164,
       "coord_precision": "street",
@@ -618,8 +754,10 @@
         "npyp": "AN9203",
         "email": "pabsda_naripan91@yahoo.com",
         "operational_permit": "002/I02.Kep/E80",
-        "permit_date": "1980-01-08"
-      }
+        "permit_date": "1980-01-08",
+        "land_m2": 1400
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20219760",
@@ -634,6 +772,7 @@
       "district_kecamatan": "Andir",
       "locality_village": null,
       "street_address": "Jl. Raya Cimindi No.74",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -645,10 +784,25 @@
       "attributes": {
         "foundation": "Yayasan Perguruan Advent Bandung",
         "email": "adventcimindisma@gmail.com",
+        "curriculum": "SMA 2013 MIPA",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 1300,
+        "internet": "Broadband",
+        "land_m2": 1155,
         "students": 116,
+        "male_students": 64,
+        "female_students": 52,
         "teachers": 9,
+        "class_groups": 5,
+        "classrooms": 10,
+        "laboratories": 6,
+        "libraries": 1,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/FFB86AB9-5D5F-4BF6-8F63-661C035FA7CD",
         "statistics_source": "S044"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20219987",
@@ -663,6 +817,7 @@
       "district_kecamatan": "Bogor Timur",
       "locality_village": "Sukasari",
       "street_address": "Jl. Pajajaran No.39",
+      "postal_code": null,
       "latitude": -6.619648,
       "longitude": 106.815403,
       "coord_precision": "street",
@@ -676,8 +831,10 @@
         "npyp": "AN8972",
         "email": "sd_advent_bogor@yahoo.com",
         "operational_permit": "743/I 02/KEP/E 90",
-        "permit_date": "1983-08-18"
-      }
+        "permit_date": "1983-08-18",
+        "land_m2": 2492
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20222108",
@@ -692,6 +849,7 @@
       "district_kecamatan": "Lemahwungkuk",
       "locality_village": "Kesepuhan",
       "street_address": "Jl. Pulasaren No.1",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -705,7 +863,8 @@
         "npyp": "AN9203",
         "operational_permit": "100.3.3.3/1629/2025",
         "permit_date": "2025-08-08"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20222152",
@@ -720,6 +879,7 @@
       "district_kecamatan": "Lemahwungkuk",
       "locality_village": "Kesepuhan",
       "street_address": "Jl. Pulasaren No.1",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -733,7 +893,8 @@
         "npyp": "AN9203",
         "operational_permit": "1003.3.3/1630/2025",
         "permit_date": "2025-08-08"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20227510",
@@ -748,6 +909,7 @@
       "district_kecamatan": "Parongpong",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -759,7 +921,8 @@
       "attributes": {
         "foundation": "Yayasan Universitas Advent Indonesia",
         "npyp": "AD6670"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20252580",
@@ -774,6 +937,7 @@
       "district_kecamatan": "Parongpong",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -785,7 +949,8 @@
       "attributes": {
         "foundation": "Yayasan Universitas Advent Indonesia",
         "npyp": "AD6670"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20328219",
@@ -800,6 +965,7 @@
       "district_kecamatan": "Jebres",
       "locality_village": "Jebres",
       "street_address": "Jl. Pratanggapati No.53 RT03 RW01",
+      "postal_code": null,
       "latitude": -7.5643,
       "longitude": 110.8333,
       "coord_precision": "street",
@@ -813,8 +979,10 @@
         "npyp": "AK0360",
         "email": "sekolahadvent.surakarta@gmail.com",
         "operational_permit": "420/0142/J-10/PF/VI/2017",
-        "permit_date": "2017-06-07"
-      }
+        "permit_date": "2017-06-07",
+        "land_m2": 500
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20328938",
@@ -829,6 +997,7 @@
       "district_kecamatan": "Semarang Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -840,7 +1009,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Semarang",
         "npyp": "AN0536"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20328958",
@@ -855,6 +1025,7 @@
       "district_kecamatan": "Semarang Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -866,7 +1037,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Semarang",
         "npyp": "AN0536"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20329040",
@@ -881,6 +1053,7 @@
       "district_kecamatan": "Semarang Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -892,7 +1065,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Semarang",
         "npyp": "AN0536"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20531832",
@@ -907,6 +1081,7 @@
       "district_kecamatan": "Genteng",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -915,7 +1090,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20531832",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "20531838",
@@ -930,6 +1106,7 @@
       "district_kecamatan": "Sawahan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -941,7 +1118,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Hari Ketujuh",
         "npyp": "AE6786"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20532408",
@@ -956,6 +1134,7 @@
       "district_kecamatan": "Sawahan",
       "locality_village": null,
       "street_address": "Jl. Anjasmoro No. 12",
+      "postal_code": null,
       "latitude": -7.2588,
       "longitude": 112.7308,
       "coord_precision": "street",
@@ -968,10 +1147,27 @@
         "foundation": "Gereja Masehi Advent Hari Ketujuh",
         "npyp": "AE6786",
         "email": "sma_advent.anjasmoro@yahoo.com",
+        "curriculum": "Kurikulum SMA 2013 IPS",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 105000,
+        "internet": "Broadband",
+        "land_m2": 640,
         "students": 63,
+        "male_students": 29,
+        "female_students": 34,
         "teachers": 4,
+        "class_groups": 5,
+        "classrooms": 6,
+        "laboratories": 8,
+        "libraries": 1,
+        "teacher_qualified_pct": 50,
+        "teacher_certified_pct": 50,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/B23EE368-0C9D-48ED-8087-C1CB77F7EA1E",
         "statistics_source": "S047"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "20532699",
@@ -986,6 +1182,7 @@
       "district_kecamatan": "Sawahan",
       "locality_village": "Sawahan",
       "street_address": "Jl. Anjasmoro No.12",
+      "postal_code": null,
       "latitude": -7.2588,
       "longitude": 112.7309,
       "coord_precision": "street",
@@ -1001,9 +1198,18 @@
         "operational_permit": "188/0412/436.7.1/2019",
         "permit_date": "2019-01-11",
         "principal": "Ninthauly Simbolon S.Pd",
+        "land_m2": 640,
         "students": 70,
+        "class_groups": 4,
         "statistics_source": "S054"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Galeri kelas, laboratorium, ruang guru",
+          "url": "https://profilsekolahdispendik.surabaya.go.id/umum/sekolah/detail_sekolah_enc?q=MjA1MzI2OTk%3D",
+          "status": "GALLERY_PAGE_FOUND"
+        }
+      ]
     },
     {
       "npsn": "30105455",
@@ -1018,6 +1224,7 @@
       "district_kecamatan": "Singkawang Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1029,7 +1236,8 @@
       "attributes": {
         "foundation": "Yayasan Advent Kalimantan Barat",
         "npyp": "AC2622"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30105522",
@@ -1044,6 +1252,7 @@
       "district_kecamatan": "Singkawang Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1055,7 +1264,8 @@
       "attributes": {
         "foundation": "Yayasan Advent Kalimantan Barat",
         "npyp": "AC2622"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30313753",
@@ -1070,6 +1280,7 @@
       "district_kecamatan": "Banjarmasin Tengah",
       "locality_village": "Antasan Besar",
       "street_address": "Jl. Pulau Laut 64",
+      "postal_code": null,
       "latitude": -3.3144,
       "longitude": 114.5888,
       "coord_precision": "street",
@@ -1083,8 +1294,10 @@
         "npyp": "AC3606",
         "email": "sdadventbjm64@gmail.com",
         "operational_permit": "421/216-DS/Dispendik/2009",
-        "permit_date": "2009-06-26"
-      }
+        "permit_date": "2009-06-26",
+        "land_m2": 460
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30313786",
@@ -1099,6 +1312,7 @@
       "district_kecamatan": "Banjarmasin Tengah",
       "locality_village": "Antasan Besar",
       "street_address": "Jl. Pulau Laut No.64",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1112,7 +1326,8 @@
         "npyp": "AC3606",
         "operational_permit": "420.1/106-DM/DIPENDIK/2009",
         "permit_date": "2009-06-05"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30401409",
@@ -1127,6 +1342,7 @@
       "district_kecamatan": "Balikpapan Tengah",
       "locality_village": null,
       "street_address": "Jl. Kapten Piere Tendean No.57",
+      "postal_code": "76121",
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1139,9 +1355,11 @@
         "foundation": "Yayasan Pendidikan Advent",
         "npyp": "AJ1982",
         "principal": "Mikha Barus",
+        "semester": "2026-07-03",
         "students": 37,
         "statistics_source": "S049"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30402838",
@@ -1156,6 +1374,7 @@
       "district_kecamatan": "Balikpapan Tengah",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1167,7 +1386,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent",
         "npyp": "AJ1982"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30402886",
@@ -1182,6 +1402,7 @@
       "district_kecamatan": "Balikpapan Tengah",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1193,7 +1414,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent",
         "npyp": "AJ1982"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "30404535",
@@ -1208,6 +1430,7 @@
       "district_kecamatan": "Bontang Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1219,7 +1442,8 @@
       "attributes": {
         "foundation": "Lembaga Pendidikan Advent Bontang",
         "npyp": "AX0834"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40102608",
@@ -1234,6 +1458,7 @@
       "district_kecamatan": "Tikala",
       "locality_village": "Tikala Baru",
       "street_address": "Jl. Daan Mogot II",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1247,7 +1472,8 @@
         "npyp": "AC4395",
         "operational_permit": "185.a/1.16.1/T.85",
         "permit_date": "1985-07-18"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40102791",
@@ -1262,6 +1488,7 @@
       "district_kecamatan": "Wanea",
       "locality_village": "Karombasan Utara",
       "street_address": "Jl. Sam Ratulangi No.483",
+      "postal_code": null,
       "latitude": 1.4559,
       "longitude": 124.8382,
       "coord_precision": "street",
@@ -1275,8 +1502,10 @@
         "npyp": "AC4395",
         "email": "smpadvent3manado@gmail.com",
         "operational_permit": "185.A/I 16.1/T. 85",
-        "permit_date": "1985-07-18"
-      }
+        "permit_date": "1985-07-18",
+        "land_m2": 1000
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40102792",
@@ -1291,6 +1520,7 @@
       "district_kecamatan": "Wenang",
       "locality_village": "Tikala Kumaraka",
       "street_address": "Jl. Balai Kota No.5",
+      "postal_code": null,
       "latitude": 1.4857,
       "longitude": 124.8485,
       "coord_precision": "street",
@@ -1304,8 +1534,16 @@
         "npyp": "AC4395",
         "email": "smpadvent1@gmail.com",
         "operational_permit": "209.A/J.I.16.I/18",
-        "permit_date": "1985-11-19"
-      }
+        "permit_date": "1985-11-19",
+        "land_m2": 1830
+      },
+      "gallery_links": [
+        {
+          "label": "Brosur sekolah",
+          "url": "https://www.taa.sch.id/brochure",
+          "status": "DOCUMENTATION_PAGE"
+        }
+      ]
     },
     {
       "npsn": "40102793",
@@ -1320,6 +1558,7 @@
       "district_kecamatan": "Paal Dua",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1328,7 +1567,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/40102793",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "40102863",
@@ -1343,6 +1583,7 @@
       "district_kecamatan": "Paal Dua",
       "locality_village": "Paal Dua",
       "street_address": "Jln. Yos Sudarso No.115",
+      "postal_code": null,
       "latitude": 1.4861,
       "longitude": 124.8605,
       "coord_precision": "street",
@@ -1355,8 +1596,10 @@
         "foundation": "Yayasan Pendidikan GMAHK",
         "npyp": "AC4395",
         "email": "sdadvent_3manado@yahoo.co.id",
-        "permit_date": "1910-01-01"
-      }
+        "permit_date": "1910-01-01",
+        "land_m2": 2500
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40102864",
@@ -1371,6 +1614,7 @@
       "district_kecamatan": "Wanea",
       "locality_village": "Karombasan Utara",
       "street_address": "Jl. Sam Ratulangi No.483",
+      "postal_code": null,
       "latitude": 1.4557,
       "longitude": 124.8385,
       "coord_precision": "street",
@@ -1385,10 +1629,27 @@
         "email": "sdadventranotana@yahoo.com",
         "operational_permit": "185.a/I 16.1/7.85",
         "permit_date": "1985-07-18",
+        "curriculum": "SD Merdeka",
+        "schedule": "Sehari Penuh/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 5500,
+        "internet": "Broadband",
+        "land_m2": 1000,
         "students": 211,
+        "male_students": 112,
+        "female_students": 99,
         "teachers": 7,
+        "class_groups": 7,
+        "classrooms": 7,
+        "laboratories": 0,
+        "libraries": 1,
+        "teacher_qualified_pct": 42.86,
+        "teacher_certified_pct": 57.14,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/B0BCA0AC-30F5-E011-91A3-ED88DCDEE9D1",
         "statistics_source": "S041"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40102865",
@@ -1403,6 +1664,7 @@
       "district_kecamatan": "Mapanget",
       "locality_village": "Bengkol",
       "street_address": "Jl. Raya Manado-Wori",
+      "postal_code": null,
       "latitude": 1.5378,
       "longitude": 124.8769,
       "coord_precision": "street",
@@ -1415,8 +1677,10 @@
         "foundation": "Yayasan Pendidikan GMAHK",
         "npyp": "AC4395",
         "email": "sdadventbengkol@gmail.com",
-        "permit_date": "1991-01-01"
-      }
+        "permit_date": "1991-01-01",
+        "land_m2": 400
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40102866",
@@ -1431,6 +1695,7 @@
       "district_kecamatan": "Paal Dua",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1439,7 +1704,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/40102866",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "40102867",
@@ -1454,6 +1720,7 @@
       "district_kecamatan": "Wenang",
       "locality_village": null,
       "street_address": "Jl. Balai Kota 2 No.5",
+      "postal_code": null,
       "latitude": 1.4857,
       "longitude": 124.8485,
       "coord_precision": "street",
@@ -1466,10 +1733,33 @@
         "foundation": "Yayasan Pendidikan GMAHK",
         "npyp": "AC4395",
         "email": "deibykolamban@gmail.com",
+        "curriculum": "SD Merdeka",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 33000,
+        "internet": "Shared",
+        "land_m2": 1950,
         "students": 270,
+        "male_students": 148,
+        "female_students": 122,
         "teachers": 12,
+        "class_groups": 11,
+        "classrooms": 13,
+        "laboratories": 2,
+        "libraries": 2,
+        "teacher_qualified_pct": 83.33,
+        "teacher_certified_pct": 41.67,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/80369EAC-30F5-E011-886C-9D48B362701D",
         "statistics_source": "S040"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Brosur sekolah",
+          "url": "https://www.taa.sch.id/brochure",
+          "status": "DOCUMENTATION_PAGE"
+        }
+      ]
     },
     {
       "npsn": "40103475",
@@ -1484,6 +1774,7 @@
       "district_kecamatan": "Paal Dua",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1492,7 +1783,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/40103475",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "40103485",
@@ -1507,6 +1799,7 @@
       "district_kecamatan": "Airmadidi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1515,7 +1808,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/40103485",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "40103512",
@@ -1530,6 +1824,7 @@
       "district_kecamatan": "Tuminting",
       "locality_village": "Maasing",
       "street_address": "Jl. Pogidon",
+      "postal_code": null,
       "latitude": 1.5144,
       "longitude": 124.848,
       "coord_precision": "street",
@@ -1543,8 +1838,10 @@
         "npyp": "AC4395",
         "email": "sdadvent05mdo@gmail.com",
         "operational_permit": "KEP.268/I 16.6/Ic 90",
-        "permit_date": "1990-09-25"
-      }
+        "permit_date": "1990-09-25",
+        "land_m2": 802
+      },
+      "gallery_links": []
     },
     {
       "npsn": "40307217",
@@ -1559,6 +1856,7 @@
       "district_kecamatan": "Ujung Pandang",
       "locality_village": null,
       "street_address": "Jl. H. I. A. Saleh No.1",
+      "postal_code": null,
       "latitude": -5.1475,
       "longitude": 119.4122,
       "coord_precision": "street",
@@ -1570,10 +1868,33 @@
       "attributes": {
         "foundation": "Perguruan Advent Durian (YPAD) Makassar",
         "email": "sekolahadventmakassar@yahoo.com",
+        "curriculum": "Lainnya",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 16500,
+        "internet": "Broadband",
+        "land_m2": 1600,
         "students": 67,
+        "male_students": 35,
+        "female_students": 32,
         "teachers": 12,
+        "class_groups": 3,
+        "classrooms": 6,
+        "laboratories": 7,
+        "libraries": 1,
+        "teacher_qualified_pct": 41.67,
+        "teacher_certified_pct": 75,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/924F5238-21F7-41EA-8553-2288AEC9719E",
         "statistics_source": "S046"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Galeri foto sekolah",
+          "url": "https://www.annibuku.com/sekolah/270864-smas-advent-makassar",
+          "status": "GALLERY_PAGE_FOUND"
+        }
+      ]
     },
     {
       "npsn": "40307292",
@@ -1588,6 +1909,7 @@
       "district_kecamatan": "Ujung Pandang",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1596,7 +1918,14 @@
       "website_url": "https://makassaradventistschool.sch.id/",
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/40307292",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": [
+        {
+          "label": "Galeri foto sekolah",
+          "url": "https://annibuku.com/sekolah/270875-smp-advent-makassar",
+          "status": "GALLERY_PAGE_FOUND"
+        }
+      ]
     },
     {
       "npsn": "40307449",
@@ -1611,6 +1940,7 @@
       "district_kecamatan": "Ujung Pandang",
       "locality_village": null,
       "street_address": "Jl. H. I. A. Saleh No.1",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1622,10 +1952,27 @@
       "attributes": {
         "foundation": "Yayasan Perguruan Advent Durian",
         "email": "makassarsdadvent@gmail.com",
+        "curriculum": "SD Merdeka",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 4400,
+        "internet": "Broadband",
+        "land_m2": 1600,
         "students": 101,
+        "male_students": 56,
+        "female_students": 45,
         "teachers": 7,
+        "class_groups": 6,
+        "classrooms": 6,
+        "laboratories": 0,
+        "libraries": 1,
+        "teacher_qualified_pct": 57.14,
+        "teacher_certified_pct": 85.71,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/B0052DC5-0D26-E111-97B5-9BAABF7662EB",
         "statistics_source": "S043"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50300220",
@@ -1640,6 +1987,7 @@
       "district_kecamatan": "Amarasi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1651,7 +1999,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50300243",
@@ -1666,6 +2015,7 @@
       "district_kecamatan": "Kupang Tengah",
       "locality_village": "Noelbaki",
       "street_address": "Jl. Timor Raya KM 18",
+      "postal_code": null,
       "latitude": -10.1171,
       "longitude": 123.7211,
       "coord_precision": "street",
@@ -1677,8 +2027,27 @@
       "attributes": {
         "foundation": "Yayasan Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694",
-        "email": "smasdventnusra@gmail.com"
-      }
+        "email": "smasdventnusra@gmail.com",
+        "electricity": "PLN",
+        "land_m2": 131
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi kegiatan 2022",
+          "url": "https://kejari-kabupatenkupang.kejaksaan.go.id/index.php/2022/03/23/jaksa-masuk-sekolah-asrama/",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        },
+        {
+          "label": "Penerimaan siswa 2024",
+          "url": "https://nttpembaruan.id/sma-advent-nusra-noelbaki-masih-terima-siswa-baru/",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        },
+        {
+          "label": "Dokumentasi kelulusan 2023",
+          "url": "https://hopechannel.id/articles/103-siswa-di-smp-sma-smk-swasta-advent-nusra-ditamatkan",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "50300260",
@@ -1693,6 +2062,7 @@
       "district_kecamatan": "Amarasi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1704,7 +2074,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50300331",
@@ -1719,6 +2090,7 @@
       "district_kecamatan": "Amarasi",
       "locality_village": "Oenoni",
       "street_address": "Binoni",
+      "postal_code": null,
       "latitude": -10.2132,
       "longitude": 123.9215,
       "coord_precision": "street",
@@ -1732,8 +2104,11 @@
         "npyp": "AC8694",
         "email": "oebifaisdadvent@gmail.com",
         "operational_permit": "800/4340/PK/X/2022",
-        "permit_date": "2022-10-10"
-      }
+        "permit_date": "2022-10-10",
+        "electricity": "PLN",
+        "land_m2": 31640625
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50300332",
@@ -1748,6 +2123,7 @@
       "district_kecamatan": "Amarasi",
       "locality_village": "Ponain",
       "street_address": "Jl. Jurusan Oekabiti-Oemoro",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1761,7 +2137,8 @@
         "npyp": "AC8694",
         "operational_permit": "800/0695/PK/III/2023",
         "permit_date": "2023-03-29"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50305236",
@@ -1776,6 +2153,7 @@
       "district_kecamatan": "Kota Raja",
       "locality_village": "Airnona",
       "street_address": "Jl. A. Nisnoni No. 24 Airnona",
+      "postal_code": null,
       "latitude": -10.180498,
       "longitude": 123.587947,
       "coord_precision": "street",
@@ -1789,8 +2167,11 @@
         "npyp": "AC8694",
         "email": "sd.advent01.kpg@gmail.com",
         "operational_permit": "DPMTSP.073/08/KKR/I/2023",
-        "permit_date": "2023-01-24"
-      }
+        "permit_date": "2023-01-24",
+        "electricity": "PLN",
+        "land_m2": 117975
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50306503",
@@ -1805,6 +2186,7 @@
       "district_kecamatan": "Amarasi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1816,7 +2198,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "50306554",
@@ -1831,6 +2214,7 @@
       "district_kecamatan": "Kupang Tengah",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1842,7 +2226,14 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi kelulusan 2023",
+          "url": "https://hopechannel.id/articles/103-siswa-di-smp-sma-smk-swasta-advent-nusra-ditamatkan",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "50309484",
@@ -1857,6 +2248,7 @@
       "district_kecamatan": "Kupang Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1868,7 +2260,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300112",
@@ -1883,6 +2276,7 @@
       "district_kecamatan": "Waibu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1894,7 +2288,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300186",
@@ -1909,6 +2304,7 @@
       "district_kecamatan": "Waibu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1920,7 +2316,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300193",
@@ -1935,6 +2332,7 @@
       "district_kecamatan": "Waibu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1946,7 +2344,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300410",
@@ -1961,6 +2360,7 @@
       "district_kecamatan": "Swandiwe",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1972,7 +2372,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Yenbepioper",
         "npyp": "AH8268"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300840",
@@ -1987,6 +2388,7 @@
       "district_kecamatan": "Mimika Baru",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -1998,7 +2400,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300847",
@@ -2013,6 +2416,7 @@
       "district_kecamatan": "Mimika Baru",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2024,7 +2428,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300938",
@@ -2039,6 +2444,7 @@
       "district_kecamatan": "Apawert Hulu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2050,7 +2456,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60300952",
@@ -2065,6 +2472,7 @@
       "district_kecamatan": "Sarmi Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2076,7 +2484,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301066",
@@ -2091,6 +2500,7 @@
       "district_kecamatan": "Heram",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2102,7 +2512,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301067",
@@ -2117,6 +2528,7 @@
       "district_kecamatan": "Jayapura Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2128,7 +2540,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301078",
@@ -2143,6 +2556,7 @@
       "district_kecamatan": "Jayapura Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2154,7 +2568,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301377",
@@ -2169,6 +2584,7 @@
       "district_kecamatan": "Maima",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2180,7 +2596,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301630",
@@ -2195,6 +2612,7 @@
       "district_kecamatan": "Abepura",
       "locality_village": null,
       "street_address": "Jl. Raya Sentani Abepura",
+      "postal_code": null,
       "latitude": -2.730273,
       "longitude": 140.668385,
       "coord_precision": "street",
@@ -2207,10 +2625,27 @@
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151",
         "email": "sdadventabepura77@gmail.com",
+        "curriculum": "SD Merdeka",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 1300,
+        "internet": "Shared",
+        "land_m2": 6360,
         "students": 120,
+        "male_students": 55,
+        "female_students": 65,
         "teachers": 6,
+        "class_groups": 6,
+        "classrooms": 6,
+        "laboratories": 0,
+        "libraries": 1,
+        "teacher_qualified_pct": 50,
+        "teacher_certified_pct": 50,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/80741B41-31F5-E011-A73E-2FB187DB92E0",
         "statistics_source": "S039"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301720",
@@ -2225,6 +2660,7 @@
       "district_kecamatan": "Teluk Kimi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2236,7 +2672,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301721",
@@ -2251,6 +2688,7 @@
       "district_kecamatan": "Nabire",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2262,7 +2700,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301865",
@@ -2277,6 +2716,7 @@
       "district_kecamatan": "Nabire",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2288,7 +2728,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60301889",
@@ -2303,6 +2744,7 @@
       "district_kecamatan": "Nabire",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2314,7 +2756,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60302870",
@@ -2329,6 +2772,7 @@
       "district_kecamatan": "Mimika Baru",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2340,7 +2784,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60302953",
@@ -2355,6 +2800,7 @@
       "district_kecamatan": "Yapen Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2366,7 +2812,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60302954",
@@ -2381,6 +2828,7 @@
       "district_kecamatan": "Asotipo",
       "locality_village": "Hukulimo",
       "street_address": "Jl. Wamena-Kurima",
+      "postal_code": null,
       "latitude": -4.188,
       "longitude": 139.0028,
       "coord_precision": "street",
@@ -2395,10 +2843,18 @@
         "email": "smp.adventsogokmo07@gmail.com",
         "operational_permit": "420/936/KET-OS/DP/2018",
         "permit_date": "1910-01-01",
+        "land_m2": 40000,
         "students": 149,
         "teachers": 18,
         "statistics_source": "S055"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Galeri lingkungan, akademik, program",
+          "url": "https://app.wmvaa.id/spmb/profil",
+          "status": "SHARED_CAMPUS_GALLERY"
+        }
+      ]
     },
     {
       "npsn": "60303351",
@@ -2413,6 +2869,7 @@
       "district_kecamatan": "Ureifaisei",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2424,7 +2881,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Waropen",
         "npyp": "AG0634"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60303610",
@@ -2439,6 +2897,7 @@
       "district_kecamatan": "Wapoga",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2450,7 +2909,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60303773",
@@ -2465,6 +2925,7 @@
       "district_kecamatan": "Apawert Hulu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2476,7 +2937,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60303893",
@@ -2491,6 +2953,7 @@
       "district_kecamatan": "Asotipo",
       "locality_village": "Asotipo",
       "street_address": "Jl. Raya Wamena-Kurima",
+      "postal_code": null,
       "latitude": -4.188,
       "longitude": 139.003,
       "coord_precision": "street",
@@ -2505,10 +2968,20 @@
         "email": "sma.adventsogokmo07@gmail.com",
         "operational_permit": "420/234a/SIO-SMA/DP/2022",
         "permit_date": "2022-04-23",
+        "land_m2": 40000,
         "students": 124,
+        "male_students": 28,
+        "female_students": 33,
         "teachers": 19,
         "statistics_source": "S055"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Galeri lingkungan, akademik, program",
+          "url": "https://app.wmvaa.id/spmb/profil",
+          "status": "SHARED_CAMPUS_GALLERY"
+        }
+      ]
     },
     {
       "npsn": "60304248",
@@ -2523,6 +2996,7 @@
       "district_kecamatan": "Waibu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2534,7 +3008,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60304548",
@@ -2549,6 +3024,7 @@
       "district_kecamatan": "Merauke",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2560,7 +3036,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60304580",
@@ -2575,6 +3052,7 @@
       "district_kecamatan": "Sarmi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2586,7 +3064,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60304754",
@@ -2601,6 +3080,7 @@
       "district_kecamatan": "Mamberamo Ulu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2612,7 +3092,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60304826",
@@ -2627,6 +3108,7 @@
       "district_kecamatan": "Mamberamo Ulu",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2638,7 +3120,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60305014",
@@ -2653,6 +3136,7 @@
       "district_kecamatan": "Homeyo",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2664,7 +3148,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60400319",
@@ -2679,6 +3164,7 @@
       "district_kecamatan": "Sorong",
       "locality_village": null,
       "street_address": "Jl. Perkici No.1",
+      "postal_code": null,
       "latitude": -0.8819,
       "longitude": 131.2903,
       "coord_precision": "street",
@@ -2691,10 +3177,27 @@
         "foundation": "Yayasan Pendidikan Advent Daerah Misi Papua Barat",
         "email": "ppasorong@gmail.com",
         "principal": "Denny Tinungki",
+        "curriculum": "SMA Merdeka",
+        "schedule": "Sehari Penuh/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 11000,
+        "internet": "Broadband",
+        "land_m2": 2777,
         "students": 95,
+        "male_students": 47,
+        "female_students": 48,
         "teachers": 11,
+        "class_groups": 5,
+        "classrooms": 6,
+        "laboratories": 3,
+        "libraries": 1,
+        "teacher_qualified_pct": 54.55,
+        "teacher_certified_pct": 81.82,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/AFB2CF4B-0C00-481B-84A5-5E72E9AD6D63",
         "statistics_source": "S048"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "60401549",
@@ -2709,6 +3212,7 @@
       "district_kecamatan": "Manokwari Barat",
       "locality_village": null,
       "street_address": "Jl. Karya ABRI",
+      "postal_code": null,
       "latitude": -0.865,
       "longitude": 134.0633,
       "coord_precision": "street",
@@ -2720,10 +3224,27 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Daerah Misi Papua Barat",
         "email": "manokwarismaadvent@gmail.com",
+        "curriculum": "SMA Merdeka",
+        "schedule": "Pagi/5 hari",
+        "semester": "2026/2027 Gasal",
+        "electricity": "PLN",
+        "power_va": 1300,
+        "internet": "Dedicated",
+        "land_m2": 3680,
         "students": 151,
+        "male_students": 88,
+        "female_students": 63,
         "teachers": 11,
+        "class_groups": 6,
+        "classrooms": 8,
+        "laboratories": 9,
+        "libraries": 1,
+        "teacher_qualified_pct": 54.55,
+        "teacher_certified_pct": 36.36,
+        "school_kita_url": "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/487F77AA-A658-4373-93ED-D3BB6AE0D171",
         "statistics_source": "S042"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69725935",
@@ -2738,6 +3259,7 @@
       "district_kecamatan": "Ureifaisei",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2749,7 +3271,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69728355",
@@ -2764,6 +3287,7 @@
       "district_kecamatan": "Kota Soe",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2775,7 +3299,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69733983",
@@ -2790,6 +3315,7 @@
       "district_kecamatan": "Sabu Barat",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2801,7 +3327,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69767772",
@@ -2816,6 +3343,7 @@
       "district_kecamatan": "Ureifaisei",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2827,7 +3355,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Waropen",
         "npyp": "AG0634"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69774814",
@@ -2842,6 +3371,7 @@
       "district_kecamatan": "Siantar Narumonda",
       "locality_village": "Narumonda V",
       "street_address": "Desa Narumonda V",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2854,7 +3384,14 @@
         "foundation": "Yayasan SMP Swasta Advent Sipitu-Pitu",
         "npyp": "AK4311",
         "operational_permit": "503/095/PS/BPPTPM/2013"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Perkemahan 2023",
+          "url": "https://hopechannel.id/news/perkemahan-perdana-sekolah-advent-sipitupitu-dan-porsea",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "69862652",
@@ -2869,6 +3406,7 @@
       "district_kecamatan": "Samofa",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2880,7 +3418,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69878140",
@@ -2895,6 +3434,7 @@
       "district_kecamatan": "Kuala Kencana",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2906,7 +3446,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69887366",
@@ -2921,6 +3462,7 @@
       "district_kecamatan": "Tikala",
       "locality_village": "Tikala Baru",
       "street_address": "Jl. Daan Mogot",
+      "postal_code": null,
       "latitude": 1.4804,
       "longitude": 124.8573,
       "coord_precision": "street",
@@ -2934,8 +3476,10 @@
         "npyp": "AC4395",
         "email": "smkadventmanado@gmail.com",
         "operational_permit": "0018/D.01/Dik/Dikmen/2013",
-        "permit_date": "2013-03-27"
-      }
+        "permit_date": "2013-03-27",
+        "land_m2": 3456
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69888658",
@@ -2950,6 +3494,7 @@
       "district_kecamatan": "Sausapor",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2961,7 +3506,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Daerah Misi Papua Barat",
         "npyp": "AG2895"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69888664",
@@ -2976,6 +3522,7 @@
       "district_kecamatan": "Sausapor",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -2987,7 +3534,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Daerah Misi Papua Barat",
         "npyp": "AG2895"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69893468",
@@ -3002,6 +3550,7 @@
       "district_kecamatan": "Ureifaisei",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3013,7 +3562,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69894048",
@@ -3028,6 +3578,7 @@
       "district_kecamatan": "Teluk Kimi",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3039,7 +3590,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69894993",
@@ -3054,6 +3606,7 @@
       "district_kecamatan": "Kupang Tengah",
       "locality_village": "Noelbaki",
       "street_address": "Jl. Timor Raya KM 18",
+      "postal_code": null,
       "latitude": -10.1392,
       "longitude": 123.6959,
       "coord_precision": "street",
@@ -3067,8 +3620,17 @@
         "npyp": "AC8694",
         "email": "smkadventnusra@gmail.com",
         "operational_permit": "69/KEP/HK/2015",
-        "permit_date": "2015-02-24"
-      }
+        "permit_date": "2015-02-24",
+        "electricity": "PLN",
+        "land_m2": 131
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi kelulusan 2023",
+          "url": "https://hopechannel.id/articles/103-siswa-di-smp-sma-smk-swasta-advent-nusra-ditamatkan",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "69896416",
@@ -3083,6 +3645,7 @@
       "district_kecamatan": null,
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3091,7 +3654,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69896416",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "69903414",
@@ -3106,6 +3670,7 @@
       "district_kecamatan": "Mimika Baru",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3117,7 +3682,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69942434",
@@ -3132,6 +3698,7 @@
       "district_kecamatan": "Wamena",
       "locality_village": "Wamena Kota",
       "street_address": "Jl. Pattimura",
+      "postal_code": null,
       "latitude": -4.089345,
       "longitude": 138.942838,
       "coord_precision": "street",
@@ -3145,8 +3712,11 @@
         "npyp": "AM5739",
         "email": "paudadventwamena@yahoo.com",
         "operational_permit": "421.9/13/P&P/2014",
-        "permit_date": "2014-10-10"
-      }
+        "permit_date": "2014-10-10",
+        "electricity": "PLN",
+        "land_m2": 10000
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69947475",
@@ -3161,6 +3731,7 @@
       "district_kecamatan": "Kualin",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3172,7 +3743,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69953517",
@@ -3187,6 +3759,7 @@
       "district_kecamatan": "Jagakarsa",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3198,7 +3771,8 @@
       "attributes": {
         "foundation": "Perguruan Advent XI Tanjung Barat",
         "npyp": "AM7420"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69953889",
@@ -3213,6 +3787,7 @@
       "district_kecamatan": "Kabola",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3224,7 +3799,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69960458",
@@ -3239,6 +3815,7 @@
       "district_kecamatan": "Sentani Timur",
       "locality_village": null,
       "street_address": "Jl. Kampung Nolokla",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3247,7 +3824,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69960458",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "69961677",
@@ -3262,6 +3840,7 @@
       "district_kecamatan": "Sentani Timur",
       "locality_village": null,
       "street_address": "Jl. Kampung Asei Kecil",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3270,7 +3849,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69961677",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "69965815",
@@ -3285,6 +3865,7 @@
       "district_kecamatan": "Heram",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3296,7 +3877,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69968950",
@@ -3311,6 +3893,7 @@
       "district_kecamatan": "Yapen Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3322,7 +3905,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69970430",
@@ -3337,6 +3921,7 @@
       "district_kecamatan": "Samofa",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3348,7 +3933,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69974292",
@@ -3363,6 +3949,7 @@
       "district_kecamatan": "Jagakarsa",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3374,7 +3961,8 @@
       "attributes": {
         "foundation": "Perguruan Advent XI Tanjung Barat",
         "npyp": "AM7420"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69974564",
@@ -3389,6 +3977,7 @@
       "district_kecamatan": "Hereapini",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3400,7 +3989,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69980872",
@@ -3415,6 +4005,7 @@
       "district_kecamatan": "Wamena",
       "locality_village": "Wamena Kota",
       "street_address": "Jl. Hom-hom No.1",
+      "postal_code": null,
       "latitude": -4.0891,
       "longitude": 138.9429,
       "coord_precision": "street",
@@ -3428,8 +4019,11 @@
         "npyp": "AL0151",
         "email": "sdadventwamena@gmail.com",
         "operational_permit": "420/305/SIO-DP/2018",
-        "permit_date": "2018-04-27"
-      }
+        "permit_date": "2018-04-27",
+        "electricity": "PLN",
+        "land_m2": 10000
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69982085",
@@ -3444,6 +4038,7 @@
       "district_kecamatan": "Jayapura Selatan",
       "locality_village": null,
       "street_address": "Jl. Argapura II RT 3 RW 1",
+      "postal_code": "99222",
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3456,7 +4051,8 @@
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151",
         "principal": "Katerina Putang"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69982289",
@@ -3471,6 +4067,7 @@
       "district_kecamatan": null,
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3479,7 +4076,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69982289",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "69988832",
@@ -3494,6 +4092,7 @@
       "district_kecamatan": "Supiori Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3505,7 +4104,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69990566",
@@ -3520,6 +4120,7 @@
       "district_kecamatan": "Sentani Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3531,7 +4132,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69992241",
@@ -3546,6 +4148,7 @@
       "district_kecamatan": "Yapen Selatan",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3557,7 +4160,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69992645",
@@ -3572,6 +4176,7 @@
       "district_kecamatan": "Dekai",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3583,7 +4188,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "69992700",
@@ -3598,6 +4204,7 @@
       "district_kecamatan": "Sentani Timur",
       "locality_village": null,
       "street_address": "Jl. Raya Abepura-Sentani Kampung Nendali",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3606,7 +4213,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69992700",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "69996122",
@@ -3621,6 +4229,7 @@
       "district_kecamatan": "Senen",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3632,7 +4241,8 @@
       "attributes": {
         "foundation": "Yayasan Perguruan Advent Salemba GMAHK Salemba",
         "npyp": "AD1629"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70004139",
@@ -3647,6 +4257,7 @@
       "district_kecamatan": "Sausapor",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3658,7 +4269,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Daerah Misi Papua Barat",
         "npyp": "AG2895"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70005940",
@@ -3673,6 +4285,7 @@
       "district_kecamatan": "Oksamol",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3684,7 +4297,14 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi jaringan sekolah Papua 2021; belum dipisah per gedung",
+          "url": "https://hopechannel.id/articles/kisah-perjalanan-sekolah-di-pedalaman-papua-mendidik-dibawah-keterbatasan-simak-di-sini",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "70005941",
@@ -3699,6 +4319,7 @@
       "district_kecamatan": "Oksamol",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3710,7 +4331,14 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi jaringan sekolah Papua 2021; belum dipisah per gedung",
+          "url": "https://hopechannel.id/articles/kisah-perjalanan-sekolah-di-pedalaman-papua-mendidik-dibawah-keterbatasan-simak-di-sini",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "70005952",
@@ -3725,6 +4353,7 @@
       "district_kecamatan": "Batom",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3736,7 +4365,14 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi jaringan sekolah Papua 2021; belum dipisah per gedung",
+          "url": "https://hopechannel.id/articles/kisah-perjalanan-sekolah-di-pedalaman-papua-mendidik-dibawah-keterbatasan-simak-di-sini",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "70005973",
@@ -3751,6 +4387,7 @@
       "district_kecamatan": "Batom",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3762,7 +4399,14 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi jaringan sekolah Papua 2021; belum dipisah per gedung",
+          "url": "https://hopechannel.id/articles/kisah-perjalanan-sekolah-di-pedalaman-papua-mendidik-dibawah-keterbatasan-simak-di-sini",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "70006052",
@@ -3777,6 +4421,7 @@
       "district_kecamatan": "Eipumek",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3788,7 +4433,14 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi jaringan sekolah Papua 2021; belum dipisah per gedung",
+          "url": "https://hopechannel.id/articles/kisah-perjalanan-sekolah-di-pedalaman-papua-mendidik-dibawah-keterbatasan-simak-di-sini",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "70009013",
@@ -3803,6 +4455,7 @@
       "district_kecamatan": "Kabola",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3814,7 +4467,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70009367",
@@ -3829,6 +4483,7 @@
       "district_kecamatan": "Kabola",
       "locality_village": "Kabola",
       "street_address": "Maimol",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3842,8 +4497,10 @@
         "npyp": "AC8694",
         "email": "sdadventmaimol@gmail.com",
         "operational_permit": "455/Pend.429/Pend/III/2021",
-        "permit_date": "2021-03-16"
-      }
+        "permit_date": "2021-03-16",
+        "electricity": "PLN"
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70011473",
@@ -3858,6 +4515,7 @@
       "district_kecamatan": "Dekai",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3869,7 +4527,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70011948",
@@ -3884,6 +4543,7 @@
       "district_kecamatan": "Hereapini",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3895,7 +4555,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70035535",
@@ -3910,6 +4571,7 @@
       "district_kecamatan": "Kualin",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3921,7 +4583,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70036039",
@@ -3936,6 +4599,7 @@
       "district_kecamatan": "Sabu Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3947,7 +4611,8 @@
       "attributes": {
         "foundation": "Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70036295",
@@ -3962,6 +4627,7 @@
       "district_kecamatan": "Sarmi Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3973,7 +4639,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70039017",
@@ -3988,6 +4655,7 @@
       "district_kecamatan": "Dekai",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -3999,7 +4667,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70039610",
@@ -4014,6 +4683,7 @@
       "district_kecamatan": "Kota Soe",
       "locality_village": "Taubneno",
       "street_address": "Jln. Soekarno No. 19",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4025,8 +4695,11 @@
       "attributes": {
         "foundation": "Yayasan Gereja Masehi Advent Nusa Tenggara Daerah Nusa Tenggara",
         "npyp": "AC8694",
-        "email": "smpadventgetsemani22@gmail.com"
-      }
+        "email": "smpadventgetsemani22@gmail.com",
+        "electricity": "PLN",
+        "land_m2": 2035
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70039697",
@@ -4041,6 +4714,7 @@
       "district_kecamatan": "Kabianggama",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4052,7 +4726,8 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70041412",
@@ -4067,6 +4742,7 @@
       "district_kecamatan": "Supiori Timur",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4078,7 +4754,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70041712",
@@ -4093,6 +4770,7 @@
       "district_kecamatan": "Eipumek",
       "locality_village": "Wakidam",
       "street_address": "Jln. Desa Wakidam",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4105,8 +4783,17 @@
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428",
         "operational_permit": "420/268/DP/VI/2023",
-        "permit_date": "2023-07-21"
-      }
+        "permit_date": "2023-07-21",
+        "electricity": "Tenaga Surya",
+        "land_m2": 90000
+      },
+      "gallery_links": [
+        {
+          "label": "Dokumentasi jaringan sekolah Papua 2021; belum dipisah per gedung",
+          "url": "https://hopechannel.id/articles/kisah-perjalanan-sekolah-di-pedalaman-papua-mendidik-dibawah-keterbatasan-simak-di-sini",
+          "status": "DOCUMENTATION_PAGE_FOUND_IMAGE_UNVERIFIED"
+        }
+      ]
     },
     {
       "npsn": "70041722",
@@ -4121,6 +4808,7 @@
       "district_kecamatan": "Rufaer",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4132,7 +4820,8 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70042246",
@@ -4147,6 +4836,7 @@
       "district_kecamatan": "Sabu Barat",
       "locality_village": "Menia",
       "street_address": "Jl. El Tari KM 11",
+      "postal_code": null,
       "latitude": -10.4419,
       "longitude": 121.9048,
       "coord_precision": "street",
@@ -4160,8 +4850,11 @@
         "npyp": "AC8694",
         "email": "smpadventsabu18@gmail.com",
         "operational_permit": "02/IO.SMP/DPMPTSPPP-SR/VIII/2023",
-        "permit_date": "2023-08-11"
-      }
+        "permit_date": "2023-08-11",
+        "electricity": "PLN",
+        "land_m2": 10200
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70047131",
@@ -4176,6 +4869,7 @@
       "district_kecamatan": "Oudate",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4187,7 +4881,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70047342",
@@ -4202,6 +4897,7 @@
       "district_kecamatan": "Wamena",
       "locality_village": "Wamena Kota",
       "street_address": "Jl. Pattimura No.1",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4214,8 +4910,11 @@
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151",
         "operational_permit": "400.3/486/SIO-SMP/DP/2024",
-        "permit_date": "2024-03-14"
-      }
+        "permit_date": "2024-03-14",
+        "electricity": "PLN",
+        "land_m2": 10000
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70049532",
@@ -4230,6 +4929,7 @@
       "district_kecamatan": "Tor Atas",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4241,7 +4941,8 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70051358",
@@ -4256,6 +4957,7 @@
       "district_kecamatan": "Tor Atas",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4267,7 +4969,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70051427",
@@ -4282,6 +4985,7 @@
       "district_kecamatan": "Batom",
       "locality_village": "Mongham",
       "street_address": "Kampung Mongham, Distrik Batom",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4294,8 +4998,11 @@
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428",
         "operational_permit": "420/522/IOS/DP/VIII/2024",
-        "permit_date": "2024-10-07"
-      }
+        "permit_date": "2024-10-07",
+        "electricity": "Tenaga Surya",
+        "land_m2": 490000
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70054467",
@@ -4310,6 +5017,7 @@
       "district_kecamatan": "Hereapini",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4321,7 +5029,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Papua (YPAP)",
         "npyp": "AL0151"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70055535",
@@ -4336,6 +5045,7 @@
       "district_kecamatan": "Bintuni",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4347,7 +5057,8 @@
       "attributes": {
         "foundation": "Yayasan Pendidikan Advent Daerah Misi Papua Barat",
         "npyp": "AZ0911"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70056501",
@@ -4362,6 +5073,7 @@
       "district_kecamatan": "Sabu Timur",
       "locality_village": "Lobodei",
       "street_address": "RT 20 RW 10 Desa Lobodei",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4375,7 +5087,8 @@
         "npyp": "AC8694",
         "operational_permit": "500.16.7.2/180/DPMPTSP-SR/VIII/2025",
         "permit_date": "2025-08-01"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "70058515",
@@ -4390,6 +5103,7 @@
       "district_kecamatan": "Agats",
       "locality_village": null,
       "street_address": "Jl. Gidi",
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4398,7 +5112,8 @@
       "website_url": null,
       "source_url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/70058515",
       "last_checked_at": "2026-12-15",
-      "attributes": {}
+      "attributes": {},
+      "gallery_links": []
     },
     {
       "npsn": "70061943",
@@ -4413,6 +5128,7 @@
       "district_kecamatan": "Rufaer",
       "locality_village": null,
       "street_address": null,
+      "postal_code": null,
       "latitude": null,
       "longitude": null,
       "coord_precision": "none",
@@ -4424,7 +5140,8 @@
       "attributes": {
         "foundation": "Yayasan Cahaya Harapan Papua",
         "npyp": "AX0428"
-      }
+      },
+      "gallery_links": []
     },
     {
       "npsn": "P9998376",
@@ -4439,6 +5156,7 @@
       "district_kecamatan": "Senen",
       "locality_village": "Paseban",
       "street_address": "Jl. Salemba Raya No. 47 RT 04/RW 05",
+      "postal_code": null,
       "latitude": -6.1967,
       "longitude": 106.8516,
       "coord_precision": "street",
@@ -4450,8 +5168,11 @@
       "attributes": {
         "operational_permit": "3/A.5B/31.71.04.1003.02.039.S.1/3/-1.851.332/e/2022",
         "permit_date": "2022-07-05",
-        "principal": "Fransiska Hutapea"
-      }
+        "principal": "Fransiska Hutapea",
+        "electricity": "PLN",
+        "land_m2": 1023
+      },
+      "gallery_links": []
     }
   ],
   "institution_enrichments": {
@@ -4653,6 +5374,12 @@
           "source_url": "https://sirs.kemkes.go.id/fo/home/profile_rs/1871282",
           "retrieved_at": "2026-12-15T00:00:00Z",
           "license_note": "Public Indonesian Ministry of Health (Kemenkes RI) hospital registry reference."
+        },
+        {
+          "source_name": "Galeri & Info · RS Advent Bandar Lampung (Referensi situs institusi)",
+          "source_url": "https://www.rsabl.co.id/",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
         }
       ]
     },
@@ -4811,6 +5538,18 @@
           "source_url": "https://sirs.kemkes.go.id/fo/home/profile_rs/3273085",
           "retrieved_at": "2026-12-15T00:00:00Z",
           "license_note": "Public Indonesian Ministry of Health (Kemenkes RI) hospital registry reference."
+        },
+        {
+          "source_name": "Galeri & Info · RS Advent Bandung (Profil dan sejarah)",
+          "source_url": "https://www.rsadventbandung.com/about-us",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        },
+        {
+          "source_name": "Galeri & Info · RS Advent Bandung (Dokumentasi kegiatan)",
+          "source_url": "https://rsadventbandung.com/news-program/rs-advent-bandung-berkolaborasi-dengan-dinas-kesehatan-provinsi-jawa-barat-dalam-webinar-kesehatan-dan-k3",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
         }
       ]
     },
@@ -4929,6 +5668,12 @@
           "source_url": "https://sirs.kemkes.go.id/fo/home/profile_rs/1275094",
           "retrieved_at": "2026-12-15T00:00:00Z",
           "license_note": "Public Indonesian Ministry of Health (Kemenkes RI) hospital registry reference."
+        },
+        {
+          "source_name": "Galeri & Info · RS Advent Medan (Referensi situs institusi)",
+          "source_url": "https://rsadventmedan.com/",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
         }
       ]
     },
@@ -4941,7 +5686,14 @@
       "opening_hours": null,
       "operational_status": "NOT_INDEPENDENTLY_CONFIRMED",
       "hospital_profile": null,
-      "sources": []
+      "sources": [
+        {
+          "source_name": "Galeri & Info · ESDA (Sejarah penerbit; dokumentasi halaman)",
+          "source_url": "https://encyclopedia.adventist.org/article?id=BAQA",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        }
+      ]
     },
     "13394": {
       "institution_id": "astr:13394",
@@ -4952,7 +5704,20 @@
       "opening_hours": null,
       "operational_status": "NOT_INDEPENDENTLY_CONFIRMED",
       "hospital_profile": null,
-      "sources": []
+      "sources": [
+        {
+          "source_name": "Galeri & Info · Adventist Aviation Indonesia (Galeri resmi penerbangan misi)",
+          "source_url": "https://www.adventistaviationindonesia.org/stories/",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        },
+        {
+          "source_name": "Galeri & Info · Hope Channel Indonesia (Dokumentasi sejarah pelayanan)",
+          "source_url": "https://hopechannel.id/news/mengenang-gary-keith-roberts-pilot-adventist-aviation-indonesia-yang-meninggal-dunia",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        }
+      ]
     },
     "20251": {
       "institution_id": "astr:20251",
@@ -5007,7 +5772,14 @@
       "opening_hours": null,
       "operational_status": "NOT_INDEPENDENTLY_CONFIRMED",
       "hospital_profile": null,
-      "sources": []
+      "sources": [
+        {
+          "source_name": "Galeri & Info · Hope Channel Indonesia (Dokumentasi kegiatan kesehatan April 2025)",
+          "source_url": "https://hopechannel.id/news/pelayanan-kesehatan-gratis-klinik-advent-ponain",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        }
+      ]
     },
     "20401": {
       "institution_id": "astr:20401",
@@ -5186,6 +5958,12 @@
           "source_url": "https://sirs.kemkes.go.id/fo/home/profile_rs/7171083",
           "retrieved_at": "2026-12-15T00:00:00Z",
           "license_note": "Public Indonesian Ministry of Health (Kemenkes RI) hospital registry reference."
+        },
+        {
+          "source_name": "Galeri & Info · Hope Channel Indonesia (Kegiatan pameran institusi; bukan foto gedung)",
+          "source_url": "https://hopechannel.id/articles/a-century-of-gods-goodness-festival-2023-digelar-di-manado-oleh-gmahk-jemaat-tikala-manado",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
         }
       ]
     },
@@ -5220,7 +5998,14 @@
       "opening_hours": null,
       "operational_status": "NOT_INDEPENDENTLY_CONFIRMED",
       "hospital_profile": null,
-      "sources": []
+      "sources": [
+        {
+          "source_name": "Galeri & Info · Hope Channel Indonesia (Dokumentasi kegiatan; bukan foto bangunan)",
+          "source_url": "https://hopechannel.id/news/gmahk-bsd-dan-serpong-natura-gelar-charity-clinic-bagi-warga-desa-pabuaran",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        }
+      ]
     },
     "53287": {
       "institution_id": "astr:53287",
@@ -5242,7 +6027,14 @@
       "opening_hours": null,
       "operational_status": "OFFICIAL_WEBSITE_FOUND",
       "hospital_profile": null,
-      "sources": []
+      "sources": [
+        {
+          "source_name": "Galeri & Info · Hope Channel Indonesia (Profil media)",
+          "source_url": "https://hopechannel.id/about",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        }
+      ]
     }
   },
   "new_institutions": [
@@ -5283,6 +6075,12 @@
           "source_url": "https://adraindonesia.org/id/our-leadership/contact-us/",
           "retrieved_at": "2026-12-15T00:00:00Z",
           "license_note": "Public institutional reference; operational details subject to direct confirmation."
+        },
+        {
+          "source_name": "Galeri & Info · ADRA Indonesia (Berita dan dokumentasi program)",
+          "source_url": "https://adraindonesia.org/id/",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
         }
       ],
       "services_summary": "Tanggap bencana, penghidupan, kesehatan, pendidikan",
@@ -6691,6 +7489,18 @@
           "source_url": "https://sirs.kemkes.go.id/fo/home/profile_rs/6271080",
           "retrieved_at": "2026-12-15T00:00:00Z",
           "license_note": "Public Indonesian Ministry of Health (Kemenkes RI) hospital registry."
+        },
+        {
+          "source_name": "Galeri & Info · Pemprov Kalimantan Tengah (Peresmian operasional 7 Agustus 2023)",
+          "source_url": "https://kalteng.go.id/berita/read/3221/wagub-edy-pratowo-mengapresiasi-beroperasionalnya-rs-advent-palangka-raya",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
+        },
+        {
+          "source_name": "Galeri & Info · Setda Kalteng (Dokumentasi operasional)",
+          "source_url": "https://setda.kalteng.go.id/data-informasi/detail/wagub-edy-pratowo-hadiri-syukuran-dimulainya-operasional-rs-advent-di-palangka-raya",
+          "retrieved_at": "2026-12-15T00:00:00Z",
+          "license_note": "Public official/news documentation reference link (not redistributed image)."
         }
       ],
       "services_summary": null,
